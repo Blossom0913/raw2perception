@@ -1,0 +1,7 @@
+skill-manifest-version: 1
+skill-id: ea932bb5b5034e5dee0e95a67d7cae0f3c9213f0832cb6acdc95dfd85a55bb85
+
+files:
+  4801bd3b47661992640b7440e22accaf0046e45edcd0e3d21e27c58ffe2e0c60  SKILL.md
+  87bdbf48c80330ee0a6078488dc7eed0f751d00a02e7c8868c4b2614307f725c  references/commands.md
+  3997ba43c446b88e3c4f9d96da2443c193894224f20882ad7773ffc0f6cd74fd  references/plan-create-api-schema.md

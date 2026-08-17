@@ -1,0 +1,20 @@
+{
+  "options": {
+    "projectFolder": "/Users/chenxutian/DRPIE/raw2perception",
+    "source": "raw/user-docs",
+    "threadId": "t-1786955144792-cbqiej",
+    "projectId": "p-1786955142392-9qm034",
+    "task": "调研源文件夹下的这几个论文pdf",
+    "language": "zh"
+  },
+  "phase": "done",
+  "startedAt": "2026-08-17T08:36:35.626Z",
+  "phaseStartedAt": "2026-08-17T08:38:05.485Z",
+  "attemptOfPhase": 0,
+  "phaseDurations": {},
+  "runId": "d1f93d5a-fc3f-4b31-bbb5-eadab9eaf95a",
+  "lastError": "Cancelled by user",
+  "pausedFrom": "init",
+  "masterStage": "complete",
+  "ideaId": "<root>"
+}

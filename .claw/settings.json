@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "friday_review": {
+      "type": "stdio",
+      "command": "/Applications/Dr. Pie.app/Contents/MacOS/Dr. Pie",
+      "args": [
+        "/Applications/Dr. Pie.app/Contents/Resources/app.asar/dist-electron/electron/agent/mcp/fridayReviewProxy.js"
+      ],
+      "env": {
+        "ELECTRON_RUN_AS_NODE": "1",
+        "DRPIE_FRIDAY_REVIEW_BASE_URL": "https://aigc.sankuai.com/v1/openai/native",
+        "DRPIE_FRIDAY_REVIEW_MODEL": "GLM-5.2"
+      }
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "/Applications/Dr. Pie.app/Contents/MacOS/Dr. Pie",
+      "args": [
+        "/Applications/Dr. Pie.app/Contents/Resources/app.asar/dist-electron/electron/agent/mcp/cdpProxy.js"
+      ],
+      "env": {
+        "ELECTRON_RUN_AS_NODE": "1",
+        "DRPIE_CDP_DOWNSTREAM": "{\"command\":\"/Applications/Dr. Pie.app/Contents/MacOS/Dr. Pie\",\"args\":[\"/Applications/Dr. Pie.app/Contents/Resources/bundled-cli/chrome-devtools-mcp/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js\",\"--no-usage-statistics\"],\"env\":{\"ELECTRON_RUN_AS_NODE\":\"1\"}}",
+        "DRPIE_CDP_CONFIRM_SOCK": "/var/folders/z4/9px29qv902j2yrwccv8z0crc0000gn/T/drpie-cdp-fd6cf740e64b.sock",
+        "DRPIE_CDP_TOKEN": "b13d0588-e879-4a07-a142-21248c0bc0b6"
+      }
+    }
+  }
+}

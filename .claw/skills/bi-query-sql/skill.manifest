@@ -1,0 +1,18 @@
+skill-manifest-version: 1
+skill-id: 036de0882ec667b8ab1f80a959667844d98784be51c1419990b0eb55d660ae86
+
+files:
+  f293d0085eb7cd13676aa64d776a4f3bf81aab1d72408d2d421e5b39574cc208  SKILL.md
+  8c998c2be6a9e533b8ac598cdcac7c15604a4eece37437335020b42ba9ca3a0b  references/query-execution.md
+  3588c051133adedbaf792b42292e910e531d0ccbfd0a7e531a88f13674b500cb  references/sql-check.md
+  7bbe857814bf4c2b3ada0354f8b55b3a88a65af22aee4e0e2705b3e2d49ab763  references/sql-generation.md
+  ad2fb14cc20850a29827113468d686ef97232afcd23557fd60c4490d65c95ef0  references/sql-template.md
+  9b5f6f61758a9b8030042b09f86ef96cd90d88a22de386b801858a7b8f21ca3a  references/table-schema.md
+  4dfcf3d96be83b4a77aeae6f31ce51bf6607e0c49c7f30d482f5c61a78a99f81  references/talos-login.md
+  9d144c4199505c10725b121c57dec48f2677619a3cbdd93fa085c19f83789083  references/tenant-projects.md
+  e27a553f1e7cfe1410aed362c33442331947d0d33c67ef865f5f2b8303481a9c  scripts/bootstrap-talos.js
+  be81e2bde07ee6b6cf2ac76f4ae54e623c8f988f748ecd9dfe175d44e00b999b  scripts/deps.js
+  ee66c4e09f392bde72e53fda3bba31a14b050f01b5cf8b1a7462a08cf6bcaea6  scripts/dsx-shim.js
+  3f88251cfb6b159f331d3f80fe6f0702024a072ef6b0952059c56903c468ea74  scripts/lx.js
+  a23feb35c98d6997c0ca117c5cb3cb9e2e462e5a72151165d71c6db8b27bee4b  scripts/platform-compat.js
+  00ef3ca6b4b802994058d456d9619f4f63e2fcd785db2849625bdb58de574075  scripts/sql-shim.js

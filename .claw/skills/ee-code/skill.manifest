@@ -1,0 +1,7 @@
+skill-manifest-version: 1
+skill-id: 88421b86a07543f35a8e4552ec9ab0fb562fab344d1ec59af240cef2dd070c0e
+
+files:
+  868351bfd33418e94dac594824b8cbf1ede461823fa32e5624afd11d1578947c  SKILL.md
+  1498f3a58aa7ed3a42b7f927bd9c7192d43e308616db83cf567bc3bf9b1ee799  references/cli-reference.md
+  d21349d8782ab84e2a7f9913903b831024ecbd6b300cce3e78ef7e7702c8992e  references/templates.md

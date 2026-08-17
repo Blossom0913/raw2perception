@@ -1,0 +1,41 @@
+{
+  "run_id": "raw2perception-survey-2026-08-17",
+  "project": "RAW2Perception",
+  "task": "调研源文件夹下的这几个论文pdf",
+  "entry_skill": "deep-survey",
+  "mode": "autonomous",
+  "driver": "manual",
+  "stage": "complete",
+  "phase": "complete",
+  "started_at": "2026-08-17T08:36:35Z",
+  "completed_at": "2026-08-17T16:50:00Z",
+  "corpus": {
+    "raw_dir": "raw/user-docs/",
+    "total_papers": 21,
+    "summary_notes": 19,
+    "parsed_dir": "parsed/",
+    "wiki_dir": "wiki/"
+  },
+  "outputs": {
+    "survey_report": "DEEP_SURVEY_RAW2Perception_2026-08-17.md",
+    "parsed_count": 21
+  },
+  "survey_summary": {
+    "papers_categorized": true,
+    "sota_benchmarks_compiled": true,
+    "datasets_catalogued": true,
+    "research_gaps_identified": true,
+    "method_evolution_timeline": true,
+    "cross_paper_relationships": true
+  },
+  "categories": {
+    "survey_papers": 3,
+    "neural_isp": 3,
+    "raw_detection": 4,
+    "raw_segmentation": 2,
+    "raw_keypoints_depth": 3,
+    "raw_adapter": 2,
+    "raw_reconstruction": 3,
+    "other": 1
+  }
+}

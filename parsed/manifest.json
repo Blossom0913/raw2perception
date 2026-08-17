@@ -1,0 +1,223 @@
+{
+  "total_papers": 21,
+  "parsed_at": "2026-08-17",
+  "source_dir": "raw/user-docs/",
+  "summary_notes_dir": "raw/user-docs/summary_notes/",
+  "papers": [
+    {
+      "id": "p001",
+      "title": "基于RAW数据的图像处理及应用",
+      "authors": "邹云昊等",
+      "year": 2025,
+      "venue": "信号处理",
+      "category": "survey",
+      "summary_note": "summary_notes/全文概括：基于RAW数据的图像处理及应用.md",
+      "keywords": ["RAW", "ISP", "去噪", "HDR", "目标检测", "实例分割", "多目标跟踪"]
+    },
+    {
+      "id": "p002",
+      "title": "Raw Camera Data Object Detectors: An Optimisation for Automotive Video Processing and Transmission",
+      "authors": "Chan等",
+      "year": 2025,
+      "venue": "IEEE Access",
+      "category": "raw_detection",
+      "summary_note": "summary_notes/论文概括：Chan 等 (2025) — 原始相机数据目标检测器：面向汽车视频处理与传输的优化.md",
+      "keywords": ["Bayer", "YOLOv4", "KITTI", "汽车感知", "CFA"]
+    },
+    {
+      "id": "p003",
+      "title": "Instance Segmentation in the Dark",
+      "authors": "Chen等",
+      "year": 2023,
+      "venue": "IJCV",
+      "arxiv": "2304.14298",
+      "category": "raw_segmentation",
+      "summary_note": "summary_notes/论文概括：Chen 等 (2023) — 暗光下的实例分割.md",
+      "keywords": ["实例分割", "低光", "RAW", "AWD", "SCB", "DSL", "LIS数据集"]
+    },
+    {
+      "id": "p004",
+      "title": "RAW-Adapter: Adapting Pre-trained Visual Model to Camera RAW Images",
+      "authors": "Cui和Harada",
+      "year": 2025,
+      "venue": "arXiv",
+      "category": "raw_adapter",
+      "summary_note": "summary_notes/论文概括：RAW-Adapter — 适配预训练视觉模型到相机 RAW 图像.md",
+      "keywords": ["适配器", "预训练模型", "ISP", "NILUT", "QAL"]
+    },
+    {
+      "id": "p005",
+      "title": "DiffuseRAW: End-to-End Generative RAW Image Processing for Low-Light Images",
+      "authors": "Dagli",
+      "year": 2023,
+      "venue": "arXiv",
+      "arxiv": "2402.18575",
+      "category": "neural_isp",
+      "summary_note": "summary_notes/论文概括：DiffuseRAW — 面向低光图像的端到端生成式 RAW 图像处理.md",
+      "keywords": ["扩散模型", "Stable Diffusion", "低光增强", "SID", "ELD"]
+    },
+    {
+      "id": "p006",
+      "title": "Neural network-based processing and reconstruction of compromised biophotonic image data",
+      "authors": "Fanous等",
+      "year": 2024,
+      "venue": "Light: Science & Applications",
+      "category": "survey",
+      "summary_note": "summary_notes/论文概括：基于神经网络的妥协生物光子图像数据处理与重建.md",
+      "keywords": ["生物光子学", "妥协-补偿", "深度学习", "显微镜"]
+    },
+    {
+      "id": "p007",
+      "title": "Dark-ISP: Enhancing RAW Image Processing for Low-Light Object Detection",
+      "authors": "Guo等",
+      "year": 2025,
+      "venue": "ICCV",
+      "category": "raw_detection",
+      "summary_note": "summary_notes/论文概括：Dark-ISP — 增强 RAW 图像处理用于低光目标检测.md",
+      "keywords": ["低光检测", "ISP插件", "动态线性映射", "多项式基", "Self-Boost"]
+    },
+    {
+      "id": "p008",
+      "title": "Dr. RAW: Towards General High-Level Vision from RAW with Efficient Task Conditioning",
+      "authors": "Huang等",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "category": "raw_adapter",
+      "summary_note": "summary_notes/DrRAW.md",
+      "keywords": ["高效调优", "LoRA", "SPP", "冻结骨干", "传感器映射", "多任务"]
+    },
+    {
+      "id": "p009",
+      "title": "Training Neural Networks on RAW and HDR Images for Restoration Tasks",
+      "authors": "Ke等",
+      "year": 2024,
+      "venue": "CVPR Workshop",
+      "category": "training_strategy",
+      "summary_note": "summary_notes/论文概括：Ke 等 (2024) [1] — 面向 RAW 与 HDR 图像的恢复任务神经网络训练策略研究.md",
+      "keywords": ["训练策略", "感知编码", "PU21", "PQ", "μ-law", "HDR"]
+    },
+    {
+      "id": "p010",
+      "title": "Keypoint Detection and Description for Raw Bayer Images",
+      "authors": "Lin等",
+      "year": 2025,
+      "venue": "arXiv",
+      "arxiv": "2503.08673",
+      "category": "raw_keypoints",
+      "summary_note": "summary_notes/论文概括：Lin 等 (2025) — 面向原始 Bayer 图像的关键点检测与描述.md",
+      "keywords": ["关键点检测", "Bayer卷积核", "恒定色差理论", "DCN", "描述子"]
+    },
+    {
+      "id": "p011",
+      "title": "Metadata-Based RAW Reconstruction via Implicit Neural Functions",
+      "authors": "Li等",
+      "year": 2023,
+      "venue": "CVPR",
+      "category": "raw_reconstruction",
+      "summary_note": "summary_notes/论文概括：基于隐式神经函数的元数据驱动 RAW 重建方法.md",
+      "keywords": ["隐式神经函数", "SIREN", "RAW重建", "元数据", "超分辨率"]
+    },
+    {
+      "id": "p012",
+      "title": "RMFA-Net: A Neural ISP for Real RAW to RGB Image Reconstruction",
+      "authors": "Li等",
+      "year": 2024,
+      "venue": "arXiv",
+      "arxiv": "2406.11469",
+      "category": "neural_isp",
+      "summary_note": "summary_notes/论文概括：RMFA-Net — 面向真实 RAW 到 RGB 重建的神经 ISP.md",
+      "keywords": ["神经ISP", "三通道拆分", "黑电平校正", "Retinex", "色调映射"]
+    },
+    {
+      "id": "p013",
+      "title": "Towards RAW Object Detection in Diverse Conditions",
+      "authors": "Li等",
+      "year": 2025,
+      "venue": "CVPR",
+      "category": "raw_detection",
+      "summary_note": "summary_notes/论文概括：面向多样化条件下 RAW 图像目标检测（Li 等, 2025）[1].md",
+      "keywords": ["AODRaw", "数据集", "跨域知识蒸馏", "RAW预训练", "ImageNet-RAW"]
+    },
+    {
+      "id": "p014",
+      "title": "Direct Perception from Raw Bayer Images for Efficient Robotic Vision",
+      "authors": "Lin",
+      "year": 2025,
+      "venue": "硕士论文 (University of Georgia)",
+      "category": "raw_keypoints_depth",
+      "summary_note": "summary_notes/论文概括：基于原始 Bayer 图像的直接感知方法用于高效机器人视觉.md",
+      "keywords": ["直接感知", "BayerDepth", "深度估计", "频率域嵌入", "教师-学生"]
+    },
+    {
+      "id": "p015",
+      "title": "Object Detection Based on Raw Bayer Images",
+      "authors": "Lu",
+      "year": 2023,
+      "venue": "IROS",
+      "category": "raw_detection",
+      "summary_note": "summary_notes/论文概括：Lu (2023) — 基于原始 Bayer 图像的目标检测.md",
+      "keywords": ["BayerDetect", "谱频注意力", "可变形卷积", "Sparse RCNN"]
+    },
+    {
+      "id": "p016",
+      "title": "Deep Unsupervised Visual Odometry Via Bundle Adjusted Pose Graph Optimization",
+      "authors": "Lu",
+      "year": 2023,
+      "venue": "未知",
+      "category": "other",
+      "summary_note": null,
+      "keywords": ["视觉里程计", "无监督", "位姿图优化"]
+    },
+    {
+      "id": "p017",
+      "title": "RawSeg: Grid Spatial and Spectral Attended Semantic Segmentation Based on Raw Bayer Images",
+      "authors": "Lu",
+      "year": 2023,
+      "venue": "ICDM",
+      "arxiv": "2307.10766",
+      "category": "raw_segmentation",
+      "summary_note": "summary_notes/论文概括：RawSeg — 基于网格空间与光谱注意力的原始 Bayer 图像语义分割.md",
+      "keywords": ["语义分割", "光谱频率注意力", "空间注意力", "多网格重采样", "Cityscapes"]
+    },
+    {
+      "id": "p018",
+      "title": "NeRF in the Dark: High Dynamic Range View Synthesis from Noisy Raw Images",
+      "authors": "Mildenhall等",
+      "year": 2022,
+      "venue": "CVPR",
+      "category": "raw_reconstruction",
+      "summary_note": "summary_notes/论文概括：RawNeRF — 暗光下的神经辐射场：从噪声原始图像进行高动态范围视图合成.md",
+      "keywords": ["NeRF", "HDR", "噪声鲁棒", "可变曝光", "视图合成"]
+    },
+    {
+      "id": "p019",
+      "title": "Image Processing Based on Convolution Neural Network (特刊编辑文章)",
+      "authors": "Niu和Zhang",
+      "year": 2025,
+      "venue": "MDPI Electronics",
+      "category": "survey",
+      "summary_note": "summary_notes/论文概括：Niu 和 Zhang (2025) 特刊编辑文章 — 基于卷积神经网络的图像处理.md",
+      "keywords": ["CNN", "图像处理", "特刊导论"]
+    },
+    {
+      "id": "p020",
+      "title": "Neural Photo-Finishing",
+      "authors": "Tseng等",
+      "year": 2022,
+      "venue": "ACM TOG (SIGGRAPH Asia)",
+      "category": "neural_isp",
+      "summary_note": "summary_notes/论文概括：Neural Photo-Finishing — 端到端可微照片精修流水线.md",
+      "keywords": ["可微ISP", "Adobe Camera Raw", "代理网络", "风格迁移", "滑块回归"]
+    },
+    {
+      "id": "p021",
+      "title": "Object Detection Based on Raw Bayer Images (自采集数据集相关)",
+      "authors": "Lu",
+      "year": 2023,
+      "venue": "IROS",
+      "category": "raw_detection",
+      "summary_note": null,
+      "keywords": ["Bayer", "目标检测", "Nikon D3500"]
+    }
+  ]
+}

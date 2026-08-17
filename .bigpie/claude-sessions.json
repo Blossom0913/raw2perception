@@ -1,0 +1,12 @@
+{
+  "t-1786955144792-cbqiej": {
+    "sessionId": "2739bc85-a6e4-4d94-8b62-f0f5a4313976",
+    "provider": "catpaw",
+    "model": "claude-sonnet-5"
+  },
+  "t-1786957173827-ou2p15": {
+    "sessionId": "4386aaa1-0e9d-475c-a183-1d444430cb2f",
+    "provider": "catpaw",
+    "model": "claude-sonnet-5"
+  }
+}

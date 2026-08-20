@@ -1,0 +1,108 @@
+# Phase 0 Pilot Configuration
+# Frozen after code review — do not modify during experiments
+
+# Experiment metadata
+experiment_name: "phase0_sg_convergence_pilot"
+block: "B0"
+milestone: "M1"
+runs: ["R004", "R005", "R006", "R006b"]
+
+# Data
+data:
+  dataset: "LOD"
+  task: "classification"  # 8-class, not detection
+  num_classes: 8
+  split: [0.8, 0.1, 0.1]  # train / val / test
+  data_dir: "data/LOD"
+  input_channels: 4  # RGGB Bayer packed
+  input_size: [256, 256]  # crop size
+
+# SNN Model
+model:
+  system_a:  # Full SNN frontend
+    encoding: "poisson_bernoulli"
+    T: 4
+    surrogate: "atan"
+    surrogate_alpha: 2.0
+    center_surround:
+      enabled: true
+      init: "dog"  # Difference of Gaussians initialization
+      in_channels: 4
+      out_channels: 32
+      kernel_size: 5
+    sew_resnet:
+      num_blocks: 2
+      channels: [32, 64]
+      kernel_size: 3
+    lif:
+      tau: 0.25  # learnable
+      theta: 0.5  # learnable
+    readout:
+      type: "rate"  # rate coding
+      dim: 128
+    classifier:
+      type: "linear"
+      in_features: 128
+      out_features: 8
+  system_b:  # μ-law control (no SNN)
+    encoding: "mu_law"
+    frontend: "none"  # raw μ-law features → linear classifier
+    classifier:
+      type: "linear"
+      in_features: 128
+      out_features: 8
+
+# Training
+training:
+  epochs: 10
+  batch_size: 64
+  optimizer: "AdamW"
+  lr: 1.0e-4
+  weight_decay: 0.05
+  grad_clip: 1.0
+  schedule: "cosine"
+  warmup_epochs: 0
+
+# Theta warmup
+theta_warmup:
+  enabled: true
+  start: 0.3
+  end: 0.5
+  epochs: 3
+
+# Augmentation
+augmentation:
+  gain_scaling:
+    enabled: true
+    range: [0.5, 2.0]
+  black_level_jitter:
+    enabled: true
+    max_jitter: 2
+  random_crop:
+    enabled: true
+    size: [256, 256]
+  horizontal_flip:
+    enabled: true
+    p: 0.5
+
+# Evaluation
+evaluation:
+  metrics: ["top1_acc", "loss_curve", "grad_norm", "firing_rate", "saturation_rate"]
+  bootstrap_ci: true
+  bootstrap_samples: 1000
+
+# Seeds
+seeds: [42, 123, 456]
+
+# Hardware
+hardware:
+  gpu_count: 2
+  gpu_memory_gb: 24
+
+# Logging
+logging:
+  log_dir: "logs"
+  results_dir: "results"
+  checkpoint_dir: "checkpoints"
+  log_interval: 10  # steps
+  eval_interval: 1  # epochs

@@ -11,14 +11,14 @@
   "completed_at": "2026-08-17T16:50:00Z",
   "corpus": {
     "raw_dir": "raw/user-docs/",
-    "total_papers": 21,
+    "total_papers": 43,
     "summary_notes": 19,
     "parsed_dir": "parsed/",
     "wiki_dir": "wiki/"
   },
   "outputs": {
     "survey_report": "DEEP_SURVEY_RAW2Perception_2026-08-17.md",
-    "parsed_count": 21
+    "parsed_count": 43
   },
   "survey_summary": {
     "papers_categorized": true,
@@ -30,12 +30,18 @@
   },
   "categories": {
     "survey_papers": 3,
-    "neural_isp": 3,
-    "raw_detection": 4,
+    "foundational": 3,
+    "neural_isp": 6,
+    "raw_detection": 11,
     "raw_segmentation": 2,
     "raw_keypoints_depth": 3,
     "raw_adapter": 2,
     "raw_reconstruction": 3,
+    "raw_restoration": 3,
+    "raw_3d": 3,
+    "raw_multimodal": 1,
+    "raw_translation": 1,
+    "raw_video": 1,
     "other": 1
   }
 }

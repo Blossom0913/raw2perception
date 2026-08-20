@@ -1,0 +1,51 @@
+# === Reproducibility Config ===
+# Frozen at project init — do not modify during experiments
+
+# Random seeds (report mean±std for all 3)
+seeds: [42, 123, 456]
+default_seed: 42
+
+# Environment versions (fill on remote server)
+python_version: TBD
+pytorch_version: TBD
+cuda_version: TBD
+spikingjelly_version: TBD
+numpy_version: TBD
+
+# Hardware
+gpu_model: TBD
+gpu_count: 2
+gpu_memory_gb: 24
+
+# Training hyperparameters (frozen for Phase 0 pilot)
+train_settings:
+  epochs: 10
+  batch_size: 64
+  optimizer: AdamW
+  lr: 1.0e-4
+  weight_decay: 0.05
+  grad_clip: 1.0
+  schedule: cosine
+
+# SNN hyperparameters
+snn_settings:
+  T: 4                    # time steps
+  surrogate: atan          # ATan surrogate gradient
+  surrogate_alpha: 2.0    # sharpness parameter
+  lif_tau: 0.25           # membrane time constant (learnable)
+  lif_theta: 0.5          # firing threshold (learnable)
+  theta_warmup_start: 0.3
+  theta_warmup_end: 0.5
+  theta_warmup_epochs: 3  # warmup over first 3 epochs
+
+# Data augmentation
+augmentation:
+  gain_scaling: [0.5, 2.0]
+  black_level_jitter: 2   # ±2 LSB
+  random_crop: true
+  horizontal_flip: true
+
+# Evaluation settings (identical for baseline and proposed)
+eval_settings:
+  num_eval_samples: "all_test"
+  precision: fp16

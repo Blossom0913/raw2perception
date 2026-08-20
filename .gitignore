@@ -1,0 +1,17 @@
+# Dr. Pie / Claude internal data
+.bigpie/
+.claw/
+.agents/
+.claude/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak

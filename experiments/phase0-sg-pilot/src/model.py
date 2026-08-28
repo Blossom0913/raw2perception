@@ -219,8 +219,15 @@ class PhotonToSpikeEncoder(nn.Module):
                 # STE: gradient flows through p
                 spike = spike.detach() + p - p.detach()
             else:
-                # Deterministic: threshold at 0.5
-                spike = (p > 0.5).float()
+                # Eval: Bernoulli sampling with the same p as training —
+                # matches the train-time spike distribution exactly.
+                # (Deterministic alternatives skew timing: with p = x/T <= 1/T,
+                # at most one spike lands, all at t=0, starving downstream LIF
+                # temporal accumulation and systematically underestimating acc.)
+                # Reproducible: seed is fixed before eval and loader order is fixed.
+                # NOTE: previous `(p > 0.5)` was dead code — p <= 1/T < 0.5 always,
+                # so eval spike trains were all-zero (constant-class predictions).
+                spike = torch.bernoulli(p)
             spikes.append(spike)
 
         return torch.stack(spikes)  # [T, B, C, H, W]

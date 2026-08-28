@@ -218,17 +218,19 @@ def create_data_loaders(config: dict) -> Dict[str, DataLoader]:
         crop_size=crop_size, augment=False, config=config,
     )
 
+    # num_workers=0: macOS MPS long runs crashed with "Shared memory manager
+    # connection has timed out" at num_workers=4 (R006, epoch 7)
     train_loader = DataLoader(
         train_ds, batch_size=batch_size, shuffle=True,
-        num_workers=4, pin_memory=True, drop_last=True,
+        num_workers=0, drop_last=True,
     )
     val_loader = DataLoader(
         val_ds, batch_size=batch_size, shuffle=False,
-        num_workers=4, pin_memory=True,
+        num_workers=0,
     )
     test_loader = DataLoader(
         test_ds, batch_size=batch_size, shuffle=False,
-        num_workers=4, pin_memory=True,
+        num_workers=0,
     )
 
     print(f"Dataset sizes: train={len(train_ds)}, val={len(val_ds)}, test={len(test_ds)}")

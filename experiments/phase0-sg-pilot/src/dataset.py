@@ -62,12 +62,24 @@ class LODRawDataset(Dataset):
         self.samples: List[Dict] = []
         self._build_sample_list()
 
+    def _discover_classes(self) -> List[str]:
+        """Discover class directories. Falls back to CLASS_NAMES if dirs match,
+        else auto-discovers any subdirectory containing *_raw.npy (sorted)."""
+        class_dirs = []
+        for name in sorted(os.listdir(self.root)):
+            d = os.path.join(self.root, name)
+            if os.path.isdir(d) and glob.glob(os.path.join(d, "*_raw.npy")):
+                class_dirs.append(name)
+        if class_dirs:
+            return class_dirs
+        return [c for c in self.CLASS_NAMES
+                if os.path.isdir(os.path.join(self.root, c))]
+
     def _build_sample_list(self):
         """Scan directory and build (path, label) list."""
-        for cls_idx, cls_name in enumerate(self.CLASS_NAMES):
+        class_names = self._discover_classes()
+        for cls_idx, cls_name in enumerate(class_names):
             cls_dir = os.path.join(self.root, cls_name)
-            if not os.path.isdir(cls_dir):
-                continue
             for npy_path in sorted(glob.glob(os.path.join(cls_dir, "*_raw.npy"))):
                 meta_path = npy_path.replace("_raw.npy", "_meta.json")
                 meta = {}
@@ -79,6 +91,7 @@ class LODRawDataset(Dataset):
                     "meta": meta,
                     "label": cls_idx,
                 })
+        self.class_names = class_names
 
     def __len__(self) -> int:
         return len(self.samples)
@@ -90,6 +103,10 @@ class LODRawDataset(Dataset):
             raw = raw.squeeze(-1)
 
         H, W = raw.shape
+        # Crop to even dimensions (Bayer packing requires H, W divisible by 2)
+        H_even, W_even = H - (H % 2), W - (W % 2)
+        raw = raw[:H_even, :W_even]
+        H, W = raw.shape
         # Pack RGGB: 4 sub-images, each [H/2, W/2]
         packed = np.zeros((4, H // 2, W // 2), dtype=np.float32)
         packed[0] = raw[0::2, 0::2]  # R
@@ -99,39 +116,58 @@ class LODRawDataset(Dataset):
 
         return packed
 
+    def _resize_to_crop(self, raw: np.ndarray, random_crop: bool) -> np.ndarray:
+        """Crop/pad each dimension independently to exactly crop_size."""
+        C, H, W = raw.shape
+        ch, cw = self.crop_size
+        # Crop dims that are too large
+        if H > ch:
+            top = random.randint(0, H - ch) if random_crop else (H - ch) // 2
+            raw = raw[:, top:top + ch, :]
+            H = ch
+        if W > cw:
+            left = random.randint(0, W - cw) if random_crop else (W - cw) // 2
+            raw = raw[:, :, left:left + cw]
+            W = cw
+        # Pad dims that are too small
+        if H < ch or W < cw:
+            pad_h = ch - H
+            pad_w = cw - W
+            raw = np.pad(raw, ((0, 0), (pad_h // 2, pad_h - pad_h // 2),
+                               (pad_w // 2, pad_w - pad_w // 2)),
+                         mode='reflect')
+        return raw
+
     def _apply_augmentation(self, raw: np.ndarray, meta: dict) -> np.ndarray:
-        """Apply online augmentation to packed RAW."""
+        """Apply online augmentation to packed RAW.
+
+        Note: raw is already normalized to [0,1] per-image. Black level jitter
+        of N LSB (12-bit sensor scale) is converted to normalized units via the
+        sensor dynamic range from metadata.
+        """
         # Gain scaling
         if self.gain_range:
             gain = random.uniform(self.gain_range[0], self.gain_range[1])
             raw = raw * gain
 
-        # Black level jitter
+        # Black level jitter (±N LSB, converted to normalized units)
         if self.bl_jitter > 0:
-            bl = random.uniform(-self.bl_jitter, self.bl_jitter)
+            wl = meta.get("white_level", 4095.0)
+            blv = meta.get("black_level", 200.0)
+            dyn_range = max(1.0, float(wl) - float(blv))
+            jitter_norm = self.bl_jitter / dyn_range
+            bl = random.uniform(-jitter_norm, jitter_norm)
             raw = raw + bl
 
         # Clip to valid range
         raw = np.clip(raw, 0, None)
 
-        # Random crop
-        C, H, W = raw.shape
-        ch, cw = self.crop_size
-        if H > ch or W > cw:
-            top = random.randint(0, max(0, H - ch))
-            left = random.randint(0, max(0, W - cw))
-            raw = raw[:, top:top + ch, left:left + cw]
-        elif H < ch or W < cw:
-            # Pad if smaller
-            pad_h = max(0, ch - H)
-            pad_w = max(0, ch - W)
-            raw = np.pad(raw, ((0, 0), (pad_h // 2, pad_h - pad_h // 2),
-                               (pad_w // 2, pad_w - pad_w // 2)),
-                         mode='reflect')
+        # Random crop / pad to fixed size
+        raw = self._resize_to_crop(raw, random_crop=True)
 
         # Horizontal flip
         if self.use_hflip and random.random() > 0.5:
-            raw = raw[:, :, ::-1].copy()
+            raw = np.ascontiguousarray(raw[:, :, ::-1])
 
         return raw
 
@@ -153,24 +189,11 @@ class LODRawDataset(Dataset):
         if self.augment:
             raw = self._apply_augmentation(raw, meta)
         else:
-            # Center crop or pad for eval
-            C, H, W = raw.shape
-            ch, cw = self.crop_size
-            if H > ch:
-                top = (H - ch) // 2
-                raw = raw[:, top:top + ch, :]
-            if W > cw:
-                left = (W - cw) // 2
-                raw = raw[:, :, left:left + cw]
-            if H < ch or W < cw:
-                pad_h = max(0, ch - H)
-                pad_w = max(0, cw - W)
-                raw = np.pad(raw, ((0, 0), (pad_h // 2, pad_h - pad_h // 2),
-                                   (pad_w // 2, pad_w - pad_w // 2)),
-                             mode='reflect')
+            # Center crop / pad for eval
+            raw = self._resize_to_crop(raw, random_crop=False)
 
-        # Convert to tensor
-        raw_tensor = torch.from_numpy(raw).float()
+        # Convert to tensor (always copy to avoid shared-storage collate issues)
+        raw_tensor = torch.tensor(raw, dtype=torch.float32)
 
         return raw_tensor, sample["label"]
 

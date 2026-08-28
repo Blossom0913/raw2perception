@@ -184,7 +184,12 @@ def main():
     if args.data_dir:
         config["data"]["data_dir"] = args.data_dir
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    if torch.cuda.is_available():
+        device = "cuda"
+    elif torch.backends.mps.is_available():
+        device = "mps"
+    else:
+        device = "cpu"
 
     # Load model
     if args.system == "snn":

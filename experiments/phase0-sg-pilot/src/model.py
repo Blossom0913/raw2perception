@@ -136,7 +136,7 @@ class LIFNeuron(nn.Module):
         # Track statistics (detached, no gradient)
         with torch.no_grad():
             self._spike_count += spike.sum()
-            self._sat_count += (self.v_mem > 2 * self.theta).float().sum()
+            self._sat_count += (self.v_mem > 2 * self.theta).sum()
             self._step_count += 1
 
         # Soft reset: V = V * (1 - S)
@@ -502,16 +502,16 @@ class PhotonToSpikeSNN(nn.Module):
         # Encode to spike train
         spikes = self.encoder(x)  # [T, B, 4, H, W]
 
-        # Process each time step — store outputs for monitoring
-        self._cs_outs = []   # center-surround spike outputs per step
-        self._sr1_outs = []   # SEW-ResNet-1 spike outputs per step
-        self._sr2_outs = []   # SEW-ResNet-2 spike outputs per step
+        # Process each time step — store detached outputs for monitoring only
+        self._cs_outs = []   # center-surround spike outputs per step (detached)
+        self._sr1_outs = []   # SEW-ResNet-1 spike outputs per step (detached)
+        self._sr2_outs = []   # SEW-ResNet-2 spike outputs per step (kept in graph)
         for t in range(self.T):
             s = spikes[t]  # [B, 4, H, W]
             s = self.center_surround(s)  # [B, 32, H, W]
-            self._cs_outs.append(s)
+            self._cs_outs.append(s.detach())
             s = self.sew_block1(s)  # [B, 32, H, W]
-            self._sr1_outs.append(s)
+            self._sr1_outs.append(s.detach())
             s = self.transition(s)
             s = self.transition_bn(s)
             s = self.sew_block2(s)  # [B, 64, H, W]

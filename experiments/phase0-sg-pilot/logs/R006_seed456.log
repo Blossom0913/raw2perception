@@ -1,0 +1,509 @@
+/Users/chenxutian/DRPIE/raw2perception/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+Device: mps
+Dataset sizes: train=8555, val=1069, test=1070
+SNN model parameters: 107,602
+
+=== Epoch 1/10 ===
+  Epoch 0 | Batch 10/534 | Loss: 2.1397 | Acc: 0.1625 | θ: 0.300
+  Epoch 0 | Batch 20/534 | Loss: 2.0706 | Acc: 0.1313 | θ: 0.300
+  Epoch 0 | Batch 30/534 | Loss: 2.1116 | Acc: 0.1354 | θ: 0.300
+  Epoch 0 | Batch 40/534 | Loss: 2.1078 | Acc: 0.1422 | θ: 0.300
+  Epoch 0 | Batch 50/534 | Loss: 2.0418 | Acc: 0.1388 | θ: 0.300
+  Epoch 0 | Batch 60/534 | Loss: 2.2131 | Acc: 0.1354 | θ: 0.300
+  Epoch 0 | Batch 70/534 | Loss: 2.0491 | Acc: 0.1393 | θ: 0.300
+  Epoch 0 | Batch 80/534 | Loss: 2.0435 | Acc: 0.1469 | θ: 0.300
+  Epoch 0 | Batch 90/534 | Loss: 2.0776 | Acc: 0.1479 | θ: 0.300
+  Epoch 0 | Batch 100/534 | Loss: 2.0435 | Acc: 0.1512 | θ: 0.300
+  Epoch 0 | Batch 110/534 | Loss: 2.0948 | Acc: 0.1523 | θ: 0.300
+  Epoch 0 | Batch 120/534 | Loss: 2.0247 | Acc: 0.1547 | θ: 0.300
+  Epoch 0 | Batch 130/534 | Loss: 2.1852 | Acc: 0.1543 | θ: 0.300
+  Epoch 0 | Batch 140/534 | Loss: 2.1239 | Acc: 0.1562 | θ: 0.300
+  Epoch 0 | Batch 150/534 | Loss: 2.1289 | Acc: 0.1633 | θ: 0.300
+  Epoch 0 | Batch 160/534 | Loss: 2.0014 | Acc: 0.1676 | θ: 0.300
+  Epoch 0 | Batch 170/534 | Loss: 2.0285 | Acc: 0.1662 | θ: 0.300
+  Epoch 0 | Batch 180/534 | Loss: 2.1329 | Acc: 0.1698 | θ: 0.300
+  Epoch 0 | Batch 190/534 | Loss: 2.0227 | Acc: 0.1740 | θ: 0.300
+  Epoch 0 | Batch 200/534 | Loss: 2.2599 | Acc: 0.1744 | θ: 0.300
+  Epoch 0 | Batch 210/534 | Loss: 2.0453 | Acc: 0.1726 | θ: 0.300
+  Epoch 0 | Batch 220/534 | Loss: 2.0028 | Acc: 0.1750 | θ: 0.300
+  Epoch 0 | Batch 230/534 | Loss: 1.9751 | Acc: 0.1785 | θ: 0.300
+  Epoch 0 | Batch 240/534 | Loss: 2.0163 | Acc: 0.1797 | θ: 0.300
+  Epoch 0 | Batch 250/534 | Loss: 1.9683 | Acc: 0.1815 | θ: 0.300
+  Epoch 0 | Batch 260/534 | Loss: 2.1202 | Acc: 0.1817 | θ: 0.300
+  Epoch 0 | Batch 270/534 | Loss: 2.0426 | Acc: 0.1829 | θ: 0.300
+  Epoch 0 | Batch 280/534 | Loss: 2.0140 | Acc: 0.1853 | θ: 0.300
+  Epoch 0 | Batch 290/534 | Loss: 2.0795 | Acc: 0.1864 | θ: 0.300
+  Epoch 0 | Batch 300/534 | Loss: 1.8993 | Acc: 0.1875 | θ: 0.300
+  Epoch 0 | Batch 310/534 | Loss: 2.0638 | Acc: 0.1899 | θ: 0.300
+  Epoch 0 | Batch 320/534 | Loss: 2.0170 | Acc: 0.1895 | θ: 0.300
+  Epoch 0 | Batch 330/534 | Loss: 2.1295 | Acc: 0.1905 | θ: 0.300
+  Epoch 0 | Batch 340/534 | Loss: 1.9369 | Acc: 0.1928 | θ: 0.300
+  Epoch 0 | Batch 350/534 | Loss: 1.9254 | Acc: 0.1932 | θ: 0.300
+  Epoch 0 | Batch 360/534 | Loss: 2.0836 | Acc: 0.1922 | θ: 0.300
+  Epoch 0 | Batch 370/534 | Loss: 2.0234 | Acc: 0.1936 | θ: 0.300
+  Epoch 0 | Batch 380/534 | Loss: 1.9610 | Acc: 0.1926 | θ: 0.300
+  Epoch 0 | Batch 390/534 | Loss: 1.9561 | Acc: 0.1923 | θ: 0.300
+  Epoch 0 | Batch 400/534 | Loss: 2.1211 | Acc: 0.1930 | θ: 0.300
+  Epoch 0 | Batch 410/534 | Loss: 2.1174 | Acc: 0.1919 | θ: 0.300
+  Epoch 0 | Batch 420/534 | Loss: 2.0074 | Acc: 0.1920 | θ: 0.300
+  Epoch 0 | Batch 430/534 | Loss: 2.0669 | Acc: 0.1927 | θ: 0.300
+  Epoch 0 | Batch 440/534 | Loss: 1.9680 | Acc: 0.1933 | θ: 0.300
+  Epoch 0 | Batch 450/534 | Loss: 2.0615 | Acc: 0.1953 | θ: 0.300
+  Epoch 0 | Batch 460/534 | Loss: 2.0182 | Acc: 0.1959 | θ: 0.300
+  Epoch 0 | Batch 470/534 | Loss: 1.9271 | Acc: 0.1972 | θ: 0.300
+  Epoch 0 | Batch 480/534 | Loss: 2.0807 | Acc: 0.1983 | θ: 0.300
+  Epoch 0 | Batch 490/534 | Loss: 1.9738 | Acc: 0.1999 | θ: 0.300
+  Epoch 0 | Batch 500/534 | Loss: 2.0122 | Acc: 0.1990 | θ: 0.300
+  Epoch 0 | Batch 510/534 | Loss: 1.9749 | Acc: 0.1993 | θ: 0.300
+  Epoch 0 | Batch 520/534 | Loss: 1.9796 | Acc: 0.1988 | θ: 0.300
+  Epoch 0 | Batch 530/534 | Loss: 2.0625 | Acc: 0.1993 | θ: 0.300
+  Val Top-1 Acc: 0.1263
+  Loss: 2.0385 | Train Acc: 0.2005 | LR: 0.000098
+  Firing rates: center_surround: 0.468 | sew_resnet_1: 0.699 | sew_resnet_2: 0.358
+  Grad norms: center_surround: 0.006561 | sew_resnet_1: 0.022060 | transition: 0.131889 | sew_resnet_2: 0.032083 | readout: 0.187272 | classifier: 0.310424
+  Learnable params: center_surround_tau: 0.2484 | center_surround_theta: 0.2972 | sew_resnet_1_lif1_tau: 0.2574 | sew_resnet_1_lif1_theta: 0.2995 | sew_resnet_1_lif2_tau: 0.2539 | sew_resnet_1_lif2_theta: 0.3027 | sew_resnet_2_lif1_tau: 0.2537 | sew_resnet_2_lif1_theta: 0.3033 | sew_resnet_2_lif2_tau: 0.2513 | sew_resnet_2_lif2_theta: 0.3011
+
+=== Epoch 2/10 ===
+  Epoch 1 | Batch 10/534 | Loss: 1.9679 | Acc: 0.2437 | θ: 0.367
+  Epoch 1 | Batch 20/534 | Loss: 1.8896 | Acc: 0.2406 | θ: 0.367
+  Epoch 1 | Batch 30/534 | Loss: 2.1321 | Acc: 0.2229 | θ: 0.367
+  Epoch 1 | Batch 40/534 | Loss: 2.0714 | Acc: 0.2094 | θ: 0.367
+  Epoch 1 | Batch 50/534 | Loss: 1.9696 | Acc: 0.2350 | θ: 0.367
+  Epoch 1 | Batch 60/534 | Loss: 1.9854 | Acc: 0.2458 | θ: 0.367
+  Epoch 1 | Batch 70/534 | Loss: 2.0522 | Acc: 0.2491 | θ: 0.367
+  Epoch 1 | Batch 80/534 | Loss: 1.8867 | Acc: 0.2484 | θ: 0.367
+  Epoch 1 | Batch 90/534 | Loss: 2.0263 | Acc: 0.2396 | θ: 0.367
+  Epoch 1 | Batch 100/534 | Loss: 2.0930 | Acc: 0.2387 | θ: 0.367
+  Epoch 1 | Batch 110/534 | Loss: 1.9036 | Acc: 0.2398 | θ: 0.367
+  Epoch 1 | Batch 120/534 | Loss: 1.9881 | Acc: 0.2375 | θ: 0.367
+  Epoch 1 | Batch 130/534 | Loss: 2.0223 | Acc: 0.2423 | θ: 0.367
+  Epoch 1 | Batch 140/534 | Loss: 2.0553 | Acc: 0.2460 | θ: 0.367
+  Epoch 1 | Batch 150/534 | Loss: 1.8938 | Acc: 0.2487 | θ: 0.367
+  Epoch 1 | Batch 160/534 | Loss: 1.9499 | Acc: 0.2500 | θ: 0.367
+  Epoch 1 | Batch 170/534 | Loss: 1.8686 | Acc: 0.2496 | θ: 0.367
+  Epoch 1 | Batch 180/534 | Loss: 1.9791 | Acc: 0.2517 | θ: 0.367
+  Epoch 1 | Batch 190/534 | Loss: 2.0086 | Acc: 0.2493 | θ: 0.367
+  Epoch 1 | Batch 200/534 | Loss: 1.9902 | Acc: 0.2478 | θ: 0.367
+  Epoch 1 | Batch 210/534 | Loss: 2.0588 | Acc: 0.2473 | θ: 0.367
+  Epoch 1 | Batch 220/534 | Loss: 1.8967 | Acc: 0.2491 | θ: 0.367
+  Epoch 1 | Batch 230/534 | Loss: 1.9405 | Acc: 0.2495 | θ: 0.367
+  Epoch 1 | Batch 240/534 | Loss: 1.9508 | Acc: 0.2500 | θ: 0.367
+  Epoch 1 | Batch 250/534 | Loss: 1.8973 | Acc: 0.2502 | θ: 0.367
+  Epoch 1 | Batch 260/534 | Loss: 1.9679 | Acc: 0.2490 | θ: 0.367
+  Epoch 1 | Batch 270/534 | Loss: 2.0450 | Acc: 0.2477 | θ: 0.367
+  Epoch 1 | Batch 280/534 | Loss: 1.9896 | Acc: 0.2496 | θ: 0.367
+  Epoch 1 | Batch 290/534 | Loss: 1.7845 | Acc: 0.2502 | θ: 0.367
+  Epoch 1 | Batch 300/534 | Loss: 2.0292 | Acc: 0.2506 | θ: 0.367
+  Epoch 1 | Batch 310/534 | Loss: 2.0405 | Acc: 0.2498 | θ: 0.367
+  Epoch 1 | Batch 320/534 | Loss: 1.8736 | Acc: 0.2512 | θ: 0.367
+  Epoch 1 | Batch 330/534 | Loss: 1.8474 | Acc: 0.2511 | θ: 0.367
+  Epoch 1 | Batch 340/534 | Loss: 1.9173 | Acc: 0.2509 | θ: 0.367
+  Epoch 1 | Batch 350/534 | Loss: 1.9887 | Acc: 0.2520 | θ: 0.367
+  Epoch 1 | Batch 360/534 | Loss: 1.9524 | Acc: 0.2519 | θ: 0.367
+  Epoch 1 | Batch 370/534 | Loss: 2.0866 | Acc: 0.2503 | θ: 0.367
+  Epoch 1 | Batch 380/534 | Loss: 2.0693 | Acc: 0.2513 | θ: 0.367
+  Epoch 1 | Batch 390/534 | Loss: 2.0043 | Acc: 0.2524 | θ: 0.367
+  Epoch 1 | Batch 400/534 | Loss: 2.1313 | Acc: 0.2519 | θ: 0.367
+  Epoch 1 | Batch 410/534 | Loss: 1.8508 | Acc: 0.2530 | θ: 0.367
+  Epoch 1 | Batch 420/534 | Loss: 2.0328 | Acc: 0.2534 | θ: 0.367
+  Epoch 1 | Batch 430/534 | Loss: 1.9855 | Acc: 0.2544 | θ: 0.367
+  Epoch 1 | Batch 440/534 | Loss: 1.8133 | Acc: 0.2540 | θ: 0.367
+  Epoch 1 | Batch 450/534 | Loss: 1.9100 | Acc: 0.2546 | θ: 0.367
+  Epoch 1 | Batch 460/534 | Loss: 1.9494 | Acc: 0.2552 | θ: 0.367
+  Epoch 1 | Batch 470/534 | Loss: 1.7727 | Acc: 0.2565 | θ: 0.367
+  Epoch 1 | Batch 480/534 | Loss: 1.9245 | Acc: 0.2561 | θ: 0.367
+  Epoch 1 | Batch 490/534 | Loss: 2.1146 | Acc: 0.2546 | θ: 0.367
+  Epoch 1 | Batch 500/534 | Loss: 1.8433 | Acc: 0.2557 | θ: 0.367
+  Epoch 1 | Batch 510/534 | Loss: 2.0403 | Acc: 0.2564 | θ: 0.367
+  Epoch 1 | Batch 520/534 | Loss: 2.0274 | Acc: 0.2573 | θ: 0.367
+  Epoch 1 | Batch 530/534 | Loss: 1.8399 | Acc: 0.2578 | θ: 0.367
+  Val Top-1 Acc: 0.1263
+  Loss: 1.9495 | Train Acc: 0.2582 | LR: 0.000091
+  Firing rates: center_surround: 0.433 | sew_resnet_1: 0.682 | sew_resnet_2: 0.345
+  Grad norms: center_surround: 0.008295 | sew_resnet_1: 0.022962 | transition: 0.154919 | sew_resnet_2: 0.028392 | readout: 0.186276 | classifier: 0.300981
+  Learnable params: center_surround_tau: 0.2410 | center_surround_theta: 0.3593 | sew_resnet_1_lif1_tau: 0.2691 | sew_resnet_1_lif1_theta: 0.3651 | sew_resnet_1_lif2_tau: 0.2595 | sew_resnet_1_lif2_theta: 0.3698 | sew_resnet_2_lif1_tau: 0.2738 | sew_resnet_2_lif1_theta: 0.3729 | sew_resnet_2_lif2_tau: 0.2528 | sew_resnet_2_lif2_theta: 0.3662
+
+=== Epoch 3/10 ===
+  Epoch 2 | Batch 10/534 | Loss: 2.0313 | Acc: 0.2313 | θ: 0.433
+  Epoch 2 | Batch 20/534 | Loss: 1.9405 | Acc: 0.2625 | θ: 0.433
+  Epoch 2 | Batch 30/534 | Loss: 2.0286 | Acc: 0.2729 | θ: 0.433
+  Epoch 2 | Batch 40/534 | Loss: 1.8057 | Acc: 0.2891 | θ: 0.433
+  Epoch 2 | Batch 50/534 | Loss: 1.9086 | Acc: 0.2687 | θ: 0.433
+  Epoch 2 | Batch 60/534 | Loss: 1.8140 | Acc: 0.2719 | θ: 0.433
+  Epoch 2 | Batch 70/534 | Loss: 1.8129 | Acc: 0.2768 | θ: 0.433
+  Epoch 2 | Batch 80/534 | Loss: 1.9156 | Acc: 0.2734 | θ: 0.433
+  Epoch 2 | Batch 90/534 | Loss: 1.8850 | Acc: 0.2743 | θ: 0.433
+  Epoch 2 | Batch 100/534 | Loss: 1.8005 | Acc: 0.2775 | θ: 0.433
+  Epoch 2 | Batch 110/534 | Loss: 1.8132 | Acc: 0.2807 | θ: 0.433
+  Epoch 2 | Batch 120/534 | Loss: 1.9449 | Acc: 0.2792 | θ: 0.433
+  Epoch 2 | Batch 130/534 | Loss: 1.8985 | Acc: 0.2798 | θ: 0.433
+  Epoch 2 | Batch 140/534 | Loss: 1.9440 | Acc: 0.2786 | θ: 0.433
+  Epoch 2 | Batch 150/534 | Loss: 1.8367 | Acc: 0.2783 | θ: 0.433
+  Epoch 2 | Batch 160/534 | Loss: 1.8192 | Acc: 0.2828 | θ: 0.433
+  Epoch 2 | Batch 170/534 | Loss: 1.9648 | Acc: 0.2838 | θ: 0.433
+  Epoch 2 | Batch 180/534 | Loss: 1.6307 | Acc: 0.2833 | θ: 0.433
+  Epoch 2 | Batch 190/534 | Loss: 1.9423 | Acc: 0.2809 | θ: 0.433
+  Epoch 2 | Batch 200/534 | Loss: 1.8739 | Acc: 0.2834 | θ: 0.433
+  Epoch 2 | Batch 210/534 | Loss: 1.7565 | Acc: 0.2860 | θ: 0.433
+  Epoch 2 | Batch 220/534 | Loss: 1.9772 | Acc: 0.2866 | θ: 0.433
+  Epoch 2 | Batch 230/534 | Loss: 1.5971 | Acc: 0.2883 | θ: 0.433
+  Epoch 2 | Batch 240/534 | Loss: 2.0409 | Acc: 0.2901 | θ: 0.433
+  Epoch 2 | Batch 250/534 | Loss: 2.1046 | Acc: 0.2908 | θ: 0.433
+  Epoch 2 | Batch 260/534 | Loss: 1.7862 | Acc: 0.2921 | θ: 0.433
+  Epoch 2 | Batch 270/534 | Loss: 1.9134 | Acc: 0.2928 | θ: 0.433
+  Epoch 2 | Batch 280/534 | Loss: 1.7811 | Acc: 0.2922 | θ: 0.433
+  Epoch 2 | Batch 290/534 | Loss: 1.9946 | Acc: 0.2940 | θ: 0.433
+  Epoch 2 | Batch 300/534 | Loss: 1.8199 | Acc: 0.2958 | θ: 0.433
+  Epoch 2 | Batch 310/534 | Loss: 1.8396 | Acc: 0.2938 | θ: 0.433
+  Epoch 2 | Batch 320/534 | Loss: 1.9083 | Acc: 0.2934 | θ: 0.433
+  Epoch 2 | Batch 330/534 | Loss: 1.8594 | Acc: 0.2913 | θ: 0.433
+  Epoch 2 | Batch 340/534 | Loss: 1.6757 | Acc: 0.2930 | θ: 0.433
+  Epoch 2 | Batch 350/534 | Loss: 1.8950 | Acc: 0.2952 | θ: 0.433
+  Epoch 2 | Batch 360/534 | Loss: 1.8827 | Acc: 0.2951 | θ: 0.433
+  Epoch 2 | Batch 370/534 | Loss: 2.0292 | Acc: 0.2953 | θ: 0.433
+  Epoch 2 | Batch 380/534 | Loss: 2.0017 | Acc: 0.2969 | θ: 0.433
+  Epoch 2 | Batch 390/534 | Loss: 2.0551 | Acc: 0.2984 | θ: 0.433
+  Epoch 2 | Batch 400/534 | Loss: 1.9852 | Acc: 0.2986 | θ: 0.433
+  Epoch 2 | Batch 410/534 | Loss: 1.8990 | Acc: 0.2974 | θ: 0.433
+  Epoch 2 | Batch 420/534 | Loss: 1.8347 | Acc: 0.2970 | θ: 0.433
+  Epoch 2 | Batch 430/534 | Loss: 1.7854 | Acc: 0.2988 | θ: 0.433
+  Epoch 2 | Batch 440/534 | Loss: 1.6272 | Acc: 0.2999 | θ: 0.433
+  Epoch 2 | Batch 450/534 | Loss: 1.7433 | Acc: 0.2986 | θ: 0.433
+  Epoch 2 | Batch 460/534 | Loss: 1.8519 | Acc: 0.2990 | θ: 0.433
+  Epoch 2 | Batch 470/534 | Loss: 1.6794 | Acc: 0.2997 | θ: 0.433
+  Epoch 2 | Batch 480/534 | Loss: 1.7511 | Acc: 0.2992 | θ: 0.433
+  Epoch 2 | Batch 490/534 | Loss: 1.7623 | Acc: 0.2978 | θ: 0.433
+  Epoch 2 | Batch 500/534 | Loss: 1.7472 | Acc: 0.2979 | θ: 0.433
+  Epoch 2 | Batch 510/534 | Loss: 1.8004 | Acc: 0.2973 | θ: 0.433
+  Epoch 2 | Batch 520/534 | Loss: 1.8272 | Acc: 0.2971 | θ: 0.433
+  Epoch 2 | Batch 530/534 | Loss: 1.8562 | Acc: 0.2981 | θ: 0.433
+  Val Top-1 Acc: 0.1263
+  Loss: 1.8684 | Train Acc: 0.2979 | LR: 0.000080
+  Firing rates: center_surround: 0.393 | sew_resnet_1: 0.638 | sew_resnet_2: 0.349
+  Grad norms: center_surround: 0.010071 | sew_resnet_1: 0.022349 | transition: 0.179828 | sew_resnet_2: 0.028370 | readout: 0.187201 | classifier: 0.267405
+  Learnable params: center_surround_tau: 0.2375 | center_surround_theta: 0.4283 | sew_resnet_1_lif1_tau: 0.2686 | sew_resnet_1_lif1_theta: 0.4261 | sew_resnet_1_lif2_tau: 0.2587 | sew_resnet_1_lif2_theta: 0.4308 | sew_resnet_2_lif1_tau: 0.2879 | sew_resnet_2_lif1_theta: 0.4356 | sew_resnet_2_lif2_tau: 0.2488 | sew_resnet_2_lif2_theta: 0.4270
+
+=== Epoch 4/10 ===
+  Epoch 3 | Batch 10/534 | Loss: 1.6287 | Acc: 0.2562 | θ: 0.500
+  Epoch 3 | Batch 20/534 | Loss: 1.8400 | Acc: 0.2406 | θ: 0.500
+  Epoch 3 | Batch 30/534 | Loss: 1.8713 | Acc: 0.2729 | θ: 0.500
+  Epoch 3 | Batch 40/534 | Loss: 1.9327 | Acc: 0.2734 | θ: 0.500
+  Epoch 3 | Batch 50/534 | Loss: 1.7054 | Acc: 0.2675 | θ: 0.500
+  Epoch 3 | Batch 60/534 | Loss: 1.9822 | Acc: 0.2729 | θ: 0.500
+  Epoch 3 | Batch 70/534 | Loss: 1.6576 | Acc: 0.2759 | θ: 0.500
+  Epoch 3 | Batch 80/534 | Loss: 1.8337 | Acc: 0.2789 | θ: 0.500
+  Epoch 3 | Batch 90/534 | Loss: 1.6875 | Acc: 0.2861 | θ: 0.500
+  Epoch 3 | Batch 100/534 | Loss: 1.9600 | Acc: 0.2894 | θ: 0.500
+  Epoch 3 | Batch 110/534 | Loss: 1.7692 | Acc: 0.2903 | θ: 0.500
+  Epoch 3 | Batch 120/534 | Loss: 1.7778 | Acc: 0.2911 | θ: 0.500
+  Epoch 3 | Batch 130/534 | Loss: 2.0001 | Acc: 0.2938 | θ: 0.500
+  Epoch 3 | Batch 140/534 | Loss: 1.8252 | Acc: 0.3009 | θ: 0.500
+  Epoch 3 | Batch 150/534 | Loss: 1.6771 | Acc: 0.3008 | θ: 0.500
+  Epoch 3 | Batch 160/534 | Loss: 1.7801 | Acc: 0.3000 | θ: 0.500
+  Epoch 3 | Batch 170/534 | Loss: 1.7631 | Acc: 0.3048 | θ: 0.500
+  Epoch 3 | Batch 180/534 | Loss: 1.9617 | Acc: 0.3052 | θ: 0.500
+  Epoch 3 | Batch 190/534 | Loss: 1.9567 | Acc: 0.3086 | θ: 0.500
+  Epoch 3 | Batch 200/534 | Loss: 2.0931 | Acc: 0.3097 | θ: 0.500
+  Epoch 3 | Batch 210/534 | Loss: 1.7637 | Acc: 0.3101 | θ: 0.500
+  Epoch 3 | Batch 220/534 | Loss: 1.9033 | Acc: 0.3111 | θ: 0.500
+  Epoch 3 | Batch 230/534 | Loss: 1.9983 | Acc: 0.3098 | θ: 0.500
+  Epoch 3 | Batch 240/534 | Loss: 1.8330 | Acc: 0.3086 | θ: 0.500
+  Epoch 3 | Batch 250/534 | Loss: 1.8379 | Acc: 0.3100 | θ: 0.500
+  Epoch 3 | Batch 260/534 | Loss: 1.9763 | Acc: 0.3108 | θ: 0.500
+  Epoch 3 | Batch 270/534 | Loss: 1.9103 | Acc: 0.3125 | θ: 0.500
+  Epoch 3 | Batch 280/534 | Loss: 2.0098 | Acc: 0.3118 | θ: 0.500
+  Epoch 3 | Batch 290/534 | Loss: 1.5362 | Acc: 0.3129 | θ: 0.500
+  Epoch 3 | Batch 300/534 | Loss: 2.0644 | Acc: 0.3121 | θ: 0.500
+  Epoch 3 | Batch 310/534 | Loss: 1.6264 | Acc: 0.3135 | θ: 0.500
+  Epoch 3 | Batch 320/534 | Loss: 2.0253 | Acc: 0.3133 | θ: 0.500
+  Epoch 3 | Batch 330/534 | Loss: 1.6963 | Acc: 0.3133 | θ: 0.500
+  Epoch 3 | Batch 340/534 | Loss: 1.8614 | Acc: 0.3118 | θ: 0.500
+  Epoch 3 | Batch 350/534 | Loss: 1.7182 | Acc: 0.3129 | θ: 0.500
+  Epoch 3 | Batch 360/534 | Loss: 1.9447 | Acc: 0.3127 | θ: 0.500
+  Epoch 3 | Batch 370/534 | Loss: 1.8960 | Acc: 0.3140 | θ: 0.500
+  Epoch 3 | Batch 380/534 | Loss: 1.4991 | Acc: 0.3161 | θ: 0.500
+  Epoch 3 | Batch 390/534 | Loss: 1.9014 | Acc: 0.3163 | θ: 0.500
+  Epoch 3 | Batch 400/534 | Loss: 1.6960 | Acc: 0.3175 | θ: 0.500
+  Epoch 3 | Batch 410/534 | Loss: 1.8135 | Acc: 0.3187 | θ: 0.500
+  Epoch 3 | Batch 420/534 | Loss: 1.7444 | Acc: 0.3186 | θ: 0.500
+  Epoch 3 | Batch 430/534 | Loss: 1.7318 | Acc: 0.3190 | θ: 0.500
+  Epoch 3 | Batch 440/534 | Loss: 1.8642 | Acc: 0.3189 | θ: 0.500
+  Epoch 3 | Batch 450/534 | Loss: 1.8497 | Acc: 0.3196 | θ: 0.500
+  Epoch 3 | Batch 460/534 | Loss: 2.0332 | Acc: 0.3196 | θ: 0.500
+  Epoch 3 | Batch 470/534 | Loss: 1.8554 | Acc: 0.3195 | θ: 0.500
+  Epoch 3 | Batch 480/534 | Loss: 1.9200 | Acc: 0.3191 | θ: 0.500
+  Epoch 3 | Batch 490/534 | Loss: 1.9613 | Acc: 0.3190 | θ: 0.500
+  Epoch 3 | Batch 500/534 | Loss: 1.9014 | Acc: 0.3176 | θ: 0.500
+  Epoch 3 | Batch 510/534 | Loss: 1.8878 | Acc: 0.3174 | θ: 0.500
+  Epoch 3 | Batch 520/534 | Loss: 1.7755 | Acc: 0.3185 | θ: 0.500
+  Epoch 3 | Batch 530/534 | Loss: 1.9161 | Acc: 0.3186 | θ: 0.500
+  Val Top-1 Acc: 0.1263
+  Loss: 1.8236 | Train Acc: 0.3193 | LR: 0.000066
+  Firing rates: center_surround: 0.348 | sew_resnet_1: 0.579 | sew_resnet_2: 0.324
+  Grad norms: center_surround: 0.012261 | sew_resnet_1: 0.022799 | transition: 0.199071 | sew_resnet_2: 0.029013 | readout: 0.183560 | classifier: 0.244425
+  Learnable params: center_surround_tau: 0.2378 | center_surround_theta: 0.4975 | sew_resnet_1_lif1_tau: 0.2605 | sew_resnet_1_lif1_theta: 0.4884 | sew_resnet_1_lif2_tau: 0.2555 | sew_resnet_1_lif2_theta: 0.4947 | sew_resnet_2_lif1_tau: 0.2951 | sew_resnet_2_lif1_theta: 0.5030 | sew_resnet_2_lif2_tau: 0.2430 | sew_resnet_2_lif2_theta: 0.4933
+
+=== Epoch 5/10 ===
+  Epoch 4 | Batch 10/534 | Loss: 1.9060 | Acc: 0.3875 | θ: 0.500
+  Epoch 4 | Batch 20/534 | Loss: 1.8868 | Acc: 0.3500 | θ: 0.500
+  Epoch 4 | Batch 30/534 | Loss: 1.7424 | Acc: 0.3333 | θ: 0.500
+  Epoch 4 | Batch 40/534 | Loss: 1.8645 | Acc: 0.3281 | θ: 0.500
+  Epoch 4 | Batch 50/534 | Loss: 1.6704 | Acc: 0.3475 | θ: 0.500
+  Epoch 4 | Batch 60/534 | Loss: 1.7032 | Acc: 0.3521 | θ: 0.500
+  Epoch 4 | Batch 70/534 | Loss: 1.7734 | Acc: 0.3527 | θ: 0.500
+  Epoch 4 | Batch 80/534 | Loss: 1.6019 | Acc: 0.3477 | θ: 0.500
+  Epoch 4 | Batch 90/534 | Loss: 1.8287 | Acc: 0.3438 | θ: 0.500
+  Epoch 4 | Batch 100/534 | Loss: 1.8393 | Acc: 0.3400 | θ: 0.500
+  Epoch 4 | Batch 110/534 | Loss: 1.5200 | Acc: 0.3409 | θ: 0.500
+  Epoch 4 | Batch 120/534 | Loss: 2.0808 | Acc: 0.3432 | θ: 0.500
+  Epoch 4 | Batch 130/534 | Loss: 1.7380 | Acc: 0.3433 | θ: 0.500
+  Epoch 4 | Batch 140/534 | Loss: 1.4510 | Acc: 0.3464 | θ: 0.500
+  Epoch 4 | Batch 150/534 | Loss: 1.7646 | Acc: 0.3483 | θ: 0.500
+  Epoch 4 | Batch 160/534 | Loss: 1.8784 | Acc: 0.3504 | θ: 0.500
+  Epoch 4 | Batch 170/534 | Loss: 1.6375 | Acc: 0.3482 | θ: 0.500
+  Epoch 4 | Batch 180/534 | Loss: 2.0382 | Acc: 0.3500 | θ: 0.500
+  Epoch 4 | Batch 190/534 | Loss: 1.8787 | Acc: 0.3497 | θ: 0.500
+  Epoch 4 | Batch 200/534 | Loss: 1.8848 | Acc: 0.3478 | θ: 0.500
+  Epoch 4 | Batch 210/534 | Loss: 1.7705 | Acc: 0.3476 | θ: 0.500
+  Epoch 4 | Batch 220/534 | Loss: 1.7137 | Acc: 0.3463 | θ: 0.500
+  Epoch 4 | Batch 230/534 | Loss: 1.7762 | Acc: 0.3465 | θ: 0.500
+  Epoch 4 | Batch 240/534 | Loss: 1.6169 | Acc: 0.3474 | θ: 0.500
+  Epoch 4 | Batch 250/534 | Loss: 1.7723 | Acc: 0.3443 | θ: 0.500
+  Epoch 4 | Batch 260/534 | Loss: 2.0242 | Acc: 0.3392 | θ: 0.500
+  Epoch 4 | Batch 270/534 | Loss: 1.8495 | Acc: 0.3382 | θ: 0.500
+  Epoch 4 | Batch 280/534 | Loss: 1.7673 | Acc: 0.3397 | θ: 0.500
+  Epoch 4 | Batch 290/534 | Loss: 1.6897 | Acc: 0.3409 | θ: 0.500
+  Epoch 4 | Batch 300/534 | Loss: 1.7229 | Acc: 0.3410 | θ: 0.500
+  Epoch 4 | Batch 310/534 | Loss: 1.7977 | Acc: 0.3417 | θ: 0.500
+  Epoch 4 | Batch 320/534 | Loss: 1.8212 | Acc: 0.3410 | θ: 0.500
+  Epoch 4 | Batch 330/534 | Loss: 1.7602 | Acc: 0.3413 | θ: 0.500
+  Epoch 4 | Batch 340/534 | Loss: 1.9011 | Acc: 0.3404 | θ: 0.500
+  Epoch 4 | Batch 350/534 | Loss: 2.0806 | Acc: 0.3420 | θ: 0.500
+  Epoch 4 | Batch 360/534 | Loss: 2.0931 | Acc: 0.3427 | θ: 0.500
+  Epoch 4 | Batch 370/534 | Loss: 1.8473 | Acc: 0.3436 | θ: 0.500
+  Epoch 4 | Batch 380/534 | Loss: 2.1521 | Acc: 0.3431 | θ: 0.500
+  Epoch 4 | Batch 390/534 | Loss: 1.6471 | Acc: 0.3425 | θ: 0.500
+  Epoch 4 | Batch 400/534 | Loss: 1.5294 | Acc: 0.3417 | θ: 0.500
+  Epoch 4 | Batch 410/534 | Loss: 1.6668 | Acc: 0.3416 | θ: 0.500
+  Epoch 4 | Batch 420/534 | Loss: 1.9587 | Acc: 0.3418 | θ: 0.500
+  Epoch 4 | Batch 430/534 | Loss: 1.8666 | Acc: 0.3424 | θ: 0.500
+  Epoch 4 | Batch 440/534 | Loss: 2.1414 | Acc: 0.3408 | θ: 0.500
+  Epoch 4 | Batch 450/534 | Loss: 1.7618 | Acc: 0.3411 | θ: 0.500
+  Epoch 4 | Batch 460/534 | Loss: 1.9785 | Acc: 0.3412 | θ: 0.500
+  Epoch 4 | Batch 470/534 | Loss: 1.5928 | Acc: 0.3415 | θ: 0.500
+  Epoch 4 | Batch 480/534 | Loss: 1.9579 | Acc: 0.3411 | θ: 0.500
+  Epoch 4 | Batch 490/534 | Loss: 1.9716 | Acc: 0.3420 | θ: 0.500
+  Epoch 4 | Batch 500/534 | Loss: 1.8116 | Acc: 0.3420 | θ: 0.500
+  Epoch 4 | Batch 510/534 | Loss: 1.7239 | Acc: 0.3423 | θ: 0.500
+  Epoch 4 | Batch 520/534 | Loss: 1.6659 | Acc: 0.3435 | θ: 0.500
+  Epoch 4 | Batch 530/534 | Loss: 1.7605 | Acc: 0.3420 | θ: 0.500
+  Val Top-1 Acc: 0.1263
+  Loss: 1.7821 | Train Acc: 0.3422 | LR: 0.000051
+  Firing rates: center_surround: 0.348 | sew_resnet_1: 0.578 | sew_resnet_2: 0.328
+  Grad norms: center_surround: 0.012927 | sew_resnet_1: 0.023016 | transition: 0.207536 | sew_resnet_2: 0.028569 | readout: 0.184420 | classifier: 0.225301
+  Learnable params: center_surround_tau: 0.2360 | center_surround_theta: 0.4968 | sew_resnet_1_lif1_tau: 0.2581 | sew_resnet_1_lif1_theta: 0.4948 | sew_resnet_1_lif2_tau: 0.2555 | sew_resnet_1_lif2_theta: 0.4984 | sew_resnet_2_lif1_tau: 0.3006 | sew_resnet_2_lif1_theta: 0.5033 | sew_resnet_2_lif2_tau: 0.2405 | sew_resnet_2_lif2_theta: 0.4967
+
+=== Epoch 6/10 ===
+  Epoch 5 | Batch 10/534 | Loss: 1.5601 | Acc: 0.3750 | θ: 0.500
+  Epoch 5 | Batch 20/534 | Loss: 1.7854 | Acc: 0.3406 | θ: 0.500
+  Epoch 5 | Batch 30/534 | Loss: 1.5659 | Acc: 0.3375 | θ: 0.500
+  Epoch 5 | Batch 40/534 | Loss: 1.6546 | Acc: 0.3312 | θ: 0.500
+  Epoch 5 | Batch 50/534 | Loss: 1.6615 | Acc: 0.3387 | θ: 0.500
+  Epoch 5 | Batch 60/534 | Loss: 1.5613 | Acc: 0.3427 | θ: 0.500
+  Epoch 5 | Batch 70/534 | Loss: 2.2446 | Acc: 0.3464 | θ: 0.500
+  Epoch 5 | Batch 80/534 | Loss: 1.9209 | Acc: 0.3375 | θ: 0.500
+  Epoch 5 | Batch 90/534 | Loss: 1.7237 | Acc: 0.3375 | θ: 0.500
+  Epoch 5 | Batch 100/534 | Loss: 1.8962 | Acc: 0.3344 | θ: 0.500
+  Epoch 5 | Batch 110/534 | Loss: 1.8450 | Acc: 0.3318 | θ: 0.500
+  Epoch 5 | Batch 120/534 | Loss: 1.6510 | Acc: 0.3417 | θ: 0.500
+  Epoch 5 | Batch 130/534 | Loss: 1.8294 | Acc: 0.3438 | θ: 0.500
+  Epoch 5 | Batch 140/534 | Loss: 1.7358 | Acc: 0.3469 | θ: 0.500
+  Epoch 5 | Batch 150/534 | Loss: 1.9267 | Acc: 0.3475 | θ: 0.500
+  Epoch 5 | Batch 160/534 | Loss: 1.8634 | Acc: 0.3465 | θ: 0.500
+  Epoch 5 | Batch 170/534 | Loss: 1.8110 | Acc: 0.3438 | θ: 0.500
+  Epoch 5 | Batch 180/534 | Loss: 1.7119 | Acc: 0.3434 | θ: 0.500
+  Epoch 5 | Batch 190/534 | Loss: 1.7144 | Acc: 0.3464 | θ: 0.500
+  Epoch 5 | Batch 200/534 | Loss: 1.7754 | Acc: 0.3484 | θ: 0.500
+  Epoch 5 | Batch 210/534 | Loss: 1.7930 | Acc: 0.3488 | θ: 0.500
+  Epoch 5 | Batch 220/534 | Loss: 1.9882 | Acc: 0.3477 | θ: 0.500
+  Epoch 5 | Batch 230/534 | Loss: 1.6091 | Acc: 0.3495 | θ: 0.500
+  Epoch 5 | Batch 240/534 | Loss: 1.8316 | Acc: 0.3479 | θ: 0.500
+  Epoch 5 | Batch 250/534 | Loss: 1.9578 | Acc: 0.3480 | θ: 0.500
+  Epoch 5 | Batch 260/534 | Loss: 1.5162 | Acc: 0.3486 | θ: 0.500
+  Epoch 5 | Batch 270/534 | Loss: 1.8357 | Acc: 0.3470 | θ: 0.500
+  Epoch 5 | Batch 280/534 | Loss: 1.5198 | Acc: 0.3460 | θ: 0.500
+  Epoch 5 | Batch 290/534 | Loss: 1.8248 | Acc: 0.3466 | θ: 0.500
+  Epoch 5 | Batch 300/534 | Loss: 1.7900 | Acc: 0.3467 | θ: 0.500
+  Epoch 5 | Batch 310/534 | Loss: 1.8048 | Acc: 0.3470 | θ: 0.500
+  Epoch 5 | Batch 320/534 | Loss: 1.6653 | Acc: 0.3465 | θ: 0.500
+  Epoch 5 | Batch 330/534 | Loss: 1.6256 | Acc: 0.3481 | θ: 0.500
+  Epoch 5 | Batch 340/534 | Loss: 1.8604 | Acc: 0.3467 | θ: 0.500
+  Epoch 5 | Batch 350/534 | Loss: 1.7806 | Acc: 0.3464 | θ: 0.500
+  Epoch 5 | Batch 360/534 | Loss: 1.5116 | Acc: 0.3477 | θ: 0.500
+  Epoch 5 | Batch 370/534 | Loss: 2.1836 | Acc: 0.3485 | θ: 0.500
+  Epoch 5 | Batch 380/534 | Loss: 1.5411 | Acc: 0.3495 | θ: 0.500
+  Epoch 5 | Batch 390/534 | Loss: 1.6254 | Acc: 0.3492 | θ: 0.500
+  Epoch 5 | Batch 400/534 | Loss: 1.5720 | Acc: 0.3486 | θ: 0.500
+  Epoch 5 | Batch 410/534 | Loss: 1.9256 | Acc: 0.3489 | θ: 0.500
+  Epoch 5 | Batch 420/534 | Loss: 1.7570 | Acc: 0.3476 | θ: 0.500
+  Epoch 5 | Batch 430/534 | Loss: 2.0276 | Acc: 0.3468 | θ: 0.500
+  Epoch 5 | Batch 440/534 | Loss: 1.7288 | Acc: 0.3470 | θ: 0.500
+  Epoch 5 | Batch 450/534 | Loss: 1.7433 | Acc: 0.3476 | θ: 0.500
+  Epoch 5 | Batch 460/534 | Loss: 1.7099 | Acc: 0.3482 | θ: 0.500
+  Epoch 5 | Batch 470/534 | Loss: 1.8068 | Acc: 0.3477 | θ: 0.500
+  Epoch 5 | Batch 480/534 | Loss: 1.7787 | Acc: 0.3478 | θ: 0.500
+  Epoch 5 | Batch 490/534 | Loss: 1.7490 | Acc: 0.3482 | θ: 0.500
+  Epoch 5 | Batch 500/534 | Loss: 1.8874 | Acc: 0.3470 | θ: 0.500
+  Epoch 5 | Batch 510/534 | Loss: 1.6513 | Acc: 0.3475 | θ: 0.500
+  Epoch 5 | Batch 520/534 | Loss: 1.9655 | Acc: 0.3478 | θ: 0.500
+  Epoch 5 | Batch 530/534 | Loss: 1.9000 | Acc: 0.3476 | θ: 0.500
+  Val Top-1 Acc: 0.1263
+  Loss: 1.7532 | Train Acc: 0.3483 | LR: 0.000035
+  Firing rates: center_surround: 0.347 | sew_resnet_1: 0.579 | sew_resnet_2: 0.328
+  Grad norms: center_surround: 0.013895 | sew_resnet_1: 0.023613 | transition: 0.213144 | sew_resnet_2: 0.028794 | readout: 0.183468 | classifier: 0.214990
+  Learnable params: center_surround_tau: 0.2358 | center_surround_theta: 0.4993 | sew_resnet_1_lif1_tau: 0.2563 | sew_resnet_1_lif1_theta: 0.4962 | sew_resnet_1_lif2_tau: 0.2541 | sew_resnet_1_lif2_theta: 0.4976 | sew_resnet_2_lif1_tau: 0.3053 | sew_resnet_2_lif1_theta: 0.5020 | sew_resnet_2_lif2_tau: 0.2374 | sew_resnet_2_lif2_theta: 0.4964
+
+=== Epoch 7/10 ===
+  Epoch 6 | Batch 10/534 | Loss: 1.9195 | Acc: 0.3375 | θ: 0.500
+  Epoch 6 | Batch 20/534 | Loss: 2.0453 | Acc: 0.3500 | θ: 0.500
+  Epoch 6 | Batch 30/534 | Loss: 1.8932 | Acc: 0.3479 | θ: 0.500
+  Epoch 6 | Batch 40/534 | Loss: 1.3782 | Acc: 0.3563 | θ: 0.500
+  Epoch 6 | Batch 50/534 | Loss: 1.7919 | Acc: 0.3713 | θ: 0.500
+  Epoch 6 | Batch 60/534 | Loss: 1.8397 | Acc: 0.3719 | θ: 0.500
+  Epoch 6 | Batch 70/534 | Loss: 1.8446 | Acc: 0.3786 | θ: 0.500
+  Epoch 6 | Batch 80/534 | Loss: 1.8487 | Acc: 0.3773 | θ: 0.500
+  Epoch 6 | Batch 90/534 | Loss: 1.8932 | Acc: 0.3722 | θ: 0.500
+  Epoch 6 | Batch 100/534 | Loss: 1.9109 | Acc: 0.3663 | θ: 0.500
+  Epoch 6 | Batch 110/534 | Loss: 1.8351 | Acc: 0.3682 | θ: 0.500
+  Epoch 6 | Batch 120/534 | Loss: 1.7727 | Acc: 0.3734 | θ: 0.500
+  Epoch 6 | Batch 130/534 | Loss: 1.7608 | Acc: 0.3721 | θ: 0.500
+  Epoch 6 | Batch 140/534 | Loss: 1.9427 | Acc: 0.3714 | θ: 0.500
+  Epoch 6 | Batch 150/534 | Loss: 1.8024 | Acc: 0.3700 | θ: 0.500
+  Epoch 6 | Batch 160/534 | Loss: 1.6328 | Acc: 0.3699 | θ: 0.500
+  Epoch 6 | Batch 170/534 | Loss: 1.7063 | Acc: 0.3688 | θ: 0.500
+  Epoch 6 | Batch 180/534 | Loss: 1.6733 | Acc: 0.3688 | θ: 0.500
+  Epoch 6 | Batch 190/534 | Loss: 1.5099 | Acc: 0.3658 | θ: 0.500
+  Epoch 6 | Batch 200/534 | Loss: 1.8313 | Acc: 0.3666 | θ: 0.500
+  Epoch 6 | Batch 210/534 | Loss: 1.5496 | Acc: 0.3682 | θ: 0.500
+  Epoch 6 | Batch 220/534 | Loss: 1.8467 | Acc: 0.3659 | θ: 0.500
+  Epoch 6 | Batch 230/534 | Loss: 1.6564 | Acc: 0.3655 | θ: 0.500
+  Epoch 6 | Batch 240/534 | Loss: 1.7957 | Acc: 0.3648 | θ: 0.500
+  Epoch 6 | Batch 250/534 | Loss: 1.8195 | Acc: 0.3665 | θ: 0.500
+  Epoch 6 | Batch 260/534 | Loss: 1.9862 | Acc: 0.3651 | θ: 0.500
+  Epoch 6 | Batch 270/534 | Loss: 1.7128 | Acc: 0.3634 | θ: 0.500
+  Epoch 6 | Batch 280/534 | Loss: 1.5819 | Acc: 0.3634 | θ: 0.500
+  Epoch 6 | Batch 290/534 | Loss: 1.8723 | Acc: 0.3640 | θ: 0.500
+  Epoch 6 | Batch 300/534 | Loss: 1.6536 | Acc: 0.3650 | θ: 0.500
+  Epoch 6 | Batch 310/534 | Loss: 1.6848 | Acc: 0.3643 | θ: 0.500
+  Epoch 6 | Batch 320/534 | Loss: 1.6605 | Acc: 0.3652 | θ: 0.500
+  Epoch 6 | Batch 330/534 | Loss: 1.7380 | Acc: 0.3640 | θ: 0.500
+  Epoch 6 | Batch 340/534 | Loss: 1.6054 | Acc: 0.3636 | θ: 0.500
+  Epoch 6 | Batch 350/534 | Loss: 2.0376 | Acc: 0.3627 | θ: 0.500
+  Epoch 6 | Batch 360/534 | Loss: 1.9170 | Acc: 0.3642 | θ: 0.500
+  Epoch 6 | Batch 370/534 | Loss: 1.8865 | Acc: 0.3644 | θ: 0.500
+  Epoch 6 | Batch 380/534 | Loss: 1.5840 | Acc: 0.3655 | θ: 0.500
+  Epoch 6 | Batch 390/534 | Loss: 1.7543 | Acc: 0.3651 | θ: 0.500
+  Epoch 6 | Batch 400/534 | Loss: 1.6964 | Acc: 0.3644 | θ: 0.500
+  Epoch 6 | Batch 410/534 | Loss: 1.7540 | Acc: 0.3639 | θ: 0.500
+  Epoch 6 | Batch 420/534 | Loss: 1.8842 | Acc: 0.3632 | θ: 0.500
+  Epoch 6 | Batch 430/534 | Loss: 1.6075 | Acc: 0.3628 | θ: 0.500
+  Epoch 6 | Batch 440/534 | Loss: 1.6841 | Acc: 0.3626 | θ: 0.500
+  Epoch 6 | Batch 450/534 | Loss: 1.3449 | Acc: 0.3622 | θ: 0.500
+  Epoch 6 | Batch 460/534 | Loss: 1.6695 | Acc: 0.3622 | θ: 0.500
+  Epoch 6 | Batch 470/534 | Loss: 1.9130 | Acc: 0.3626 | θ: 0.500
+  Epoch 6 | Batch 480/534 | Loss: 1.3950 | Acc: 0.3630 | θ: 0.500
+  Epoch 6 | Batch 490/534 | Loss: 1.7699 | Acc: 0.3625 | θ: 0.500
+  Epoch 6 | Batch 500/534 | Loss: 1.6911 | Acc: 0.3623 | θ: 0.500
+  Epoch 6 | Batch 510/534 | Loss: 1.7883 | Acc: 0.3619 | θ: 0.500
+  Epoch 6 | Batch 520/534 | Loss: 1.6015 | Acc: 0.3617 | θ: 0.500
+  Epoch 6 | Batch 530/534 | Loss: 1.8114 | Acc: 0.3625 | θ: 0.500
+  Val Top-1 Acc: 0.1263
+  Loss: 1.7348 | Train Acc: 0.3625 | LR: 0.000021
+  Firing rates: center_surround: 0.347 | sew_resnet_1: 0.582 | sew_resnet_2: 0.327
+  Grad norms: center_surround: 0.014050 | sew_resnet_1: 0.023709 | transition: 0.216553 | sew_resnet_2: 0.029800 | readout: 0.184156 | classifier: 0.199770
+  Learnable params: center_surround_tau: 0.2357 | center_surround_theta: 0.4992 | sew_resnet_1_lif1_tau: 0.2557 | sew_resnet_1_lif1_theta: 0.4978 | sew_resnet_1_lif2_tau: 0.2531 | sew_resnet_1_lif2_theta: 0.4983 | sew_resnet_2_lif1_tau: 0.3074 | sew_resnet_2_lif1_theta: 0.5009 | sew_resnet_2_lif2_tau: 0.2364 | sew_resnet_2_lif2_theta: 0.4985
+
+=== Epoch 8/10 ===
+  Epoch 7 | Batch 10/534 | Loss: 1.6468 | Acc: 0.3500 | θ: 0.500
+  Epoch 7 | Batch 20/534 | Loss: 1.5911 | Acc: 0.3563 | θ: 0.500
+  Epoch 7 | Batch 30/534 | Loss: 1.8672 | Acc: 0.3542 | θ: 0.500
+  Epoch 7 | Batch 40/534 | Loss: 1.6462 | Acc: 0.3500 | θ: 0.500
+  Epoch 7 | Batch 50/534 | Loss: 1.7560 | Acc: 0.3625 | θ: 0.500
+  Epoch 7 | Batch 60/534 | Loss: 1.8142 | Acc: 0.3635 | θ: 0.500
+  Epoch 7 | Batch 70/534 | Loss: 1.9229 | Acc: 0.3723 | θ: 0.500
+  Epoch 7 | Batch 80/534 | Loss: 1.7244 | Acc: 0.3750 | θ: 0.500
+  Epoch 7 | Batch 90/534 | Loss: 1.6826 | Acc: 0.3750 | θ: 0.500
+  Epoch 7 | Batch 100/534 | Loss: 1.7287 | Acc: 0.3725 | θ: 0.500
+  Epoch 7 | Batch 110/534 | Loss: 1.7734 | Acc: 0.3739 | θ: 0.500
+  Epoch 7 | Batch 120/534 | Loss: 1.5603 | Acc: 0.3755 | θ: 0.500
+  Epoch 7 | Batch 130/534 | Loss: 1.8196 | Acc: 0.3692 | θ: 0.500
+  Epoch 7 | Batch 140/534 | Loss: 2.0467 | Acc: 0.3661 | θ: 0.500
+  Epoch 7 | Batch 150/534 | Loss: 1.4346 | Acc: 0.3642 | θ: 0.500
+  Epoch 7 | Batch 160/534 | Loss: 1.5883 | Acc: 0.3629 | θ: 0.500
+  Epoch 7 | Batch 170/534 | Loss: 2.1265 | Acc: 0.3647 | θ: 0.500
+  Epoch 7 | Batch 180/534 | Loss: 1.6686 | Acc: 0.3681 | θ: 0.500
+  Epoch 7 | Batch 190/534 | Loss: 1.8569 | Acc: 0.3678 | θ: 0.500
+  Epoch 7 | Batch 200/534 | Loss: 1.6651 | Acc: 0.3653 | θ: 0.500
+  Epoch 7 | Batch 210/534 | Loss: 1.4148 | Acc: 0.3682 | θ: 0.500
+Traceback (most recent call last):
+  File "/Users/chenxutian/DRPIE/raw2perception/experiments/phase0-sg-pilot/src/train_pilot.py", line 445, in <module>
+    main()
+    ~~~~^^
+  File "/Users/chenxutian/DRPIE/raw2perception/experiments/phase0-sg-pilot/src/train_pilot.py", line 393, in main
+    metrics = train_one_epoch(
+        model=model,
+    ...<6 lines>...
+        grad_clip=train_cfg["grad_clip"],
+    )
+  File "/Users/chenxutian/DRPIE/raw2perception/experiments/phase0-sg-pilot/src/train_pilot.py", line 155, in train_one_epoch
+    for batch_idx, (data, labels) in enumerate(loader):
+                                     ~~~~~~~~~^^^^^^^^
+  File "/Users/chenxutian/DRPIE/raw2perception/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+    data = self._next_data()
+  File "/Users/chenxutian/DRPIE/raw2perception/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 1505, in _next_data
+    idx, data = self._get_data()
+                ~~~~~~~~~~~~~~^^
+  File "/Users/chenxutian/DRPIE/raw2perception/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 1464, in _get_data
+    success, data = self._try_get_data()
+                    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/chenxutian/DRPIE/raw2perception/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 1291, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 120, in get
+    return _ForkingPickler.loads(res)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/chenxutian/DRPIE/raw2perception/.venv/lib/python3.14/site-packages/torch/multiprocessing/reductions.py", line 555, in rebuild_storage_filename
+    storage = torch.UntypedStorage._new_shared_filename_cpu(manager, handle, size)
+RuntimeError: Shared memory manager connection has timed out
+Exception raised from recv at /Users/runner/work/pytorch/pytorch/torch/lib/libshm/../../../torch/lib/libshm/socket.h:67 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) + 52 (0x108720b10 in libc10.dylib)
+frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, char const*) + 200 (0x10871e064 in libc10.dylib)
+frame #2: Socket::recv(void*, unsigned long) + 324 (0x1083ce74c in libshm.dylib)
+frame #3: THManagedMapAllocatorInit::THManagedMapAllocatorInit(char const*, char const*) + 1780 (0x1083cb9d0 in libshm.dylib)
+frame #4: THManagedMapAllocator::makeDataPtr(char const*, char const*, int, unsigned long) + 68 (0x1083cc114 in libshm.dylib)
+frame #5: THPStorage_newSharedFilename(_object*, _object*) + 276 (0x10a78be20 in libtorch_python.dylib)
+frame #6: cfunction_call + 108 (0x102f52458 in Python)
+frame #7: _PyObject_MakeTpCall + 120 (0x102ee9b78 in Python)
+frame #8: _PyEval_EvalFrameDefault + 12916 (0x10301cdd4 in Python)
+frame #9: _PyEval_Vector + 268 (0x10301985c in Python)
+frame #10: load + 2056 (0x107b8dd58 in _pickle.cpython-314-darwin.so)
+frame #11: _pickle_loads + 224 (0x107b852a0 in _pickle.cpython-314-darwin.so)
+frame #12: _PyEval_EvalFrameDefault + 7256 (0x10301b7b8 in Python)
+frame #13: _PyEval_Vector + 268 (0x10301985c in Python)
+frame #14: vectorcall_method + 156 (0x102f89054 in Python)
+frame #15: slot_tp_iternext + 60 (0x102f93180 in Python)
+frame #16: enum_next + 44 (0x102efc0d4 in Python)
+frame #17: _PyEval_EvalFrameDefault + 3368 (0x10301a888 in Python)
+frame #18: PyEval_EvalCode + 248 (0x103019664 in Python)
+frame #19: run_mod + 172 (0x103091324 in Python)
+frame #20: pyrun_file + 164 (0x10308fc90 in Python)
+frame #21: _PyRun_SimpleFileObject + 256 (0x10308f214 in Python)
+frame #22: _PyRun_AnyFileObject + 80 (0x10308ee78 in Python)
+frame #23: pymain_run_file_obj + 164 (0x1030bd51c in Python)
+frame #24: pymain_run_file + 72 (0x1030bd26c in Python)
+frame #25: Py_RunMain + 1048 (0x1030bca5c in Python)
+frame #26: pymain_main + 232 (0x1030bcdcc in Python)
+frame #27: Py_BytesMain + 40 (0x1030bce68 in Python)
+frame #28: start + 7184 (0x18aea1d54 in dyld)
+
+libc++abi: terminating due to uncaught exception of type std::__1::system_error: Broken pipe

@@ -15,3 +15,12 @@ __pycache__/
 # Temporary files
 *.tmp
 *.bak
+
+# Large datasets (regenerate via data/prepare_synthetic.py)
+experiments/phase0-sg-pilot/data/SynRAW/
+experiments/phase0-sg-pilot/data/imagenette/
+
+# Model checkpoints
+experiments/phase0-sg-pilot/checkpoints/
+*.pt
+*.pth

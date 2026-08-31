@@ -1,0 +1,114 @@
+# Phase 0 Pilot Configuration — LOD REAL-DATA RE-RUN
+# Copy of configs/config.yaml (frozen) with ONLY data-source changes.
+# Model / training / augmentation hyperparameters are IDENTICAL to the frozen
+# config so SynRAW and LOD results are directly comparable.
+
+# Experiment metadata
+experiment_name: "phase0_sg_convergence_pilot_lod"
+block: "B0"
+milestone: "M1"
+runs: ["R004L", "R005L", "R006L", "R006Lb"]
+
+# Data
+data:
+  # REAL LOD data (BMVC 2021, Hong et al.) — replaces SynRAW substitute.
+  # Provenance: RAW_Dark.zip (2230 short-exposure low-light images, Canon 5D
+  # Mark IV), 8-bit demosaiced RGB 1200x800, re-mosaicked to RGGB by
+  # data/prepare_lod.py (CFA sampling). True CR2 (all_raw, ~200GB) deferred
+  # to GPU server; deviation recorded in PHASE0_GATE_VERDICT.md.
+  dataset: "LOD_real"
+  task: "classification"  # 8-class, dominant-object label from VOC XML
+  num_classes: 8
+  split: [0.8, 0.1, 0.1]  # train / val / test (frozen R5)
+  data_dir: "data/LOD"
+  input_channels: 4  # RGGB Bayer packed (re-mosaicked from 8-bit RGB)
+  input_size: [128, 128]  # crop size (local MPS limit; restore 256 on GPU server)
+
+# SNN Model — identical to frozen config
+model:
+  system_a:
+    encoding: "poisson_bernoulli"
+    T: 4
+    surrogate: "atan"
+    surrogate_alpha: 2.0
+    center_surround:
+      enabled: true
+      init: "dog"
+      in_channels: 4
+      out_channels: 32
+      kernel_size: 5
+    sew_resnet:
+      num_blocks: 2
+      channels: [32, 64]
+      kernel_size: 3
+    lif:
+      tau: 0.25
+      theta: 0.5
+    readout:
+      type: "rate"
+      dim: 128
+    classifier:
+      type: "linear"
+      in_features: 128
+      out_features: 8
+  system_b:
+    encoding: "mu_law"
+    frontend: "none"
+    classifier:
+      type: "linear"
+      in_features: 128
+      out_features: 8
+
+# Training — identical to frozen config
+training:
+  epochs: 10
+  batch_size: 16
+  optimizer: "AdamW"
+  lr: 1.0e-4
+  weight_decay: 0.05
+  grad_clip: 1.0
+  schedule: "cosine"
+  warmup_epochs: 0
+
+theta_warmup:
+  enabled: true
+  start: 0.3
+  end: 0.5
+  epochs: 3
+
+# Augmentation — identical to frozen config
+augmentation:
+  gain_scaling:
+    enabled: true
+    range: [0.5, 2.0]
+  black_level_jitter:
+    enabled: true
+    max_jitter: 2
+  random_crop:
+    enabled: true
+    size: [256, 256]
+  horizontal_flip:
+    enabled: true
+    p: 0.5
+
+# Evaluation
+evaluation:
+  metrics: ["top1_acc", "loss_curve", "grad_norm", "firing_rate", "saturation_rate"]
+  bootstrap_ci: true
+  bootstrap_samples: 1000
+
+# Seeds
+seeds: [42, 123, 456]
+
+# Hardware
+hardware:
+  gpu_count: 0  # local MacBook Pro MPS
+  gpu_memory_gb: 24
+
+# Logging
+logging:
+  log_dir: "logs"
+  results_dir: "results_lod"
+  checkpoint_dir: "checkpoints_lod"
+  log_interval: 10
+  eval_interval: 1

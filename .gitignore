@@ -16,9 +16,10 @@ __pycache__/
 *.tmp
 *.bak
 
-# Large datasets (regenerate via data/prepare_synthetic.py)
+# Large datasets (regenerate via data/prepare_synthetic.py / prepare_lod.py)
 experiments/phase0-sg-pilot/data/SynRAW/
 experiments/phase0-sg-pilot/data/imagenette/
+experiments/phase0-sg-pilot/data/LOD/
 
 # Model checkpoints
 experiments/phase0-sg-pilot/checkpoints/

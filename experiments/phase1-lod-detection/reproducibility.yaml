@@ -1,0 +1,37 @@
+# === 可复现性配置 — phase1-lod-detection ===
+# 项目初始化时生成，实验过程中不修改
+
+seeds: [42, 123, 456]
+default_seed: 42
+
+# 环境（本机自动检测填入）
+python_version: TBD
+pytorch_version: TBD
+cuda_version: N/A (MPS)
+hardware: MacBook Pro M-series, 24GB unified memory, MPS backend
+
+# 评估固定参数（SNN 与 Direct 对照完全一致）
+eval_settings:
+  input_size: [128, 128]
+  iou_threshold: 0.5
+  score_threshold: 0.05
+  max_dets_per_image: 100
+  nms_threshold: 0.5
+  difficult_handling: ignore
+  model_selection: best val mAP@0.5
+  eval_splits: [val, test]
+
+# 训练固定参数
+train_settings:
+  epochs: 15
+  batch_size: 8
+  T: 4
+  surrogate: atan
+  surrogate_alpha: 2.0
+  theta_warmup: {start: 0.3, end: 0.5, epochs: 3}
+  phase_A: {epochs: [0, 4], w_det: 0.3, w_recon: 0.7}
+  phase_B: {epochs: [5, 14], w_det: 1.0, w_recon: 0.1}
+  optimizer: AdamW
+  lr: 1.0e-4
+  weight_decay: 0.05
+  grad_clip: 1.0

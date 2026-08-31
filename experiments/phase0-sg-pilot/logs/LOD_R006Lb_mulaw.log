@@ -1,0 +1,169 @@
+Device: mps
+Dataset sizes: train=1780, val=219, test=231
+μ-law baseline parameters: 1,928
+
+=== Epoch 1/10 ===
+  Epoch 0 | Batch 10/111 | Loss: 2.2356 | Acc: 0.0875 | θ: 0.300
+  Epoch 0 | Batch 20/111 | Loss: 2.0740 | Acc: 0.1250 | θ: 0.300
+  Epoch 0 | Batch 30/111 | Loss: 2.0947 | Acc: 0.1333 | θ: 0.300
+  Epoch 0 | Batch 40/111 | Loss: 1.9910 | Acc: 0.1562 | θ: 0.300
+  Epoch 0 | Batch 50/111 | Loss: 2.0339 | Acc: 0.1762 | θ: 0.300
+  Epoch 0 | Batch 60/111 | Loss: 1.9707 | Acc: 0.1927 | θ: 0.300
+  Epoch 0 | Batch 70/111 | Loss: 1.9565 | Acc: 0.2027 | θ: 0.300
+  Epoch 0 | Batch 80/111 | Loss: 1.9864 | Acc: 0.2086 | θ: 0.300
+  Epoch 0 | Batch 90/111 | Loss: 2.0979 | Acc: 0.2125 | θ: 0.300
+  Epoch 0 | Batch 100/111 | Loss: 1.8439 | Acc: 0.2263 | θ: 0.300
+  Epoch 0 | Batch 110/111 | Loss: 1.9623 | Acc: 0.2307 | θ: 0.300
+  Val Top-1 Acc: 0.3196
+  Loss: 2.0433 | Train Acc: 0.2320 | LR: 0.000098
+  Grad norms: encoder: 0.099401 | classifier: 0.551628
+
+=== Epoch 2/10 ===
+  Epoch 1 | Batch 10/111 | Loss: 2.0803 | Acc: 0.3063 | θ: 0.367
+  Epoch 1 | Batch 20/111 | Loss: 2.0110 | Acc: 0.3094 | θ: 0.367
+  Epoch 1 | Batch 30/111 | Loss: 1.9047 | Acc: 0.3146 | θ: 0.367
+  Epoch 1 | Batch 40/111 | Loss: 1.9982 | Acc: 0.3172 | θ: 0.367
+  Epoch 1 | Batch 50/111 | Loss: 1.9761 | Acc: 0.3212 | θ: 0.367
+  Epoch 1 | Batch 60/111 | Loss: 1.8361 | Acc: 0.3302 | θ: 0.367
+  Epoch 1 | Batch 70/111 | Loss: 2.0021 | Acc: 0.3312 | θ: 0.367
+  Epoch 1 | Batch 80/111 | Loss: 1.9606 | Acc: 0.3187 | θ: 0.367
+  Epoch 1 | Batch 90/111 | Loss: 2.0763 | Acc: 0.3299 | θ: 0.367
+  Epoch 1 | Batch 100/111 | Loss: 1.9526 | Acc: 0.3312 | θ: 0.367
+  Epoch 1 | Batch 110/111 | Loss: 1.9392 | Acc: 0.3324 | θ: 0.367
+  Val Top-1 Acc: 0.3470
+  Loss: 1.9382 | Train Acc: 0.3322 | LR: 0.000091
+  Grad norms: encoder: 0.101930 | classifier: 0.545301
+
+=== Epoch 3/10 ===
+  Epoch 2 | Batch 10/111 | Loss: 1.9069 | Acc: 0.3563 | θ: 0.433
+  Epoch 2 | Batch 20/111 | Loss: 1.8309 | Acc: 0.3563 | θ: 0.433
+  Epoch 2 | Batch 30/111 | Loss: 1.8001 | Acc: 0.3521 | θ: 0.433
+  Epoch 2 | Batch 40/111 | Loss: 1.7705 | Acc: 0.3469 | θ: 0.433
+  Epoch 2 | Batch 50/111 | Loss: 1.7333 | Acc: 0.3563 | θ: 0.433
+  Epoch 2 | Batch 60/111 | Loss: 1.8436 | Acc: 0.3521 | θ: 0.433
+  Epoch 2 | Batch 70/111 | Loss: 1.8028 | Acc: 0.3580 | θ: 0.433
+  Epoch 2 | Batch 80/111 | Loss: 2.0094 | Acc: 0.3555 | θ: 0.433
+  Epoch 2 | Batch 90/111 | Loss: 1.9351 | Acc: 0.3569 | θ: 0.433
+  Epoch 2 | Batch 100/111 | Loss: 1.8569 | Acc: 0.3525 | θ: 0.433
+  Epoch 2 | Batch 110/111 | Loss: 1.8199 | Acc: 0.3489 | θ: 0.433
+  Val Top-1 Acc: 0.3470
+  Loss: 1.8824 | Train Acc: 0.3474 | LR: 0.000080
+  Grad norms: encoder: 0.110006 | classifier: 0.530792
+
+=== Epoch 4/10 ===
+  Epoch 3 | Batch 10/111 | Loss: 1.9915 | Acc: 0.3750 | θ: 0.500
+  Epoch 3 | Batch 20/111 | Loss: 1.7064 | Acc: 0.3875 | θ: 0.500
+  Epoch 3 | Batch 30/111 | Loss: 1.8896 | Acc: 0.3750 | θ: 0.500
+  Epoch 3 | Batch 40/111 | Loss: 1.8193 | Acc: 0.3719 | θ: 0.500
+  Epoch 3 | Batch 50/111 | Loss: 1.7067 | Acc: 0.3725 | θ: 0.500
+  Epoch 3 | Batch 60/111 | Loss: 1.8478 | Acc: 0.3708 | θ: 0.500
+  Epoch 3 | Batch 70/111 | Loss: 1.8840 | Acc: 0.3589 | θ: 0.500
+  Epoch 3 | Batch 80/111 | Loss: 1.8871 | Acc: 0.3625 | θ: 0.500
+  Epoch 3 | Batch 90/111 | Loss: 1.9024 | Acc: 0.3611 | θ: 0.500
+  Epoch 3 | Batch 100/111 | Loss: 1.7738 | Acc: 0.3600 | θ: 0.500
+  Epoch 3 | Batch 110/111 | Loss: 1.9295 | Acc: 0.3585 | θ: 0.500
+  Val Top-1 Acc: 0.3653
+  Loss: 1.8506 | Train Acc: 0.3575 | LR: 0.000066
+  Grad norms: encoder: 0.108549 | classifier: 0.529371
+
+=== Epoch 5/10 ===
+  Epoch 4 | Batch 10/111 | Loss: 1.7421 | Acc: 0.3750 | θ: 0.500
+  Epoch 4 | Batch 20/111 | Loss: 2.0061 | Acc: 0.3594 | θ: 0.500
+  Epoch 4 | Batch 30/111 | Loss: 1.6649 | Acc: 0.3563 | θ: 0.500
+  Epoch 4 | Batch 40/111 | Loss: 1.7424 | Acc: 0.3531 | θ: 0.500
+  Epoch 4 | Batch 50/111 | Loss: 1.8199 | Acc: 0.3600 | θ: 0.500
+  Epoch 4 | Batch 60/111 | Loss: 1.6291 | Acc: 0.3781 | θ: 0.500
+  Epoch 4 | Batch 70/111 | Loss: 1.9084 | Acc: 0.3705 | θ: 0.500
+  Epoch 4 | Batch 80/111 | Loss: 1.7155 | Acc: 0.3750 | θ: 0.500
+  Epoch 4 | Batch 90/111 | Loss: 2.1130 | Acc: 0.3694 | θ: 0.500
+  Epoch 4 | Batch 100/111 | Loss: 1.6548 | Acc: 0.3700 | θ: 0.500
+  Epoch 4 | Batch 110/111 | Loss: 1.9775 | Acc: 0.3653 | θ: 0.500
+  Val Top-1 Acc: 0.3653
+  Loss: 1.8445 | Train Acc: 0.3654 | LR: 0.000051
+  Grad norms: encoder: 0.110343 | classifier: 0.531840
+
+=== Epoch 6/10 ===
+  Epoch 5 | Batch 10/111 | Loss: 1.6725 | Acc: 0.3438 | θ: 0.500
+  Epoch 5 | Batch 20/111 | Loss: 2.0224 | Acc: 0.3688 | θ: 0.500
+  Epoch 5 | Batch 30/111 | Loss: 1.7262 | Acc: 0.3521 | θ: 0.500
+  Epoch 5 | Batch 40/111 | Loss: 1.9474 | Acc: 0.3484 | θ: 0.500
+  Epoch 5 | Batch 50/111 | Loss: 2.0921 | Acc: 0.3463 | θ: 0.500
+  Epoch 5 | Batch 60/111 | Loss: 1.8895 | Acc: 0.3552 | θ: 0.500
+  Epoch 5 | Batch 70/111 | Loss: 2.0412 | Acc: 0.3571 | θ: 0.500
+  Epoch 5 | Batch 80/111 | Loss: 1.8080 | Acc: 0.3656 | θ: 0.500
+  Epoch 5 | Batch 90/111 | Loss: 1.7515 | Acc: 0.3660 | θ: 0.500
+  Epoch 5 | Batch 100/111 | Loss: 1.6458 | Acc: 0.3738 | θ: 0.500
+  Epoch 5 | Batch 110/111 | Loss: 1.8892 | Acc: 0.3761 | θ: 0.500
+  Val Top-1 Acc: 0.3836
+  Loss: 1.8154 | Train Acc: 0.3778 | LR: 0.000035
+  Grad norms: encoder: 0.107187 | classifier: 0.533364
+
+=== Epoch 7/10 ===
+  Epoch 6 | Batch 10/111 | Loss: 1.8975 | Acc: 0.3625 | θ: 0.500
+  Epoch 6 | Batch 20/111 | Loss: 1.8580 | Acc: 0.3625 | θ: 0.500
+  Epoch 6 | Batch 30/111 | Loss: 1.9415 | Acc: 0.3750 | θ: 0.500
+  Epoch 6 | Batch 40/111 | Loss: 2.0255 | Acc: 0.3719 | θ: 0.500
+  Epoch 6 | Batch 50/111 | Loss: 1.9175 | Acc: 0.3775 | θ: 0.500
+  Epoch 6 | Batch 60/111 | Loss: 1.6512 | Acc: 0.3792 | θ: 0.500
+  Epoch 6 | Batch 70/111 | Loss: 1.8345 | Acc: 0.3795 | θ: 0.500
+  Epoch 6 | Batch 80/111 | Loss: 1.4898 | Acc: 0.3789 | θ: 0.500
+  Epoch 6 | Batch 90/111 | Loss: 1.8881 | Acc: 0.3792 | θ: 0.500
+  Epoch 6 | Batch 100/111 | Loss: 1.7111 | Acc: 0.3762 | θ: 0.500
+  Epoch 6 | Batch 110/111 | Loss: 1.6388 | Acc: 0.3778 | θ: 0.500
+  Val Top-1 Acc: 0.3699
+  Loss: 1.8264 | Train Acc: 0.3767 | LR: 0.000021
+  Grad norms: encoder: 0.112580 | classifier: 0.527876
+
+=== Epoch 8/10 ===
+  Epoch 7 | Batch 10/111 | Loss: 1.6976 | Acc: 0.4000 | θ: 0.500
+  Epoch 7 | Batch 20/111 | Loss: 1.8932 | Acc: 0.4031 | θ: 0.500
+  Epoch 7 | Batch 30/111 | Loss: 1.8428 | Acc: 0.4042 | θ: 0.500
+  Epoch 7 | Batch 40/111 | Loss: 1.8266 | Acc: 0.3812 | θ: 0.500
+  Epoch 7 | Batch 50/111 | Loss: 1.8753 | Acc: 0.3762 | θ: 0.500
+  Epoch 7 | Batch 60/111 | Loss: 2.0138 | Acc: 0.3792 | θ: 0.500
+  Epoch 7 | Batch 70/111 | Loss: 1.9132 | Acc: 0.3732 | θ: 0.500
+  Epoch 7 | Batch 80/111 | Loss: 1.5113 | Acc: 0.3750 | θ: 0.500
+  Epoch 7 | Batch 90/111 | Loss: 2.1050 | Acc: 0.3736 | θ: 0.500
+  Epoch 7 | Batch 100/111 | Loss: 1.7155 | Acc: 0.3756 | θ: 0.500
+  Epoch 7 | Batch 110/111 | Loss: 1.8806 | Acc: 0.3744 | θ: 0.500
+  Val Top-1 Acc: 0.3699
+  Loss: 1.8111 | Train Acc: 0.3756 | LR: 0.000010
+  Grad norms: encoder: 0.108095 | classifier: 0.531736
+
+=== Epoch 9/10 ===
+  Epoch 8 | Batch 10/111 | Loss: 1.8155 | Acc: 0.3812 | θ: 0.500
+  Epoch 8 | Batch 20/111 | Loss: 2.0229 | Acc: 0.3781 | θ: 0.500
+  Epoch 8 | Batch 30/111 | Loss: 1.7207 | Acc: 0.3833 | θ: 0.500
+  Epoch 8 | Batch 40/111 | Loss: 1.9971 | Acc: 0.3719 | θ: 0.500
+  Epoch 8 | Batch 50/111 | Loss: 1.6065 | Acc: 0.3650 | θ: 0.500
+  Epoch 8 | Batch 60/111 | Loss: 1.6729 | Acc: 0.3583 | θ: 0.500
+  Epoch 8 | Batch 70/111 | Loss: 1.8062 | Acc: 0.3679 | θ: 0.500
+  Epoch 8 | Batch 80/111 | Loss: 1.9642 | Acc: 0.3664 | θ: 0.500
+  Epoch 8 | Batch 90/111 | Loss: 1.5184 | Acc: 0.3653 | θ: 0.500
+  Epoch 8 | Batch 100/111 | Loss: 2.0065 | Acc: 0.3638 | θ: 0.500
+  Epoch 8 | Batch 110/111 | Loss: 1.6565 | Acc: 0.3591 | θ: 0.500
+  Val Top-1 Acc: 0.3790
+  Loss: 1.8221 | Train Acc: 0.3592 | LR: 0.000003
+  Grad norms: encoder: 0.110984 | classifier: 0.528013
+
+=== Epoch 10/10 ===
+  Epoch 9 | Batch 10/111 | Loss: 1.8876 | Acc: 0.3500 | θ: 0.500
+  Epoch 9 | Batch 20/111 | Loss: 2.0758 | Acc: 0.3625 | θ: 0.500
+  Epoch 9 | Batch 30/111 | Loss: 1.6279 | Acc: 0.3604 | θ: 0.500
+  Epoch 9 | Batch 40/111 | Loss: 1.7403 | Acc: 0.3656 | θ: 0.500
+  Epoch 9 | Batch 50/111 | Loss: 2.0432 | Acc: 0.3638 | θ: 0.500
+  Epoch 9 | Batch 60/111 | Loss: 1.7201 | Acc: 0.3646 | θ: 0.500
+  Epoch 9 | Batch 70/111 | Loss: 1.7445 | Acc: 0.3661 | θ: 0.500
+  Epoch 9 | Batch 80/111 | Loss: 2.1538 | Acc: 0.3609 | θ: 0.500
+  Epoch 9 | Batch 90/111 | Loss: 1.4985 | Acc: 0.3722 | θ: 0.500
+  Epoch 9 | Batch 100/111 | Loss: 1.8421 | Acc: 0.3650 | θ: 0.500
+  Epoch 9 | Batch 110/111 | Loss: 1.7527 | Acc: 0.3631 | θ: 0.500
+  Val Top-1 Acc: 0.3699
+  Loss: 1.8092 | Train Acc: 0.3637 | LR: 0.000001
+  Grad norms: encoder: 0.108382 | classifier: 0.527869
+
+=== Final Test Evaluation ===
+Test Top-1 Acc: 0.3593
+
+Results saved to results_lod/phase0_pilot_seed42_mu_law_results.json
+Overall: FAIL

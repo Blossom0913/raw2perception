@@ -1,0 +1,209 @@
+{
+  "stage": "phase0_pilot",
+  "seed": 42,
+  "system": "mu_law",
+  "timestamp": "2026-08-29T00:37:45",
+  "metrics": {
+    "top1_acc": {
+      "value": 0.35930734872817993
+    },
+    "loss_curve": {
+      "first": 2.0432722504074508,
+      "last": 1.809245140702875,
+      "monotonic": true,
+      "all_values": [
+        2.0432722504074508,
+        1.9382056234119174,
+        1.882397029850934,
+        1.850593370360297,
+        1.844521353910635,
+        1.8154257353361662,
+        1.8264382605080132,
+        1.8111241035633259,
+        1.8221095059369061,
+        1.809245140702875
+      ]
+    },
+    "grad_norms": {
+      "encoder": 0.10838196383424359,
+      "classifier": 0.5278686651339134
+    },
+    "firing_rates": {},
+    "saturation_rates": {},
+    "learnable_params": {},
+    "epoch_metrics": [
+      {
+        "epoch": 0,
+        "avg_loss": 2.0432722504074508,
+        "train_acc": 0.23198198198198197,
+        "theta": 0.3,
+        "grad_norms": {
+          "encoder": 0.0994013419409565,
+          "classifier": 0.5516283365453148
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 9.757729755661011e-05
+      },
+      {
+        "epoch": 1,
+        "avg_loss": 1.9382056234119174,
+        "train_acc": 0.3322072072072072,
+        "theta": 0.36666666666666664,
+        "grad_norms": {
+          "encoder": 0.10193017246255891,
+          "classifier": 0.5453008758659298
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 9.05463412215599e-05
+      },
+      {
+        "epoch": 2,
+        "avg_loss": 1.882397029850934,
+        "train_acc": 0.3474099099099099,
+        "theta": 0.43333333333333335,
+        "grad_norms": {
+          "encoder": 0.11000621475615474,
+          "classifier": 0.5307916383686904
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 7.959536998847742e-05
+      },
+      {
+        "epoch": 3,
+        "avg_loss": 1.850593370360297,
+        "train_acc": 0.35754504504504503,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.10854941541537397,
+          "classifier": 0.5293714803651915
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 6.57963412215599e-05
+      },
+      {
+        "epoch": 4,
+        "avg_loss": 1.844521353910635,
+        "train_acc": 0.36542792792792794,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.11034277507111012,
+          "classifier": 0.5318402971501823
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 5.05e-05
+      },
+      {
+        "epoch": 5,
+        "avg_loss": 1.8154257353361662,
+        "train_acc": 0.3778153153153153,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.10718688521945331,
+          "classifier": 0.5333639972650253
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 3.5203658778440106e-05
+      },
+      {
+        "epoch": 6,
+        "avg_loss": 1.8264382605080132,
+        "train_acc": 0.3766891891891892,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.11258049761428954,
+          "classifier": 0.5278755048843654
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 2.1404630011522586e-05
+      },
+      {
+        "epoch": 7,
+        "avg_loss": 1.8111241035633259,
+        "train_acc": 0.3755630630630631,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.10809506969886974,
+          "classifier": 0.5317356653243035
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 1.0453658778440107e-05
+      },
+      {
+        "epoch": 8,
+        "avg_loss": 1.8221095059369061,
+        "train_acc": 0.35923423423423423,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.11098421215372074,
+          "classifier": 0.5280125627948625
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 3.4227024433899e-06
+      },
+      {
+        "epoch": 9,
+        "avg_loss": 1.809245140702875,
+        "train_acc": 0.36373873873873874,
+        "theta": 0.5,
+        "grad_norms": {
+          "encoder": 0.10838196383424359,
+          "classifier": 0.5278686651339134
+        },
+        "firing_rates": {},
+        "saturation_rates": {},
+        "learnable_params": {},
+        "lr": 1e-06
+      }
+    ]
+  },
+  "acceptance": {
+    "P0-1": {
+      "condition": "top1_acc >= 0.60",
+      "value": 0.35930734872817993,
+      "pass": false
+    },
+    "P0-2": {
+      "condition": "loss_monotonic_decrease",
+      "value": true,
+      "pass": true
+    },
+    "P0-3": {
+      "condition": "all_grad_norms > 0",
+      "value": true,
+      "pass": true
+    },
+    "P0-4": {
+      "condition": "firing_rates in [0.05, 0.80]",
+      "value": true,
+      "pass": true
+    },
+    "P0-5": {
+      "condition": "saturation_rate < 0.30",
+      "value": true,
+      "pass": true
+    },
+    "overall": "FAIL"
+  },
+  "model_info": {
+    "param_count": 1928,
+    "T": null
+  }
+}

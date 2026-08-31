@@ -1,0 +1,189 @@
+Device: mps
+Dataset sizes: train=1780, val=219, test=231
+SNN model parameters: 107,602
+
+=== Epoch 1/10 ===
+  Epoch 0 | Batch 10/111 | Loss: 2.2164 | Acc: 0.3000 | θ: 0.300
+  Epoch 0 | Batch 20/111 | Loss: 1.8218 | Acc: 0.2844 | θ: 0.300
+  Epoch 0 | Batch 30/111 | Loss: 1.9390 | Acc: 0.2646 | θ: 0.300
+  Epoch 0 | Batch 40/111 | Loss: 1.9972 | Acc: 0.2656 | θ: 0.300
+  Epoch 0 | Batch 50/111 | Loss: 2.0505 | Acc: 0.2712 | θ: 0.300
+  Epoch 0 | Batch 60/111 | Loss: 1.8359 | Acc: 0.2729 | θ: 0.300
+  Epoch 0 | Batch 70/111 | Loss: 1.9655 | Acc: 0.2670 | θ: 0.300
+  Epoch 0 | Batch 80/111 | Loss: 1.8693 | Acc: 0.2750 | θ: 0.300
+  Epoch 0 | Batch 90/111 | Loss: 1.7963 | Acc: 0.2840 | θ: 0.300
+  Epoch 0 | Batch 100/111 | Loss: 1.8272 | Acc: 0.2850 | θ: 0.300
+  Epoch 0 | Batch 110/111 | Loss: 1.8718 | Acc: 0.2886 | θ: 0.300
+  Val Top-1 Acc: 0.2785
+  Loss: 1.9589 | Train Acc: 0.2894 | LR: 0.000098
+  Firing rates: center_surround: 0.390 | sew_resnet_1: 0.617 | sew_resnet_2: 0.328
+  Grad norms: center_surround: 0.006351 | sew_resnet_1: 0.022764 | transition: 0.111223 | sew_resnet_2: 0.034656 | readout: 0.156972 | classifier: 0.405406
+  Learnable params: center_surround_tau: 0.2499 | center_surround_theta: 0.2996 | sew_resnet_1_lif1_tau: 0.2481 | sew_resnet_1_lif1_theta: 0.2998 | sew_resnet_1_lif2_tau: 0.2512 | sew_resnet_1_lif2_theta: 0.3001 | sew_resnet_2_lif1_tau: 0.2500 | sew_resnet_2_lif1_theta: 0.2998 | sew_resnet_2_lif2_tau: 0.2493 | sew_resnet_2_lif2_theta: 0.2992
+
+=== Epoch 2/10 ===
+  Epoch 1 | Batch 10/111 | Loss: 1.9911 | Acc: 0.3438 | θ: 0.367
+  Epoch 1 | Batch 20/111 | Loss: 1.8137 | Acc: 0.3375 | θ: 0.367
+  Epoch 1 | Batch 30/111 | Loss: 1.8745 | Acc: 0.3250 | θ: 0.367
+  Epoch 1 | Batch 40/111 | Loss: 1.8008 | Acc: 0.3219 | θ: 0.367
+  Epoch 1 | Batch 50/111 | Loss: 1.7702 | Acc: 0.3225 | θ: 0.367
+  Epoch 1 | Batch 60/111 | Loss: 1.7041 | Acc: 0.3260 | θ: 0.367
+  Epoch 1 | Batch 70/111 | Loss: 2.0693 | Acc: 0.3196 | θ: 0.367
+  Epoch 1 | Batch 80/111 | Loss: 1.8979 | Acc: 0.3227 | θ: 0.367
+  Epoch 1 | Batch 90/111 | Loss: 1.7353 | Acc: 0.3264 | θ: 0.367
+  Epoch 1 | Batch 100/111 | Loss: 1.8849 | Acc: 0.3244 | θ: 0.367
+  Epoch 1 | Batch 110/111 | Loss: 1.9526 | Acc: 0.3295 | θ: 0.367
+  Val Top-1 Acc: 0.3607
+  Loss: 1.8662 | Train Acc: 0.3294 | LR: 0.000091
+  Firing rates: center_surround: 0.358 | sew_resnet_1: 0.579 | sew_resnet_2: 0.299
+  Grad norms: center_surround: 0.006927 | sew_resnet_1: 0.019465 | transition: 0.117599 | sew_resnet_2: 0.027699 | readout: 0.174120 | classifier: 0.382667
+  Learnable params: center_surround_tau: 0.2476 | center_surround_theta: 0.3641 | sew_resnet_1_lif1_tau: 0.2473 | sew_resnet_1_lif1_theta: 0.3656 | sew_resnet_1_lif2_tau: 0.2527 | sew_resnet_1_lif2_theta: 0.3667 | sew_resnet_2_lif1_tau: 0.2491 | sew_resnet_2_lif1_theta: 0.3660 | sew_resnet_2_lif2_tau: 0.2502 | sew_resnet_2_lif2_theta: 0.3665
+
+=== Epoch 3/10 ===
+  Epoch 2 | Batch 10/111 | Loss: 1.8154 | Acc: 0.3563 | θ: 0.433
+  Epoch 2 | Batch 20/111 | Loss: 1.7932 | Acc: 0.3219 | θ: 0.433
+  Epoch 2 | Batch 30/111 | Loss: 1.9207 | Acc: 0.3250 | θ: 0.433
+  Epoch 2 | Batch 40/111 | Loss: 1.6932 | Acc: 0.3281 | θ: 0.433
+  Epoch 2 | Batch 50/111 | Loss: 1.6275 | Acc: 0.3412 | θ: 0.433
+  Epoch 2 | Batch 60/111 | Loss: 1.8480 | Acc: 0.3417 | θ: 0.433
+  Epoch 2 | Batch 70/111 | Loss: 1.7609 | Acc: 0.3375 | θ: 0.433
+  Epoch 2 | Batch 80/111 | Loss: 1.7732 | Acc: 0.3398 | θ: 0.433
+  Epoch 2 | Batch 90/111 | Loss: 1.7085 | Acc: 0.3507 | θ: 0.433
+  Epoch 2 | Batch 100/111 | Loss: 1.8366 | Acc: 0.3481 | θ: 0.433
+  Epoch 2 | Batch 110/111 | Loss: 1.5949 | Acc: 0.3540 | θ: 0.433
+  Val Top-1 Acc: 0.3379
+  Loss: 1.8194 | Train Acc: 0.3547 | LR: 0.000080
+  Firing rates: center_surround: 0.323 | sew_resnet_1: 0.538 | sew_resnet_2: 0.274
+  Grad norms: center_surround: 0.007525 | sew_resnet_1: 0.020680 | transition: 0.124443 | sew_resnet_2: 0.026804 | readout: 0.177979 | classifier: 0.371142
+  Learnable params: center_surround_tau: 0.2466 | center_surround_theta: 0.4319 | sew_resnet_1_lif1_tau: 0.2481 | sew_resnet_1_lif1_theta: 0.4318 | sew_resnet_1_lif2_tau: 0.2537 | sew_resnet_1_lif2_theta: 0.4337 | sew_resnet_2_lif1_tau: 0.2498 | sew_resnet_2_lif1_theta: 0.4332 | sew_resnet_2_lif2_tau: 0.2494 | sew_resnet_2_lif2_theta: 0.4322
+
+=== Epoch 4/10 ===
+  Epoch 3 | Batch 10/111 | Loss: 2.0028 | Acc: 0.2313 | θ: 0.500
+  Epoch 3 | Batch 20/111 | Loss: 1.8353 | Acc: 0.2906 | θ: 0.500
+  Epoch 3 | Batch 30/111 | Loss: 1.8412 | Acc: 0.3083 | θ: 0.500
+  Epoch 3 | Batch 40/111 | Loss: 1.8032 | Acc: 0.3281 | θ: 0.500
+  Epoch 3 | Batch 50/111 | Loss: 1.7542 | Acc: 0.3412 | θ: 0.500
+  Epoch 3 | Batch 60/111 | Loss: 1.9396 | Acc: 0.3417 | θ: 0.500
+  Epoch 3 | Batch 70/111 | Loss: 1.7840 | Acc: 0.3393 | θ: 0.500
+  Epoch 3 | Batch 80/111 | Loss: 2.0064 | Acc: 0.3367 | θ: 0.500
+  Epoch 3 | Batch 90/111 | Loss: 1.8830 | Acc: 0.3486 | θ: 0.500
+  Epoch 3 | Batch 100/111 | Loss: 1.7910 | Acc: 0.3550 | θ: 0.500
+  Epoch 3 | Batch 110/111 | Loss: 1.5657 | Acc: 0.3602 | θ: 0.500
+  Val Top-1 Acc: 0.3790
+  Loss: 1.8032 | Train Acc: 0.3604 | LR: 0.000066
+  Firing rates: center_surround: 0.286 | sew_resnet_1: 0.481 | sew_resnet_2: 0.245
+  Grad norms: center_surround: 0.008319 | sew_resnet_1: 0.019057 | transition: 0.128940 | sew_resnet_2: 0.023842 | readout: 0.177590 | classifier: 0.370107
+  Learnable params: center_surround_tau: 0.2462 | center_surround_theta: 0.4984 | sew_resnet_1_lif1_tau: 0.2470 | sew_resnet_1_lif1_theta: 0.4973 | sew_resnet_1_lif2_tau: 0.2532 | sew_resnet_1_lif2_theta: 0.4990 | sew_resnet_2_lif1_tau: 0.2515 | sew_resnet_2_lif1_theta: 0.5008 | sew_resnet_2_lif2_tau: 0.2503 | sew_resnet_2_lif2_theta: 0.5007
+
+=== Epoch 5/10 ===
+  Epoch 4 | Batch 10/111 | Loss: 1.9513 | Acc: 0.3312 | θ: 0.500
+  Epoch 4 | Batch 20/111 | Loss: 1.7317 | Acc: 0.3500 | θ: 0.500
+  Epoch 4 | Batch 30/111 | Loss: 1.9204 | Acc: 0.3458 | θ: 0.500
+  Epoch 4 | Batch 40/111 | Loss: 1.5507 | Acc: 0.3688 | θ: 0.500
+  Epoch 4 | Batch 50/111 | Loss: 1.9787 | Acc: 0.3575 | θ: 0.500
+  Epoch 4 | Batch 60/111 | Loss: 1.5325 | Acc: 0.3604 | θ: 0.500
+  Epoch 4 | Batch 70/111 | Loss: 1.7947 | Acc: 0.3643 | θ: 0.500
+  Epoch 4 | Batch 80/111 | Loss: 1.8351 | Acc: 0.3648 | θ: 0.500
+  Epoch 4 | Batch 90/111 | Loss: 1.7472 | Acc: 0.3660 | θ: 0.500
+  Epoch 4 | Batch 100/111 | Loss: 1.8332 | Acc: 0.3706 | θ: 0.500
+  Epoch 4 | Batch 110/111 | Loss: 1.7835 | Acc: 0.3676 | θ: 0.500
+  Val Top-1 Acc: 0.3333
+  Loss: 1.7809 | Train Acc: 0.3671 | LR: 0.000051
+  Firing rates: center_surround: 0.287 | sew_resnet_1: 0.485 | sew_resnet_2: 0.242
+  Grad norms: center_surround: 0.008251 | sew_resnet_1: 0.019658 | transition: 0.124392 | sew_resnet_2: 0.022904 | readout: 0.175902 | classifier: 0.377635
+  Learnable params: center_surround_tau: 0.2451 | center_surround_theta: 0.4982 | sew_resnet_1_lif1_tau: 0.2464 | sew_resnet_1_lif1_theta: 0.5003 | sew_resnet_1_lif2_tau: 0.2535 | sew_resnet_1_lif2_theta: 0.5001 | sew_resnet_2_lif1_tau: 0.2515 | sew_resnet_2_lif1_theta: 0.5001 | sew_resnet_2_lif2_tau: 0.2500 | sew_resnet_2_lif2_theta: 0.5001
+
+=== Epoch 6/10 ===
+  Epoch 5 | Batch 10/111 | Loss: 1.9774 | Acc: 0.2750 | θ: 0.500
+  Epoch 5 | Batch 20/111 | Loss: 1.9560 | Acc: 0.3375 | θ: 0.500
+  Epoch 5 | Batch 30/111 | Loss: 1.6468 | Acc: 0.3563 | θ: 0.500
+  Epoch 5 | Batch 40/111 | Loss: 1.7261 | Acc: 0.3734 | θ: 0.500
+  Epoch 5 | Batch 50/111 | Loss: 1.9626 | Acc: 0.3675 | θ: 0.500
+  Epoch 5 | Batch 60/111 | Loss: 1.9187 | Acc: 0.3698 | θ: 0.500
+  Epoch 5 | Batch 70/111 | Loss: 1.7178 | Acc: 0.3679 | θ: 0.500
+  Epoch 5 | Batch 80/111 | Loss: 1.8647 | Acc: 0.3750 | θ: 0.500
+  Epoch 5 | Batch 90/111 | Loss: 1.8296 | Acc: 0.3750 | θ: 0.500
+  Epoch 5 | Batch 100/111 | Loss: 1.7073 | Acc: 0.3787 | θ: 0.500
+  Epoch 5 | Batch 110/111 | Loss: 1.3924 | Acc: 0.3784 | θ: 0.500
+  Val Top-1 Acc: 0.3699
+  Loss: 1.7568 | Train Acc: 0.3801 | LR: 0.000035
+  Firing rates: center_surround: 0.288 | sew_resnet_1: 0.485 | sew_resnet_2: 0.239
+  Grad norms: center_surround: 0.007536 | sew_resnet_1: 0.019413 | transition: 0.119806 | sew_resnet_2: 0.021335 | readout: 0.170885 | classifier: 0.397587
+  Learnable params: center_surround_tau: 0.2444 | center_surround_theta: 0.4988 | sew_resnet_1_lif1_tau: 0.2465 | sew_resnet_1_lif1_theta: 0.4993 | sew_resnet_1_lif2_tau: 0.2537 | sew_resnet_1_lif2_theta: 0.4998 | sew_resnet_2_lif1_tau: 0.2517 | sew_resnet_2_lif1_theta: 0.4998 | sew_resnet_2_lif2_tau: 0.2503 | sew_resnet_2_lif2_theta: 0.5003
+
+=== Epoch 7/10 ===
+  Epoch 6 | Batch 10/111 | Loss: 1.7428 | Acc: 0.3438 | θ: 0.500
+  Epoch 6 | Batch 20/111 | Loss: 1.9623 | Acc: 0.3781 | θ: 0.500
+  Epoch 6 | Batch 30/111 | Loss: 1.8120 | Acc: 0.3937 | θ: 0.500
+  Epoch 6 | Batch 40/111 | Loss: 1.6047 | Acc: 0.3766 | θ: 0.500
+  Epoch 6 | Batch 50/111 | Loss: 1.7214 | Acc: 0.3787 | θ: 0.500
+  Epoch 6 | Batch 60/111 | Loss: 1.8307 | Acc: 0.3771 | θ: 0.500
+  Epoch 6 | Batch 70/111 | Loss: 1.8287 | Acc: 0.3741 | θ: 0.500
+  Epoch 6 | Batch 80/111 | Loss: 1.4450 | Acc: 0.3766 | θ: 0.500
+  Epoch 6 | Batch 90/111 | Loss: 1.8503 | Acc: 0.3833 | θ: 0.500
+  Epoch 6 | Batch 100/111 | Loss: 1.7319 | Acc: 0.3800 | θ: 0.500
+  Epoch 6 | Batch 110/111 | Loss: 1.4955 | Acc: 0.3790 | θ: 0.500
+  Val Top-1 Acc: 0.3973
+  Loss: 1.7546 | Train Acc: 0.3795 | LR: 0.000021
+  Firing rates: center_surround: 0.286 | sew_resnet_1: 0.482 | sew_resnet_2: 0.242
+  Grad norms: center_surround: 0.007820 | sew_resnet_1: 0.019539 | transition: 0.122621 | sew_resnet_2: 0.022380 | readout: 0.176113 | classifier: 0.382112
+  Learnable params: center_surround_tau: 0.2445 | center_surround_theta: 0.4994 | sew_resnet_1_lif1_tau: 0.2459 | sew_resnet_1_lif1_theta: 0.4990 | sew_resnet_1_lif2_tau: 0.2530 | sew_resnet_1_lif2_theta: 0.4993 | sew_resnet_2_lif1_tau: 0.2518 | sew_resnet_2_lif1_theta: 0.4995 | sew_resnet_2_lif2_tau: 0.2501 | sew_resnet_2_lif2_theta: 0.4999
+
+=== Epoch 8/10 ===
+  Epoch 7 | Batch 10/111 | Loss: 1.8196 | Acc: 0.3563 | θ: 0.500
+  Epoch 7 | Batch 20/111 | Loss: 1.7282 | Acc: 0.3719 | θ: 0.500
+  Epoch 7 | Batch 30/111 | Loss: 1.7549 | Acc: 0.3646 | θ: 0.500
+  Epoch 7 | Batch 40/111 | Loss: 1.7125 | Acc: 0.3625 | θ: 0.500
+  Epoch 7 | Batch 50/111 | Loss: 2.0608 | Acc: 0.3625 | θ: 0.500
+  Epoch 7 | Batch 60/111 | Loss: 1.8827 | Acc: 0.3677 | θ: 0.500
+  Epoch 7 | Batch 70/111 | Loss: 1.6588 | Acc: 0.3741 | θ: 0.500
+  Epoch 7 | Batch 80/111 | Loss: 1.9185 | Acc: 0.3703 | θ: 0.500
+  Epoch 7 | Batch 90/111 | Loss: 1.9092 | Acc: 0.3667 | θ: 0.500
+  Epoch 7 | Batch 100/111 | Loss: 1.7957 | Acc: 0.3688 | θ: 0.500
+  Epoch 7 | Batch 110/111 | Loss: 1.8686 | Acc: 0.3699 | θ: 0.500
+  Val Top-1 Acc: 0.3973
+  Loss: 1.7674 | Train Acc: 0.3711 | LR: 0.000010
+  Firing rates: center_surround: 0.287 | sew_resnet_1: 0.479 | sew_resnet_2: 0.243
+  Grad norms: center_surround: 0.007296 | sew_resnet_1: 0.020395 | transition: 0.130476 | sew_resnet_2: 0.023214 | readout: 0.185166 | classifier: 0.350841
+  Learnable params: center_surround_tau: 0.2441 | center_surround_theta: 0.4996 | sew_resnet_1_lif1_tau: 0.2459 | sew_resnet_1_lif1_theta: 0.5003 | sew_resnet_1_lif2_tau: 0.2531 | sew_resnet_1_lif2_theta: 0.5001 | sew_resnet_2_lif1_tau: 0.2518 | sew_resnet_2_lif1_theta: 0.4995 | sew_resnet_2_lif2_tau: 0.2494 | sew_resnet_2_lif2_theta: 0.4993
+
+=== Epoch 9/10 ===
+  Epoch 8 | Batch 10/111 | Loss: 1.8523 | Acc: 0.3500 | θ: 0.500
+  Epoch 8 | Batch 20/111 | Loss: 1.4342 | Acc: 0.3531 | θ: 0.500
+  Epoch 8 | Batch 30/111 | Loss: 1.8088 | Acc: 0.3604 | θ: 0.500
+  Epoch 8 | Batch 40/111 | Loss: 1.5517 | Acc: 0.3703 | θ: 0.500
+  Epoch 8 | Batch 50/111 | Loss: 1.6553 | Acc: 0.3850 | θ: 0.500
+  Epoch 8 | Batch 60/111 | Loss: 1.9682 | Acc: 0.3844 | θ: 0.500
+  Epoch 8 | Batch 70/111 | Loss: 1.8749 | Acc: 0.3786 | θ: 0.500
+  Epoch 8 | Batch 80/111 | Loss: 1.5650 | Acc: 0.3867 | θ: 0.500
+  Epoch 8 | Batch 90/111 | Loss: 1.5503 | Acc: 0.3875 | θ: 0.500
+  Epoch 8 | Batch 100/111 | Loss: 1.5291 | Acc: 0.3875 | θ: 0.500
+  Epoch 8 | Batch 110/111 | Loss: 1.8864 | Acc: 0.3852 | θ: 0.500
+  Val Top-1 Acc: 0.3973
+  Loss: 1.7396 | Train Acc: 0.3834 | LR: 0.000003
+  Firing rates: center_surround: 0.287 | sew_resnet_1: 0.478 | sew_resnet_2: 0.239
+  Grad norms: center_surround: 0.007750 | sew_resnet_1: 0.020928 | transition: 0.134746 | sew_resnet_2: 0.024500 | readout: 0.185525 | classifier: 0.342842
+  Learnable params: center_surround_tau: 0.2440 | center_surround_theta: 0.4998 | sew_resnet_1_lif1_tau: 0.2459 | sew_resnet_1_lif1_theta: 0.4999 | sew_resnet_1_lif2_tau: 0.2532 | sew_resnet_1_lif2_theta: 0.5000 | sew_resnet_2_lif1_tau: 0.2518 | sew_resnet_2_lif1_theta: 0.4998 | sew_resnet_2_lif2_tau: 0.2493 | sew_resnet_2_lif2_theta: 0.4999
+
+=== Epoch 10/10 ===
+  Epoch 9 | Batch 10/111 | Loss: 1.4842 | Acc: 0.3812 | θ: 0.500
+  Epoch 9 | Batch 20/111 | Loss: 1.7100 | Acc: 0.3719 | θ: 0.500
+  Epoch 9 | Batch 30/111 | Loss: 1.4142 | Acc: 0.3979 | θ: 0.500
+  Epoch 9 | Batch 40/111 | Loss: 1.7657 | Acc: 0.3828 | θ: 0.500
+  Epoch 9 | Batch 50/111 | Loss: 1.5547 | Acc: 0.3850 | θ: 0.500
+  Epoch 9 | Batch 60/111 | Loss: 1.9140 | Acc: 0.3833 | θ: 0.500
+  Epoch 9 | Batch 70/111 | Loss: 1.8272 | Acc: 0.3786 | θ: 0.500
+  Epoch 9 | Batch 80/111 | Loss: 1.7644 | Acc: 0.3836 | θ: 0.500
+  Epoch 9 | Batch 90/111 | Loss: 1.7418 | Acc: 0.3826 | θ: 0.500
+  Epoch 9 | Batch 100/111 | Loss: 1.8268 | Acc: 0.3750 | θ: 0.500
+  Epoch 9 | Batch 110/111 | Loss: 1.6235 | Acc: 0.3795 | θ: 0.500
+  Val Top-1 Acc: 0.4064
+  Loss: 1.7430 | Train Acc: 0.3795 | LR: 0.000001
+  Firing rates: center_surround: 0.288 | sew_resnet_1: 0.478 | sew_resnet_2: 0.238
+  Grad norms: center_surround: 0.007634 | sew_resnet_1: 0.020604 | transition: 0.131718 | sew_resnet_2: 0.025162 | readout: 0.185710 | classifier: 0.346326
+  Learnable params: center_surround_tau: 0.2440 | center_surround_theta: 0.4999 | sew_resnet_1_lif1_tau: 0.2458 | sew_resnet_1_lif1_theta: 0.4999 | sew_resnet_1_lif2_tau: 0.2532 | sew_resnet_1_lif2_theta: 0.4999 | sew_resnet_2_lif1_tau: 0.2518 | sew_resnet_2_lif1_theta: 0.5000 | sew_resnet_2_lif2_tau: 0.2494 | sew_resnet_2_lif2_theta: 0.5000
+
+=== Final Test Evaluation ===
+Test Top-1 Acc: 0.3939
+
+Results saved to results_lod/phase0_pilot_seed456_snn_results.json
+Overall: FAIL

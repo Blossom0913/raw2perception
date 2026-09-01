@@ -26,13 +26,21 @@ import torch.nn as nn
 import torch.nn.functional as F
 import torchvision
 
-# Reuse validated phase0 SNN components
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..",
-                                "phase0-sg-pilot", "src"))
-from model import (  # noqa: E402  (phase0 validated implementation)
-    ATanSurrogate, LIFNeuron, PhotonToSpikeEncoder,
-    CenterSurround, SEWResNetBlock,
-)
+# Reuse validated phase0 SNN components — load under a distinct module name
+# (phase0 file is also called model.py; a plain `import model` would collide)
+import importlib.util
+
+_PHASE0_MODEL = os.path.join(os.path.dirname(__file__), "..", "..",
+                             "phase0-sg-pilot", "src", "model.py")
+_spec = importlib.util.spec_from_file_location("phase0_model", _PHASE0_MODEL)
+_p0 = importlib.util.module_from_spec(_spec)
+sys.modules.setdefault("phase0_model", _p0)
+_spec.loader.exec_module(_p0)
+ATanSurrogate = _p0.ATanSurrogate
+LIFNeuron = _p0.LIFNeuron
+PhotonToSpikeEncoder = _p0.PhotonToSpikeEncoder
+CenterSurround = _p0.CenterSurround
+SEWResNetBlock = _p0.SEWResNetBlock
 
 
 class Calibration(nn.Module):
@@ -77,13 +85,23 @@ class FrozenR50(nn.Module):
         return self
 
     def forward(self, x):
-        with torch.no_grad():
-            return self.layer2(self.stem(x))
+        # NOTE: no torch.no_grad() here — the computational graph must stay
+        # alive so detection-loss gradients flow THROUGH the frozen backbone
+        # to the calibration layer and SNN frontend (params stay frozen via
+        # requires_grad_(False); BN stays in eval mode via train() override).
+        return self.layer2(self.stem(x))
 
 
 class FCOSHead(nn.Module):
     """Single-level (stride 8) anchor-free head. cls: num_classes logits;
-    reg: ltrb distances in input pixels (linear, no ReLU)."""
+    reg: ltrb distances in input pixels, softplus-activated.
+
+    Softplus (not linear) is REQUIRED: a linear output at init produces ~half
+    negative ltrb values -> decoded boxes are inverted (x1 > x2) -> area
+    clamp(min=0) in GIoU kills the gradient -> reg loss dead-pins at 1.0
+    (found in R100 first run, epoch 0-8 reg == 1.0000). Softplus guarantees
+    ltrb > 0 (valid boxes) with nonzero gradient everywhere.
+    """
 
     def __init__(self, in_ch: int = 512, num_classes: int = 8, hidden: int = 128):
         super().__init__()
@@ -103,9 +121,14 @@ class FCOSHead(nn.Module):
         self.reg_out = nn.Conv2d(hidden, 4, 3, padding=1)
         # Bias init: cls prior ~ -log((1-0.01)/0.01) for focal stability
         nn.init.constant_(self.cls_out.bias, -math.log((1 - 0.01) / 0.01))
+        # reg bias: softplus(b) ≈ 4px half-width at init (sensible prior for
+        # 128px inputs; typical object ~8-30px)
+        nn.init.constant_(self.reg_out.bias, math.log(math.expm1(4.0)))
 
     def forward(self, x):
-        return self.cls_out(self.cls_tower(x)), self.reg_out(self.reg_tower(x))
+        cls = self.cls_out(self.cls_tower(x))
+        reg = F.softplus(self.reg_out(self.reg_tower(x)))
+        return cls, reg
 
 
 class ReconDecoder(nn.Module):
@@ -235,6 +258,101 @@ class SNNDetector(nn.Module):
 
     def saturation_rates(self):
         return self.frontend.saturation_rates()
+
+
+class StrongCalibration(nn.Module):
+    """C1 (CAPACITY_ALIGNMENT_PLAN.md): calibration with the SAME architecture
+    and comparable parameter count as the Direct control's stem, so that the
+    only remaining variable between C1 and B-Direct is the SNN frontend
+    (rate map vs continuous RAW input)."""
+
+    def __init__(self, in_ch: int = 64):
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Conv2d(in_ch, 32, 3, padding=1), nn.BatchNorm2d(32), nn.GELU(),
+            nn.Conv2d(32, 3, 3, padding=1), nn.BatchNorm2d(3),
+        )
+
+    def forward(self, x):
+        return self.net(x)
+
+
+class SNNStrongCalDetector(nn.Module):
+    """C1: SNN frontend (unchanged, 64ch rate map) + StrongCalibration
+    (capacity-aligned to Direct stem) + frozen R50 + head.
+
+    Isolates H1 (calibration capacity) via B-SNN vs C1, and H2 (SNN layers)
+    via C1 vs C2."""
+
+    def __init__(self, config):
+        super().__init__()
+        m = config["model"]["system_a"]
+        self.frontend = SNNFrontend(
+            T=m.get("T", 4), in_ch=4,
+            cs_out=m["center_surround"]["out_channels"],
+            sew_channels=tuple(m["sew_resnet"]["channels"]),
+            lif_tau=m["lif"]["tau"], lif_theta=m["lif"]["theta"],
+        )
+        sew_ch = m["sew_resnet"]["channels"][1]
+        self.calibration = StrongCalibration(in_ch=sew_ch)
+        self.backbone = FrozenR50()
+        self.head = FCOSHead(in_ch=512, num_classes=config["data"]["num_classes"])
+        self.decoder = ReconDecoder(in_ch=sew_ch)
+        self.stride = 8
+
+    def set_theta_warmup(self, theta):
+        self.frontend.set_theta_warmup(theta)
+
+    def forward(self, x):
+        rate_map = self.frontend(x)
+        feat = self.backbone(self.calibration(rate_map))
+        cls_logits, ltrb = self.head(feat)
+        recon = self.decoder(rate_map)
+        return {"cls": cls_logits, "ltrb": ltrb, "recon": recon,
+                "rate_map": rate_map}
+
+    def firing_rates(self):
+        return self.frontend.firing_rates()
+
+    def saturation_rates(self):
+        return self.frontend.saturation_rates()
+
+
+class DirectRateDetector(nn.Module):
+    """C2: RAW -> PhotonToSpikeEncoder (same params as B-SNN) -> temporal mean
+    (plain average over T, NO LIF / no SNN layers) -> Direct stem -> frozen
+    R50 + head.
+
+    Isolates H3 (Bernoulli encoding itself) via C2 vs B-Direct: the only
+    variable is whether the stem input is a Bernoulli rate map or the
+    continuous RAW."""
+
+    def __init__(self, config):
+        super().__init__()
+        m = config["model"]["system_a"]
+        self.encoder = PhotonToSpikeEncoder(T=m.get("T", 4), black_level=0.0,
+                                            gain=1.0, normalize=True)
+        self.stem = nn.Sequential(
+            nn.Conv2d(4, 32, 3, padding=1), nn.BatchNorm2d(32), nn.GELU(),
+            nn.Conv2d(32, 3, 3, padding=1), nn.BatchNorm2d(3),
+        )
+        self.backbone = FrozenR50()
+        self.head = FCOSHead(in_ch=512, num_classes=config["data"]["num_classes"])
+        self.stride = 8
+
+    def forward(self, x):
+        spikes = self.encoder(x)          # [T,B,4,H,W]
+        rate = spikes.mean(dim=0)         # [B,4,H,W] — plain temporal mean
+        feat = self.backbone(self.stem(rate))
+        cls_logits, ltrb = self.head(feat)
+        return {"cls": cls_logits, "ltrb": ltrb, "recon": None,
+                "rate_map": None}
+
+    def firing_rates(self):
+        return {}
+
+    def saturation_rates(self):
+        return {}
 
 
 class DirectDetector(nn.Module):

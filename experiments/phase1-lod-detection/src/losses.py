@@ -6,15 +6,15 @@ import torch
 import torch.nn.functional as F
 
 
-def fcos_assign(feat_h, feat_w, stride, boxes_list, device):
+def fcos_assign(feat_h, feat_w, stride, boxes_list, device, num_classes):
     """Assign GT boxes to feature-map locations.
 
     Location (i, j) center = ((j + 0.5) * stride, (i + 0.5) * stride).
-    A location is assigned to the SMALLEST-area GT box containing it.
+    A location is assigned to the SMALLEST-area GT box containing it
+    (boxes processed largest-first so smaller ones overwrite and win).
     Returns per-image tensors:
-        labels [N] long (num_classes for background; cls idx otherwise)
+        labels [N] long (num_classes = BACKGROUND; 0..num_classes-1 = cls)
         ltrb_targets [N, 4] float (left, top, right, bottom in pixels)
-        pos_mask [N] bool
     """
     num_loc = feat_h * feat_w
     ys = (torch.arange(feat_h, device=device, dtype=torch.float32) + 0.5) * stride
@@ -24,14 +24,14 @@ def fcos_assign(feat_h, feat_w, stride, boxes_list, device):
     cy = cy.reshape(-1)
 
     boxes = boxes_list.to(device)  # [M, 5] (cls, xmin, ymin, xmax, ymax)
-    labels = torch.full((num_loc,), -1, dtype=torch.long, device=device)
+    labels = torch.full((num_loc,), num_classes, dtype=torch.long, device=device)
     ltrb_targets = torch.zeros((num_loc, 4), dtype=torch.float32, device=device)
     if boxes.numel() == 0:
         return labels, ltrb_targets
 
     areas = (boxes[:, 3] - boxes[:, 1]) * (boxes[:, 4] - boxes[:, 2])
-    order = torch.argsort(areas)  # smallest first; later (larger) boxes never
-    # overwrite earlier (smaller) assignments
+    order = torch.argsort(areas, descending=True)  # largest first; the
+    # smallest box containing a location is processed LAST and wins
 
     for k in order.tolist():
         cls, xmin, ymin, xmax, ymax = boxes[k].tolist()
@@ -47,13 +47,13 @@ def fcos_assign(feat_h, feat_w, stride, boxes_list, device):
 
 
 def focal_loss(cls_logits, labels, num_classes, alpha=0.25, gamma=2.0):
-    """Sigmoid focal loss over all locations.
-    cls_logits: [N, C]; labels: [N] (-1 ignored / cls idx 0..C-1 for pos;
-    num_classes for background)."""
-    N, C = cls_logits.shape
-    bg_label = num_classes
-    valid = labels >= 0
-    # One-hot target: pos -> class one-hot, neg -> all zeros
+    """Sigmoid focal loss over ALL locations (positives + background).
+
+    cls_logits: [N, C]; labels: [N]
+      - 0..num_classes-1 : positive (assigned class)
+      - num_classes      : BACKGROUND (all-zeros target — participates as
+                           negative samples, required by focal loss)
+    """
     target = torch.zeros_like(cls_logits)
     pos = (labels >= 0) & (labels < num_classes)
     if pos.any():
@@ -65,7 +65,6 @@ def focal_loss(cls_logits, labels, num_classes, alpha=0.25, gamma=2.0):
     alpha_t = alpha * target + (1 - alpha) * (1 - target)
     loss = alpha_t * (1 - p_t) ** gamma * ce
 
-    loss = loss[valid]
     num_pos = max(1, int(pos.sum().item()))
     return loss.sum() / num_pos
 
@@ -100,18 +99,33 @@ def giou_loss(pred_boxes, target_boxes):
     return (1 - giou).mean()
 
 
-def decode_ltrb(ltrb, stride, feat_h, feat_w):
+def decode_ltrb(ltrb, stride, feat_h, feat_w, idx=None):
     """Decode per-location ltrb predictions to xyxy boxes.
-    ltrb: [N, 4] or [B, N, 4] for flattened (H*W) locations."""
+
+    ltrb: [N, 4] or [B, N, 4] for flattened (H*W) locations.
+    idx: optional LongTensor of location indices (into the flattened H*W axis)
+         to decode a subset — e.g. only positive locations.
+    """
     device = ltrb.device
     ys = (torch.arange(feat_h, device=device, dtype=torch.float32) + 0.5) * stride
     xs = (torch.arange(feat_w, device=device, dtype=torch.float32) + 0.5) * stride
     cy, cx = torch.meshgrid(ys, xs, indexing="ij")
     cx = cx.reshape(-1)
     cy = cy.reshape(-1)
+    if idx is not None:
+        if ltrb.dim() == 2:
+            # ltrb is batch-major flattened [B*N, 4]; global idx -> local loc
+            n = feat_h * feat_w
+            loc = idx % n
+            cx = cx[loc]
+            cy = cy[loc]
+        else:
+            # [B, N, 4]: same location subset for every batch element
+            cx = cx[idx]
+            cy = cy[idx]
     if ltrb.dim() == 3:
-        cx = cx.unsqueeze(0).expand_as(ltrb[..., 0])
-        cy = cy.unsqueeze(0).expand_as(ltrb[..., 1])
+        cx = cx.unsqueeze(0).expand_as(ltrb[..., 0]) if cx.dim() == 1 else cx
+        cy = cy.unsqueeze(0).expand_as(ltrb[..., 1]) if cy.dim() == 1 else cy
     l = ltrb[..., 0]
     t = ltrb[..., 1]
     r = ltrb[..., 2]

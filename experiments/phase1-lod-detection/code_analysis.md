@@ -39,3 +39,9 @@ eval/evaluate.py → mAP@0.5 (VOC all-point)、逐类 AP、pass/fail vs ACCEPTAN
 | Date | Modification | Granularity | File | Effect |
 |------|-------------|--------------|------|--------|
 | 2026-08-31 | Initial implementation | ALGO | All | Phase 1 pilot |
+| 2026-08-31 | Fix C-1: background excluded from focal loss | CODE | losses.py | bg label=−1 → num_classes；删除 valid 过滤，负样本参与 |
+| 2026-08-31 | Fix C-2: assignment order inverted | CODE | losses.py | argsort descending → 最小面积框最后写入（正确优先） |
+| 2026-08-31 | Fix C-3: no_grad blocked grad flow | CODE | model.py | FrozenR50 移除 no_grad，det 梯度可穿至 calibration/SNN |
+| 2026-08-31 | Fix decode_ltrb subset idx; module name collision | CODE | losses.py / model.py | batch-major 索引换算；phase0 model 以独立模块名加载 |
+| 2026-08-31 | Minor: 固定监控 batch、清理死代码/注释 | CODE | train.py 等 | 审核轮 2 PASS（子 Agent fallback，Friday GLM 401） |
+| 2026-08-31 | Fix L1-诊断: reg 头死梯度 | CODE | model.py | R100 首跑 reg 恒 1.0000（线性输出负 ltrb → 反转框 → clamp 杀梯度）。改 softplus + bias init log(expm1(4))；验证 reg 活跃 |

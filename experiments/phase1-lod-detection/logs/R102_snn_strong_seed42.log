@@ -1,0 +1,737 @@
+=== R102_snn_strong_seed42 | device=mps ===
+train: 1780 images
+val: 219 images
+test: 231 images
+Trainable params: 1,663,043
+  params[frontend]: 97,994
+  params[calibration]: 19,401
+  params[decoder]: 55,716
+  Epoch 0 | Batch 0/222 | det 2.0630 (cls 1.0825 reg 0.9805) recon 0.5136
+  Epoch 0 | Batch 20/222 | det 1.5382 (cls 0.5815 reg 0.9567) recon 0.4350
+  Epoch 0 | Batch 40/222 | det 1.3704 (cls 0.4134 reg 0.9569) recon 0.2823
+  Epoch 0 | Batch 60/222 | det 1.3064 (cls 0.4015 reg 0.9049) recon 0.2992
+  Epoch 0 | Batch 80/222 | det 1.2380 (cls 0.3369 reg 0.9011) recon 0.2562
+  Epoch 0 | Batch 100/222 | det 1.2309 (cls 0.3272 reg 0.9038) recon 0.2859
+  Epoch 0 | Batch 120/222 | det 1.0960 (cls 0.2667 reg 0.8293) recon 0.2616
+  Epoch 0 | Batch 140/222 | det 1.2175 (cls 0.3776 reg 0.8399) recon 0.1988
+  Epoch 0 | Batch 160/222 | det 1.2474 (cls 0.4305 reg 0.8169) recon 0.2172
+  Epoch 0 | Batch 180/222 | det 1.1345 (cls 0.3352 reg 0.7993) recon 0.2070
+  Epoch 0 | Batch 200/222 | det 1.1944 (cls 0.3541 reg 0.8404) recon 0.1776
+  Epoch 0 | Batch 220/222 | det 1.1096 (cls 0.3357 reg 0.7739) recon 0.1484
+Epoch 0 | L_det 1.2609 | val mAP@0.5 0.01 | time 152s | firing {'center_surround': 0.391, 'sew_resnet_1': 0.592, 'sew_resnet_2': 0.312} | sat_max 0.262
+  Epoch 1 | Batch 0/222 | det 1.1619 (cls 0.3159 reg 0.8460) recon 0.1398
+  Epoch 1 | Batch 20/222 | det 1.0053 (cls 0.2763 reg 0.7290) recon 0.2404
+  Epoch 1 | Batch 40/222 | det 1.1663 (cls 0.3641 reg 0.8022) recon 0.1456
+  Epoch 1 | Batch 60/222 | det 1.1667 (cls 0.3923 reg 0.7744) recon 0.1283
+  Epoch 1 | Batch 80/222 | det 1.0805 (cls 0.3155 reg 0.7650) recon 0.1404
+  Epoch 1 | Batch 100/222 | det 1.1606 (cls 0.3519 reg 0.8087) recon 0.1377
+  Epoch 1 | Batch 120/222 | det 1.0910 (cls 0.3142 reg 0.7769) recon 0.1814
+  Epoch 1 | Batch 140/222 | det 1.0714 (cls 0.3604 reg 0.7110) recon 0.1225
+  Epoch 1 | Batch 160/222 | det 1.1465 (cls 0.3698 reg 0.7767) recon 0.2091
+  Epoch 1 | Batch 180/222 | det 1.1353 (cls 0.3591 reg 0.7762) recon 0.1023
+  Epoch 1 | Batch 200/222 | det 1.1278 (cls 0.3545 reg 0.7733) recon 0.1774
+  Epoch 1 | Batch 220/222 | det 1.0134 (cls 0.3197 reg 0.6937) recon 0.1491
+Epoch 1 | L_det 1.0933 | val mAP@0.5 0.02 | time 149s | firing {'center_surround': 0.341, 'sew_resnet_1': 0.544, 'sew_resnet_2': 0.3} | sat_max 0.172
+  Epoch 2 | Batch 0/222 | det 1.0539 (cls 0.3200 reg 0.7339) recon 0.1488
+  Epoch 2 | Batch 20/222 | det 1.1091 (cls 0.3471 reg 0.7620) recon 0.1187
+  Epoch 2 | Batch 40/222 | det 1.0317 (cls 0.3187 reg 0.7130) recon 0.1237
+  Epoch 2 | Batch 60/222 | det 0.9720 (cls 0.2712 reg 0.7008) recon 0.1778
+  Epoch 2 | Batch 80/222 | det 1.0011 (cls 0.2977 reg 0.7034) recon 0.2009
+  Epoch 2 | Batch 100/222 | det 1.0746 (cls 0.3938 reg 0.6808) recon 0.1544
+  Epoch 2 | Batch 120/222 | det 1.0104 (cls 0.3072 reg 0.7032) recon 0.1050
+  Epoch 2 | Batch 140/222 | det 0.9894 (cls 0.2587 reg 0.7307) recon 0.1223
+  Epoch 2 | Batch 160/222 | det 0.9988 (cls 0.3238 reg 0.6750) recon 0.1464
+  Epoch 2 | Batch 180/222 | det 0.9604 (cls 0.2788 reg 0.6816) recon 0.1539
+  Epoch 2 | Batch 200/222 | det 0.9448 (cls 0.2903 reg 0.6545) recon 0.1378
+  Epoch 2 | Batch 220/222 | det 1.0647 (cls 0.3319 reg 0.7328) recon 0.1964
+Epoch 2 | L_det 1.0426 | val mAP@0.5 0.02 | time 147s | firing {'center_surround': 0.292, 'sew_resnet_1': 0.485, 'sew_resnet_2': 0.267} | sat_max 0.104
+  Epoch 3 | Batch 0/222 | det 1.0055 (cls 0.3257 reg 0.6798) recon 0.1090
+  Epoch 3 | Batch 20/222 | det 1.0391 (cls 0.3245 reg 0.7146) recon 0.1209
+  Epoch 3 | Batch 40/222 | det 0.9618 (cls 0.2769 reg 0.6849) recon 0.1594
+  Epoch 3 | Batch 60/222 | det 1.0803 (cls 0.3423 reg 0.7380) recon 0.1535
+  Epoch 3 | Batch 80/222 | det 0.9372 (cls 0.2859 reg 0.6513) recon 0.1372
+  Epoch 3 | Batch 100/222 | det 1.0221 (cls 0.3411 reg 0.6811) recon 0.1388
+  Epoch 3 | Batch 120/222 | det 0.9867 (cls 0.3036 reg 0.6830) recon 0.1192
+  Epoch 3 | Batch 140/222 | det 1.0865 (cls 0.3934 reg 0.6931) recon 0.1286
+  Epoch 3 | Batch 160/222 | det 1.0180 (cls 0.2719 reg 0.7461) recon 0.1363
+  Epoch 3 | Batch 180/222 | det 1.0216 (cls 0.3567 reg 0.6649) recon 0.1496
+  Epoch 3 | Batch 200/222 | det 1.0051 (cls 0.2813 reg 0.7238) recon 0.1553
+  Epoch 3 | Batch 220/222 | det 0.9961 (cls 0.3112 reg 0.6849) recon 0.1023
+Epoch 3 | L_det 0.9995 | val mAP@0.5 0.03 | time 148s | firing {'center_surround': 0.298, 'sew_resnet_1': 0.49, 'sew_resnet_2': 0.269} | sat_max 0.107
+  Epoch 4 | Batch 0/222 | det 1.1078 (cls 0.3760 reg 0.7318) recon 0.0901
+  Epoch 4 | Batch 20/222 | det 0.9425 (cls 0.2554 reg 0.6872) recon 0.1593
+  Epoch 4 | Batch 40/222 | det 0.9428 (cls 0.2785 reg 0.6643) recon 0.1024
+  Epoch 4 | Batch 60/222 | det 1.0160 (cls 0.3032 reg 0.7128) recon 0.1548
+  Epoch 4 | Batch 80/222 | det 1.0468 (cls 0.3457 reg 0.7011) recon 0.1392
+  Epoch 4 | Batch 100/222 | det 0.9521 (cls 0.3170 reg 0.6351) recon 0.2306
+  Epoch 4 | Batch 120/222 | det 0.9523 (cls 0.2982 reg 0.6542) recon 0.0995
+  Epoch 4 | Batch 140/222 | det 0.9314 (cls 0.2859 reg 0.6455) recon 0.1336
+  Epoch 4 | Batch 160/222 | det 0.9902 (cls 0.3471 reg 0.6431) recon 0.2976
+  Epoch 4 | Batch 180/222 | det 0.9941 (cls 0.3338 reg 0.6603) recon 0.1122
+  Epoch 4 | Batch 200/222 | det 0.9060 (cls 0.2372 reg 0.6688) recon 0.1296
+  Epoch 4 | Batch 220/222 | det 0.9240 (cls 0.3100 reg 0.6141) recon 0.1053
+Epoch 4 | L_det 0.9675 | val mAP@0.5 0.03 | time 147s | firing {'center_surround': 0.302, 'sew_resnet_1': 0.495, 'sew_resnet_2': 0.276} | sat_max 0.109
+  Epoch 5 | Batch 0/222 | det 0.9141 (cls 0.2745 reg 0.6396) recon 0.1444
+  Epoch 5 | Batch 20/222 | det 1.0244 (cls 0.3134 reg 0.7110) recon 0.1488
+  Epoch 5 | Batch 40/222 | det 1.0041 (cls 0.3304 reg 0.6736) recon 0.1203
+  Epoch 5 | Batch 60/222 | det 1.0147 (cls 0.3295 reg 0.6852) recon 0.1083
+  Epoch 5 | Batch 80/222 | det 0.9171 (cls 0.3192 reg 0.5979) recon 0.1365
+  Epoch 5 | Batch 100/222 | det 0.8957 (cls 0.2764 reg 0.6193) recon 0.1467
+  Epoch 5 | Batch 120/222 | det 0.9500 (cls 0.2912 reg 0.6588) recon 0.0981
+  Epoch 5 | Batch 140/222 | det 0.9067 (cls 0.2704 reg 0.6363) recon 0.1341
+  Epoch 5 | Batch 160/222 | det 0.9924 (cls 0.3352 reg 0.6572) recon 0.1836
+  Epoch 5 | Batch 180/222 | det 0.9558 (cls 0.3211 reg 0.6348) recon 0.1627
+  Epoch 5 | Batch 200/222 | det 0.8749 (cls 0.2244 reg 0.6506) recon 0.1551
+  Epoch 5 | Batch 220/222 | det 0.9265 (cls 0.2861 reg 0.6404) recon 0.1690
+Epoch 5 | L_det 0.9435 | val mAP@0.5 0.05 | time 149s | firing {'center_surround': 0.304, 'sew_resnet_1': 0.503, 'sew_resnet_2': 0.283} | sat_max 0.114
+  Epoch 6 | Batch 0/222 | det 0.9393 (cls 0.2875 reg 0.6518) recon 0.1586
+  Epoch 6 | Batch 20/222 | det 0.9090 (cls 0.2843 reg 0.6247) recon 0.1174
+  Epoch 6 | Batch 40/222 | det 0.8764 (cls 0.2733 reg 0.6031) recon 0.1248
+  Epoch 6 | Batch 60/222 | det 0.8295 (cls 0.2271 reg 0.6024) recon 0.1255
+  Epoch 6 | Batch 80/222 | det 0.9161 (cls 0.3046 reg 0.6116) recon 0.1567
+  Epoch 6 | Batch 100/222 | det 0.8612 (cls 0.2646 reg 0.5966) recon 0.1077
+  Epoch 6 | Batch 120/222 | det 0.8063 (cls 0.2253 reg 0.5811) recon 0.1335
+  Epoch 6 | Batch 140/222 | det 0.9087 (cls 0.2976 reg 0.6111) recon 0.1502
+  Epoch 6 | Batch 160/222 | det 0.9739 (cls 0.3286 reg 0.6454) recon 0.1372
+  Epoch 6 | Batch 180/222 | det 0.9213 (cls 0.2795 reg 0.6418) recon 0.1165
+  Epoch 6 | Batch 200/222 | det 0.9218 (cls 0.2899 reg 0.6319) recon 0.0973
+  Epoch 6 | Batch 220/222 | det 0.9446 (cls 0.2787 reg 0.6659) recon 0.1295
+Epoch 6 | L_det 0.9188 | val mAP@0.5 0.05 | time 148s | firing {'center_surround': 0.306, 'sew_resnet_1': 0.5, 'sew_resnet_2': 0.298} | sat_max 0.116
+  Epoch 7 | Batch 0/222 | det 0.9486 (cls 0.3511 reg 0.5976) recon 0.1202
+  Epoch 7 | Batch 20/222 | det 0.9506 (cls 0.3400 reg 0.6106) recon 0.1594
+  Epoch 7 | Batch 40/222 | det 0.8973 (cls 0.2808 reg 0.6165) recon 0.1169
+  Epoch 7 | Batch 60/222 | det 0.7912 (cls 0.2098 reg 0.5814) recon 0.1472
+  Epoch 7 | Batch 80/222 | det 1.0097 (cls 0.3498 reg 0.6599) recon 0.1489
+  Epoch 7 | Batch 100/222 | det 0.8889 (cls 0.2733 reg 0.6156) recon 0.1012
+  Epoch 7 | Batch 120/222 | det 0.9563 (cls 0.3283 reg 0.6280) recon 0.1731
+  Epoch 7 | Batch 140/222 | det 0.9875 (cls 0.3400 reg 0.6475) recon 0.1099
+  Epoch 7 | Batch 160/222 | det 0.8273 (cls 0.2952 reg 0.5321) recon 0.1454
+  Epoch 7 | Batch 180/222 | det 0.8393 (cls 0.2537 reg 0.5856) recon 0.1399
+  Epoch 7 | Batch 200/222 | det 0.9794 (cls 0.3066 reg 0.6728) recon 0.1368
+  Epoch 7 | Batch 220/222 | det 0.8962 (cls 0.2853 reg 0.6109) recon 0.1863
+Epoch 7 | L_det 0.9023 | val mAP@0.5 0.05 | time 148s | firing {'center_surround': 0.306, 'sew_resnet_1': 0.498, 'sew_resnet_2': 0.298} | sat_max 0.114
+  Epoch 8 | Batch 0/222 | det 0.9297 (cls 0.3245 reg 0.6052) recon 0.1291
+  Epoch 8 | Batch 20/222 | det 0.8779 (cls 0.2706 reg 0.6073) recon 0.1285
+  Epoch 8 | Batch 40/222 | det 0.9370 (cls 0.3245 reg 0.6125) recon 0.1115
+  Epoch 8 | Batch 60/222 | det 0.8850 (cls 0.2888 reg 0.5962) recon 0.1392
+  Epoch 8 | Batch 80/222 | det 0.9434 (cls 0.3214 reg 0.6221) recon 0.1202
+  Epoch 8 | Batch 100/222 | det 0.8740 (cls 0.2266 reg 0.6474) recon 0.1106
+  Epoch 8 | Batch 120/222 | det 0.8503 (cls 0.2471 reg 0.6032) recon 0.1163
+  Epoch 8 | Batch 140/222 | det 0.8572 (cls 0.2822 reg 0.5750) recon 0.1145
+  Epoch 8 | Batch 160/222 | det 0.8042 (cls 0.2055 reg 0.5987) recon 0.1386
+  Epoch 8 | Batch 180/222 | det 0.9500 (cls 0.2875 reg 0.6625) recon 0.1625
+  Epoch 8 | Batch 200/222 | det 0.9006 (cls 0.2689 reg 0.6318) recon 0.1118
+  Epoch 8 | Batch 220/222 | det 1.0200 (cls 0.3648 reg 0.6553) recon 0.1169
+Epoch 8 | L_det 0.8905 | val mAP@0.5 0.06 | time 149s | firing {'center_surround': 0.307, 'sew_resnet_1': 0.503, 'sew_resnet_2': 0.305} | sat_max 0.118
+  Epoch 9 | Batch 0/222 | det 0.9441 (cls 0.2963 reg 0.6478) recon 0.0966
+  Epoch 9 | Batch 20/222 | det 0.8744 (cls 0.2469 reg 0.6274) recon 0.1249
+  Epoch 9 | Batch 40/222 | det 0.8733 (cls 0.2833 reg 0.5900) recon 0.1155
+  Epoch 9 | Batch 60/222 | det 0.8174 (cls 0.2572 reg 0.5602) recon 0.1189
+  Epoch 9 | Batch 80/222 | det 0.8666 (cls 0.2696 reg 0.5969) recon 0.1282
+  Epoch 9 | Batch 100/222 | det 1.0247 (cls 0.3437 reg 0.6810) recon 0.1134
+  Epoch 9 | Batch 120/222 | det 0.9176 (cls 0.2927 reg 0.6249) recon 0.1459
+  Epoch 9 | Batch 140/222 | det 0.9022 (cls 0.3043 reg 0.5979) recon 0.1584
+  Epoch 9 | Batch 160/222 | det 0.9462 (cls 0.3158 reg 0.6304) recon 0.1601
+  Epoch 9 | Batch 180/222 | det 0.8680 (cls 0.2757 reg 0.5923) recon 0.1647
+  Epoch 9 | Batch 200/222 | det 1.0064 (cls 0.3723 reg 0.6341) recon 0.1217
+  Epoch 9 | Batch 220/222 | det 0.9617 (cls 0.3317 reg 0.6300) recon 0.1068
+Epoch 9 | L_det 0.8816 | val mAP@0.5 0.06 | time 140s | firing {'center_surround': 0.308, 'sew_resnet_1': 0.5, 'sew_resnet_2': 0.305} | sat_max 0.119
+  Epoch 10 | Batch 0/222 | det 0.8567 (cls 0.2259 reg 0.6308) recon 0.1348
+  Epoch 10 | Batch 20/222 | det 0.9655 (cls 0.3303 reg 0.6352) recon 0.1193
+  Epoch 10 | Batch 40/222 | det 0.8348 (cls 0.2452 reg 0.5897) recon 0.1421
+  Epoch 10 | Batch 60/222 | det 0.9026 (cls 0.3078 reg 0.5948) recon 0.1102
+  Epoch 10 | Batch 80/222 | det 0.8781 (cls 0.2722 reg 0.6058) recon 0.1152
+  Epoch 10 | Batch 100/222 | det 0.7829 (cls 0.2456 reg 0.5373) recon 0.1428
+  Epoch 10 | Batch 120/222 | det 0.8227 (cls 0.2303 reg 0.5924) recon 0.1451
+  Epoch 10 | Batch 140/222 | det 0.9037 (cls 0.2926 reg 0.6111) recon 0.1758
+  Epoch 10 | Batch 160/222 | det 0.8283 (cls 0.2848 reg 0.5435) recon 0.1293
+  Epoch 10 | Batch 180/222 | det 0.9184 (cls 0.2759 reg 0.6424) recon 0.2330
+  Epoch 10 | Batch 200/222 | det 0.8810 (cls 0.2880 reg 0.5930) recon 0.1316
+  Epoch 10 | Batch 220/222 | det 0.8090 (cls 0.2441 reg 0.5649) recon 0.1264
+Epoch 10 | L_det 0.8710 | val mAP@0.5 0.06 | time 121s | firing {'center_surround': 0.307, 'sew_resnet_1': 0.494, 'sew_resnet_2': 0.303} | sat_max 0.117
+  Epoch 11 | Batch 0/222 | det 0.8290 (cls 0.2263 reg 0.6027) recon 0.1536
+  Epoch 11 | Batch 20/222 | det 0.7635 (cls 0.1931 reg 0.5704) recon 0.1568
+  Epoch 11 | Batch 40/222 | det 0.8339 (cls 0.2628 reg 0.5712) recon 0.1367
+  Epoch 11 | Batch 60/222 | det 0.8042 (cls 0.2409 reg 0.5633) recon 0.1608
+  Epoch 11 | Batch 80/222 | det 0.9510 (cls 0.3361 reg 0.6148) recon 0.1197
+  Epoch 11 | Batch 100/222 | det 0.9665 (cls 0.3327 reg 0.6338) recon 0.1661
+  Epoch 11 | Batch 120/222 | det 0.7675 (cls 0.2254 reg 0.5421) recon 0.1721
+  Epoch 11 | Batch 140/222 | det 0.8816 (cls 0.2584 reg 0.6233) recon 0.1069
+  Epoch 11 | Batch 160/222 | det 0.9193 (cls 0.2800 reg 0.6392) recon 0.1362
+  Epoch 11 | Batch 180/222 | det 0.8634 (cls 0.2480 reg 0.6154) recon 0.1303
+  Epoch 11 | Batch 200/222 | det 0.8969 (cls 0.2641 reg 0.6328) recon 0.1497
+  Epoch 11 | Batch 220/222 | det 0.8701 (cls 0.2238 reg 0.6463) recon 0.2190
+Epoch 11 | L_det 0.8654 | val mAP@0.5 0.06 | time 120s | firing {'center_surround': 0.306, 'sew_resnet_1': 0.496, 'sew_resnet_2': 0.305} | sat_max 0.116
+  Epoch 12 | Batch 0/222 | det 0.8998 (cls 0.2843 reg 0.6155) recon 0.1242
+  Epoch 12 | Batch 20/222 | det 0.8329 (cls 0.2464 reg 0.5865) recon 0.1199
+  Epoch 12 | Batch 40/222 | det 0.8143 (cls 0.2288 reg 0.5855) recon 0.1821
+  Epoch 12 | Batch 60/222 | det 0.8847 (cls 0.2898 reg 0.5949) recon 0.1831
+  Epoch 12 | Batch 80/222 | det 1.0316 (cls 0.3175 reg 0.7141) recon 0.1346
+  Epoch 12 | Batch 100/222 | det 0.8316 (cls 0.2596 reg 0.5720) recon 0.1660
+  Epoch 12 | Batch 120/222 | det 0.8614 (cls 0.2798 reg 0.5816) recon 0.1234
+  Epoch 12 | Batch 140/222 | det 0.9185 (cls 0.3201 reg 0.5985) recon 0.1178
+  Epoch 12 | Batch 160/222 | det 0.9420 (cls 0.3354 reg 0.6066) recon 0.1402
+  Epoch 12 | Batch 180/222 | det 0.8611 (cls 0.2577 reg 0.6034) recon 0.1804
+  Epoch 12 | Batch 200/222 | det 0.8392 (cls 0.2770 reg 0.5623) recon 0.1546
+  Epoch 12 | Batch 220/222 | det 0.8227 (cls 0.2471 reg 0.5756) recon 0.1222
+Epoch 12 | L_det 0.8587 | val mAP@0.5 0.06 | time 121s | firing {'center_surround': 0.307, 'sew_resnet_1': 0.497, 'sew_resnet_2': 0.306} | sat_max 0.118
+  Epoch 13 | Batch 0/222 | det 0.8872 (cls 0.3015 reg 0.5857) recon 0.1196
+  Epoch 13 | Batch 20/222 | det 0.7816 (cls 0.1977 reg 0.5838) recon 0.1222
+  Epoch 13 | Batch 40/222 | det 0.9189 (cls 0.2971 reg 0.6218) recon 0.1525
+  Epoch 13 | Batch 60/222 | det 0.9705 (cls 0.3176 reg 0.6529) recon 0.1217
+  Epoch 13 | Batch 80/222 | det 0.8024 (cls 0.2149 reg 0.5875) recon 0.1399
+  Epoch 13 | Batch 100/222 | det 0.8050 (cls 0.2459 reg 0.5590) recon 0.2440
+  Epoch 13 | Batch 120/222 | det 0.8075 (cls 0.2463 reg 0.5612) recon 0.1481
+  Epoch 13 | Batch 140/222 | det 0.7971 (cls 0.2152 reg 0.5819) recon 0.1646
+  Epoch 13 | Batch 160/222 | det 0.8303 (cls 0.2633 reg 0.5670) recon 0.1250
+  Epoch 13 | Batch 180/222 | det 0.7372 (cls 0.1789 reg 0.5583) recon 0.1319
+  Epoch 13 | Batch 200/222 | det 0.8150 (cls 0.2188 reg 0.5962) recon 0.1310
+  Epoch 13 | Batch 220/222 | det 0.8046 (cls 0.2388 reg 0.5658) recon 0.1439
+Epoch 13 | L_det 0.8583 | val mAP@0.5 0.07 | time 120s | firing {'center_surround': 0.307, 'sew_resnet_1': 0.498, 'sew_resnet_2': 0.306} | sat_max 0.118
+  Epoch 14 | Batch 0/222 | det 0.7663 (cls 0.2168 reg 0.5495) recon 0.1058
+  Epoch 14 | Batch 20/222 | det 0.8893 (cls 0.2666 reg 0.6227) recon 0.1259
+  Epoch 14 | Batch 40/222 | det 0.7768 (cls 0.2039 reg 0.5729) recon 0.1195
+  Epoch 14 | Batch 60/222 | det 0.8815 (cls 0.2634 reg 0.6181) recon 0.1045
+  Epoch 14 | Batch 80/222 | det 0.8120 (cls 0.2462 reg 0.5658) recon 0.1627
+  Epoch 14 | Batch 100/222 | det 0.7843 (cls 0.2048 reg 0.5796) recon 0.1678
+  Epoch 14 | Batch 120/222 | det 0.9021 (cls 0.2823 reg 0.6197) recon 0.1176
+  Epoch 14 | Batch 140/222 | det 0.8418 (cls 0.2854 reg 0.5565) recon 0.1988
+  Epoch 14 | Batch 160/222 | det 0.7955 (cls 0.2696 reg 0.5259) recon 0.1291
+  Epoch 14 | Batch 180/222 | det 0.7917 (cls 0.2224 reg 0.5693) recon 0.1222
+  Epoch 14 | Batch 200/222 | det 0.9207 (cls 0.2746 reg 0.6461) recon 0.0901
+  Epoch 14 | Batch 220/222 | det 0.8243 (cls 0.2414 reg 0.5830) recon 0.1112
+Epoch 14 | L_det 0.8562 | val mAP@0.5 0.07 | time 120s | firing {'center_surround': 0.308, 'sew_resnet_1': 0.499, 'sew_resnet_2': 0.307} | sat_max 0.118
+=== Test mAP@0.5 (best val epoch 14): 0.0778 ± 0.0076 over 5 eval seeds (0.0680, 0.0900, 0.0748, 0.0821, 0.0740) ===
+Per-class AP: {0: 0.1, 1: 0.0, 2: 0.1, 3: 0.1, 4: 0.1, 5: 0.1, 6: 0.1, 7: 0.1}
+Results saved to results/phase1_pilot_snn_strong_seed42_train.json
+0) ===
+Per-class AP: {0: 0.1, 1: 0.0, 2: 0.1, 3: 0.1, 4: 0.1, 5: 0.1, 6: 0.1, 7: 0.1}
+Results saved to results/phase1_pilot_snn_strong_seed42_train.json
+=== R102_snn_strong_seed42 | device=mps ===
+Trainable params: 1,663,043
+  params[frontend]: 97,994
+  params[calibration]: 19,401
+  params[decoder]: 55,716
+  Epoch 0 | Batch 0/222 | det 2.0630 (cls 1.0825 reg 0.9805) recon 0.5136
+  Epoch 0 | Batch 20/222 | det 1.5382 (cls 0.5815 reg 0.9567) recon 0.4350
+  Epoch 0 | Batch 40/222 | det 1.3704 (cls 0.4134 reg 0.9569) recon 0.2823
+  Epoch 0 | Batch 60/222 | det 1.3064 (cls 0.4015 reg 0.9049) recon 0.2992
+  Epoch 0 | Batch 80/222 | det 1.2380 (cls 0.3369 reg 0.9011) recon 0.2562
+  Epoch 0 | Batch 100/222 | det 1.2309 (cls 0.3272 reg 0.9038) recon 0.2859
+  Epoch 0 | Batch 120/222 | det 1.0960 (cls 0.2667 reg 0.8293) recon 0.2616
+  Epoch 0 | Batch 140/222 | det 1.2175 (cls 0.3776 reg 0.8399) recon 0.1988
+  Epoch 0 | Batch 160/222 | det 1.2474 (cls 0.4305 reg 0.8169) recon 0.2172
+  Epoch 0 | Batch 180/222 | det 1.1345 (cls 0.3352 reg 0.7993) recon 0.2070
+  Epoch 0 | Batch 200/222 | det 1.1944 (cls 0.3541 reg 0.8404) recon 0.1776
+  Epoch 0 | Batch 220/222 | det 1.1096 (cls 0.3357 reg 0.7739) recon 0.1484
+Epoch 0 | L_det 1.2609 | val mAP@0.5 0.01 | time 73s | firing {'center_surround': 0.391, 'sew_resnet_1': 0.592, 'sew_resnet_2': 0.312} | sat_max 0.262
+  Epoch 1 | Batch 0/222 | det 1.1619 (cls 0.3159 reg 0.8460) recon 0.1398
+  Epoch 1 | Batch 20/222 | det 1.0054 (cls 0.2754 reg 0.7300) recon 0.2403
+  Epoch 1 | Batch 40/222 | det 1.1659 (cls 0.3638 reg 0.8020) recon 0.1465
+  Epoch 1 | Batch 60/222 | det 1.1701 (cls 0.3938 reg 0.7764) recon 0.1285
+  Epoch 1 | Batch 80/222 | det 1.0836 (cls 0.3159 reg 0.7677) recon 0.1428
+  Epoch 1 | Batch 100/222 | det 1.1602 (cls 0.3515 reg 0.8087) recon 0.1376
+  Epoch 1 | Batch 120/222 | det 1.0897 (cls 0.3149 reg 0.7749) recon 0.1816
+  Epoch 1 | Batch 140/222 | det 1.0743 (cls 0.3619 reg 0.7124) recon 0.1227
+  Epoch 1 | Batch 160/222 | det 1.1466 (cls 0.3674 reg 0.7792) recon 0.2093
+  Epoch 1 | Batch 180/222 | det 1.1347 (cls 0.3586 reg 0.7761) recon 0.1028
+  Epoch 1 | Batch 200/222 | det 1.1347 (cls 0.3617 reg 0.7730) recon 0.1772
+  Epoch 1 | Batch 220/222 | det 1.0146 (cls 0.3198 reg 0.6948) recon 0.1480
+Epoch 1 | L_det 1.0931 | val mAP@0.5 0.01 | time 72s | firing {'center_surround': 0.342, 'sew_resnet_1': 0.544, 'sew_resnet_2': 0.297} | sat_max 0.175
+  Epoch 2 | Batch 0/222 | det 1.0503 (cls 0.3167 reg 0.7335) recon 0.1589
+  Epoch 2 | Batch 20/222 | det 1.1110 (cls 0.3469 reg 0.7641) recon 0.1172
+  Epoch 2 | Batch 40/222 | det 1.0277 (cls 0.3163 reg 0.7114) recon 0.1268
+  Epoch 2 | Batch 60/222 | det 0.9686 (cls 0.2706 reg 0.6980) recon 0.1763
+  Epoch 2 | Batch 80/222 | det 1.0057 (cls 0.2988 reg 0.7069) recon 0.2004
+  Epoch 2 | Batch 100/222 | det 1.0725 (cls 0.3936 reg 0.6788) recon 0.1546
+  Epoch 2 | Batch 120/222 | det 1.0090 (cls 0.3058 reg 0.7031) recon 0.1049
+  Epoch 2 | Batch 140/222 | det 0.9850 (cls 0.2582 reg 0.7268) recon 0.1223
+  Epoch 2 | Batch 160/222 | det 1.0005 (cls 0.3246 reg 0.6759) recon 0.1466
+  Epoch 2 | Batch 180/222 | det 0.9649 (cls 0.2836 reg 0.6812) recon 0.1531
+  Epoch 2 | Batch 200/222 | det 0.9446 (cls 0.2881 reg 0.6566) recon 0.1386
+  Epoch 2 | Batch 220/222 | det 1.0721 (cls 0.3338 reg 0.7383) recon 0.1963
+Epoch 2 | L_det 1.0419 | val mAP@0.5 0.02 | time 71s | firing {'center_surround': 0.292, 'sew_resnet_1': 0.485, 'sew_resnet_2': 0.268} | sat_max 0.103
+  Epoch 3 | Batch 0/222 | det 1.0062 (cls 0.3262 reg 0.6801) recon 0.1078
+  Epoch 3 | Batch 20/222 | det 1.0443 (cls 0.3281 reg 0.7162) recon 0.1228
+  Epoch 3 | Batch 40/222 | det 0.9628 (cls 0.2788 reg 0.6841) recon 0.1613
+  Epoch 3 | Batch 60/222 | det 1.0782 (cls 0.3397 reg 0.7385) recon 0.1527
+  Epoch 3 | Batch 80/222 | det 0.9400 (cls 0.2901 reg 0.6499) recon 0.1377
+  Epoch 3 | Batch 100/222 | det 1.0274 (cls 0.3449 reg 0.6824) recon 0.1392
+  Epoch 3 | Batch 120/222 | det 0.9829 (cls 0.3034 reg 0.6795) recon 0.1176
+  Epoch 3 | Batch 140/222 | det 1.0904 (cls 0.3963 reg 0.6940) recon 0.1275
+  Epoch 3 | Batch 160/222 | det 1.0168 (cls 0.2734 reg 0.7434) recon 0.1370
+  Epoch 3 | Batch 180/222 | det 1.0087 (cls 0.3513 reg 0.6574) recon 0.1507
+  Epoch 3 | Batch 200/222 | det 0.9977 (cls 0.2785 reg 0.7192) recon 0.1537
+  Epoch 3 | Batch 220/222 | det 0.9905 (cls 0.3122 reg 0.6783) recon 0.1049
+Epoch 3 | L_det 0.9975 | val mAP@0.5 0.03 | time 72s | firing {'center_surround': 0.298, 'sew_resnet_1': 0.488, 'sew_resnet_2': 0.268} | sat_max 0.108
+  Epoch 4 | Batch 0/222 | det 1.1012 (cls 0.3725 reg 0.7287) recon 0.0910
+  Epoch 4 | Batch 20/222 | det 0.9444 (cls 0.2546 reg 0.6898) recon 0.1620
+  Epoch 4 | Batch 40/222 | det 0.9514 (cls 0.2908 reg 0.6606) recon 0.1032
+  Epoch 4 | Batch 60/222 | det 1.0160 (cls 0.3052 reg 0.7109) recon 0.1554
+  Epoch 4 | Batch 80/222 | det 1.0401 (cls 0.3481 reg 0.6920) recon 0.1391
+  Epoch 4 | Batch 100/222 | det 0.9454 (cls 0.3186 reg 0.6269) recon 0.2303
+  Epoch 4 | Batch 120/222 | det 0.9503 (cls 0.2998 reg 0.6505) recon 0.0999
+  Epoch 4 | Batch 140/222 | det 0.9371 (cls 0.2931 reg 0.6440) recon 0.1306
+  Epoch 4 | Batch 160/222 | det 0.9830 (cls 0.3438 reg 0.6392) recon 0.2983
+  Epoch 4 | Batch 180/222 | det 0.9956 (cls 0.3433 reg 0.6523) recon 0.1121
+  Epoch 4 | Batch 200/222 | det 0.8919 (cls 0.2329 reg 0.6590) recon 0.1295
+  Epoch 4 | Batch 220/222 | det 0.9193 (cls 0.3144 reg 0.6049) recon 0.1042
+Epoch 4 | L_det 0.9648 | val mAP@0.5 0.03 | time 72s | firing {'center_surround': 0.303, 'sew_resnet_1': 0.495, 'sew_resnet_2': 0.281} | sat_max 0.112
+  Epoch 5 | Batch 0/222 | det 0.9087 (cls 0.2766 reg 0.6321) recon 0.1483
+  Epoch 5 | Batch 20/222 | det 1.0269 (cls 0.3162 reg 0.7107) recon 0.1487
+  Epoch 5 | Batch 40/222 | det 0.9995 (cls 0.3302 reg 0.6693) recon 0.1184
+  Epoch 5 | Batch 60/222 | det 1.0149 (cls 0.3326 reg 0.6823) recon 0.1077
+  Epoch 5 | Batch 80/222 | det 0.9136 (cls 0.3199 reg 0.5937) recon 0.1352
+  Epoch 5 | Batch 100/222 | det 0.8863 (cls 0.2803 reg 0.6059) recon 0.1481
+  Epoch 5 | Batch 120/222 | det 0.9646 (cls 0.2996 reg 0.6650) recon 0.0973
+  Epoch 5 | Batch 140/222 | det 0.8986 (cls 0.2694 reg 0.6292) recon 0.1350
+  Epoch 5 | Batch 160/222 | det 0.9810 (cls 0.3351 reg 0.6459) recon 0.1804
+  Epoch 5 | Batch 180/222 | det 0.9480 (cls 0.3198 reg 0.6281) recon 0.1609
+  Epoch 5 | Batch 200/222 | det 0.8781 (cls 0.2312 reg 0.6468) recon 0.1568
+  Epoch 5 | Batch 220/222 | det 0.9271 (cls 0.2861 reg 0.6410) recon 0.1679
+Epoch 5 | L_det 0.9413 | val mAP@0.5 0.05 | time 71s | firing {'center_surround': 0.304, 'sew_resnet_1': 0.495, 'sew_resnet_2': 0.287} | sat_max 0.116
+  Epoch 6 | Batch 0/222 | det 0.9326 (cls 0.2919 reg 0.6407) recon 0.1569
+  Epoch 6 | Batch 20/222 | det 0.9097 (cls 0.2880 reg 0.6217) recon 0.1159
+  Epoch 6 | Batch 40/222 | det 0.8777 (cls 0.2762 reg 0.6015) recon 0.1229
+  Epoch 6 | Batch 60/222 | det 0.8338 (cls 0.2310 reg 0.6028) recon 0.1221
+  Epoch 6 | Batch 80/222 | det 0.9197 (cls 0.3089 reg 0.6108) recon 0.1550
+  Epoch 6 | Batch 100/222 | det 0.8463 (cls 0.2681 reg 0.5782) recon 0.1054
+  Epoch 6 | Batch 120/222 | det 0.7971 (cls 0.2232 reg 0.5739) recon 0.1336
+  Epoch 6 | Batch 140/222 | det 0.9153 (cls 0.2992 reg 0.6161) recon 0.1500
+  Epoch 6 | Batch 160/222 | det 0.9824 (cls 0.3283 reg 0.6542) recon 0.1272
+  Epoch 6 | Batch 180/222 | det 0.8897 (cls 0.2639 reg 0.6258) recon 0.1143
+  Epoch 6 | Batch 200/222 | det 0.9018 (cls 0.2893 reg 0.6125) recon 0.0964
+  Epoch 6 | Batch 220/222 | det 0.9414 (cls 0.2839 reg 0.6574) recon 0.1292
+Epoch 6 | L_det 0.9166 | val mAP@0.5 0.05 | time 71s | firing {'center_surround': 0.305, 'sew_resnet_1': 0.496, 'sew_resnet_2': 0.289} | sat_max 0.117
+  Epoch 7 | Batch 0/222 | det 0.9505 (cls 0.3523 reg 0.5982) recon 0.1171
+  Epoch 7 | Batch 20/222 | det 0.9124 (cls 0.3018 reg 0.6106) recon 0.1579
+  Epoch 7 | Batch 40/222 | det 0.8941 (cls 0.2862 reg 0.6079) recon 0.1188
+  Epoch 7 | Batch 60/222 | det 0.8010 (cls 0.2183 reg 0.5828) recon 0.1475
+  Epoch 7 | Batch 80/222 | det 0.9912 (cls 0.3418 reg 0.6494) recon 0.1478
+  Epoch 7 | Batch 100/222 | det 0.9082 (cls 0.2804 reg 0.6279) recon 0.1043
+  Epoch 7 | Batch 120/222 | det 0.9609 (cls 0.3349 reg 0.6260) recon 0.1723
+  Epoch 7 | Batch 140/222 | det 0.9884 (cls 0.3411 reg 0.6473) recon 0.1102
+  Epoch 7 | Batch 160/222 | det 0.8077 (cls 0.2753 reg 0.5323) recon 0.1459
+  Epoch 7 | Batch 180/222 | det 0.8150 (cls 0.2427 reg 0.5723) recon 0.1389
+  Epoch 7 | Batch 200/222 | det 0.9567 (cls 0.3016 reg 0.6551) recon 0.1385
+  Epoch 7 | Batch 220/222 | det 0.8998 (cls 0.2872 reg 0.6127) recon 0.1838
+Epoch 7 | L_det 0.9014 | val mAP@0.5 0.04 | time 71s | firing {'center_surround': 0.306, 'sew_resnet_1': 0.49, 'sew_resnet_2': 0.292} | sat_max 0.123
+  Epoch 8 | Batch 0/222 | det 0.9391 (cls 0.3291 reg 0.6100) recon 0.1256
+  Epoch 8 | Batch 20/222 | det 0.9002 (cls 0.2702 reg 0.6300) recon 0.1290
+  Epoch 8 | Batch 40/222 | det 0.9302 (cls 0.3231 reg 0.6072) recon 0.1112
+  Epoch 8 | Batch 60/222 | det 0.8794 (cls 0.2893 reg 0.5901) recon 0.1403
+  Epoch 8 | Batch 80/222 | det 0.9220 (cls 0.3147 reg 0.6073) recon 0.1175
+  Epoch 8 | Batch 100/222 | det 0.8696 (cls 0.2234 reg 0.6462) recon 0.1118
+  Epoch 8 | Batch 120/222 | det 0.8473 (cls 0.2485 reg 0.5988) recon 0.1154
+  Epoch 8 | Batch 140/222 | det 0.8547 (cls 0.2783 reg 0.5763) recon 0.1143
+  Epoch 8 | Batch 160/222 | det 0.8057 (cls 0.2062 reg 0.5995) recon 0.1381
+  Epoch 8 | Batch 180/222 | det 0.9399 (cls 0.2866 reg 0.6533) recon 0.1662
+  Epoch 8 | Batch 200/222 | det 0.8883 (cls 0.2639 reg 0.6244) recon 0.1111
+  Epoch 8 | Batch 220/222 | det 1.0002 (cls 0.3515 reg 0.6487) recon 0.1161
+Epoch 8 | L_det 0.8882 | val mAP@0.5 0.06 | time 71s | firing {'center_surround': 0.308, 'sew_resnet_1': 0.5, 'sew_resnet_2': 0.311} | sat_max 0.132
+  Epoch 9 | Batch 0/222 | det 0.9312 (cls 0.2999 reg 0.6313) recon 0.0971
+  Epoch 9 | Batch 20/222 | det 0.8730 (cls 0.2511 reg 0.6220) recon 0.1246
+  Epoch 9 | Batch 40/222 | det 0.9365 (cls 0.3353 reg 0.6012) recon 0.1132
+  Epoch 9 | Batch 60/222 | det 0.8267 (cls 0.2495 reg 0.5772) recon 0.1171
+  Epoch 9 | Batch 80/222 | det 0.8713 (cls 0.2891 reg 0.5823) recon 0.1288
+  Epoch 9 | Batch 100/222 | det 1.0541 (cls 0.3664 reg 0.6877) recon 0.1120
+  Epoch 9 | Batch 120/222 | det 0.8923 (cls 0.2786 reg 0.6137) recon 0.1426
+  Epoch 9 | Batch 140/222 | det 0.9138 (cls 0.3234 reg 0.5904) recon 0.1593
+  Epoch 9 | Batch 160/222 | det 0.9765 (cls 0.3516 reg 0.6249) recon 0.1604
+  Epoch 9 | Batch 180/222 | det 0.8745 (cls 0.2909 reg 0.5836) recon 0.1686
+  Epoch 9 | Batch 200/222 | det 0.9963 (cls 0.3584 reg 0.6379) recon 0.1207
+  Epoch 9 | Batch 220/222 | det 0.9551 (cls 0.3245 reg 0.6306) recon 0.1065
+Epoch 9 | L_det 0.8807 | val mAP@0.5 0.06 | time 71s | firing {'center_surround': 0.31, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.317} | sat_max 0.132
+  Epoch 10 | Batch 0/222 | det 0.8333 (cls 0.2182 reg 0.6151) recon 0.1347
+  Epoch 10 | Batch 20/222 | det 0.9461 (cls 0.3201 reg 0.6260) recon 0.1175
+  Epoch 10 | Batch 40/222 | det 0.8189 (cls 0.2272 reg 0.5918) recon 0.1373
+  Epoch 10 | Batch 60/222 | det 0.9214 (cls 0.3208 reg 0.6006) recon 0.1109
+  Epoch 10 | Batch 80/222 | det 0.8838 (cls 0.2852 reg 0.5986) recon 0.1140
+  Epoch 10 | Batch 100/222 | det 0.7979 (cls 0.2565 reg 0.5414) recon 0.1432
+  Epoch 10 | Batch 120/222 | det 0.8508 (cls 0.2611 reg 0.5897) recon 0.1458
+  Epoch 10 | Batch 140/222 | det 0.8955 (cls 0.2901 reg 0.6053) recon 0.1759
+  Epoch 10 | Batch 160/222 | det 0.7622 (cls 0.2527 reg 0.5095) recon 0.1296
+  Epoch 10 | Batch 180/222 | det 0.9271 (cls 0.2859 reg 0.6412) recon 0.2316
+  Epoch 10 | Batch 200/222 | det 0.8753 (cls 0.2766 reg 0.5987) recon 0.1301
+  Epoch 10 | Batch 220/222 | det 0.8203 (cls 0.2655 reg 0.5548) recon 0.1321
+Epoch 10 | L_det 0.8700 | val mAP@0.5 0.07 | time 71s | firing {'center_surround': 0.311, 'sew_resnet_1': 0.503, 'sew_resnet_2': 0.321} | sat_max 0.130
+  Epoch 11 | Batch 0/222 | det 0.8343 (cls 0.2333 reg 0.6010) recon 0.1475
+  Epoch 11 | Batch 20/222 | det 0.7497 (cls 0.1926 reg 0.5571) recon 0.1566
+  Epoch 11 | Batch 40/222 | det 0.8357 (cls 0.2831 reg 0.5526) recon 0.1353
+  Epoch 11 | Batch 60/222 | det 0.7893 (cls 0.2458 reg 0.5435) recon 0.1578
+  Epoch 11 | Batch 80/222 | det 0.9435 (cls 0.3393 reg 0.6042) recon 0.1197
+  Epoch 11 | Batch 100/222 | det 0.9843 (cls 0.3505 reg 0.6337) recon 0.1679
+  Epoch 11 | Batch 120/222 | det 0.7533 (cls 0.2358 reg 0.5175) recon 0.1827
+  Epoch 11 | Batch 140/222 | det 0.9163 (cls 0.2935 reg 0.6227) recon 0.1065
+  Epoch 11 | Batch 160/222 | det 0.9003 (cls 0.2766 reg 0.6236) recon 0.1366
+  Epoch 11 | Batch 180/222 | det 0.8530 (cls 0.2507 reg 0.6023) recon 0.1329
+  Epoch 11 | Batch 200/222 | det 0.9206 (cls 0.2800 reg 0.6407) recon 0.1459
+  Epoch 11 | Batch 220/222 | det 0.8544 (cls 0.2103 reg 0.6441) recon 0.2219
+Epoch 11 | L_det 0.8654 | val mAP@0.5 0.06 | time 71s | firing {'center_surround': 0.311, 'sew_resnet_1': 0.5, 'sew_resnet_2': 0.313} | sat_max 0.131
+  Epoch 12 | Batch 0/222 | det 0.9218 (cls 0.3097 reg 0.6120) recon 0.1232
+  Epoch 12 | Batch 20/222 | det 0.8206 (cls 0.2483 reg 0.5723) recon 0.1185
+  Epoch 12 | Batch 40/222 | det 0.8148 (cls 0.2172 reg 0.5976) recon 0.1830
+  Epoch 12 | Batch 60/222 | det 0.9129 (cls 0.3232 reg 0.5897) recon 0.1803
+  Epoch 12 | Batch 80/222 | det 1.0121 (cls 0.3087 reg 0.7034) recon 0.1403
+  Epoch 12 | Batch 100/222 | det 0.8462 (cls 0.2945 reg 0.5517) recon 0.1614
+  Epoch 12 | Batch 120/222 | det 0.8453 (cls 0.2757 reg 0.5697) recon 0.1246
+  Epoch 12 | Batch 140/222 | det 0.9120 (cls 0.3401 reg 0.5719) recon 0.1169
+  Epoch 12 | Batch 160/222 | det 0.9788 (cls 0.3834 reg 0.5954) recon 0.1399
+  Epoch 12 | Batch 180/222 | det 0.8418 (cls 0.2512 reg 0.5906) recon 0.1801
+  Epoch 12 | Batch 200/222 | det 0.8449 (cls 0.2871 reg 0.5578) recon 0.1543
+  Epoch 12 | Batch 220/222 | det 0.8285 (cls 0.2494 reg 0.5790) recon 0.1194
+Epoch 12 | L_det 0.8558 | val mAP@0.5 0.07 | time 71s | firing {'center_surround': 0.313, 'sew_resnet_1': 0.503, 'sew_resnet_2': 0.322} | sat_max 0.129
+  Epoch 13 | Batch 0/222 | det 0.8694 (cls 0.2938 reg 0.5757) recon 0.1171
+  Epoch 13 | Batch 20/222 | det 0.7629 (cls 0.1960 reg 0.5669) recon 0.1215
+  Epoch 13 | Batch 40/222 | det 0.8918 (cls 0.2708 reg 0.6209) recon 0.1509
+  Epoch 13 | Batch 60/222 | det 0.9717 (cls 0.3228 reg 0.6489) recon 0.1220
+  Epoch 13 | Batch 80/222 | det 0.8330 (cls 0.2480 reg 0.5850) recon 0.1390
+  Epoch 13 | Batch 100/222 | det 0.7914 (cls 0.2471 reg 0.5442) recon 0.2449
+  Epoch 13 | Batch 120/222 | det 0.7829 (cls 0.2327 reg 0.5502) recon 0.1439
+  Epoch 13 | Batch 140/222 | det 0.7941 (cls 0.2253 reg 0.5688) recon 0.1633
+  Epoch 13 | Batch 160/222 | det 0.8162 (cls 0.2562 reg 0.5600) recon 0.1282
+  Epoch 13 | Batch 180/222 | det 0.7082 (cls 0.1774 reg 0.5308) recon 0.1309
+  Epoch 13 | Batch 200/222 | det 0.8110 (cls 0.2444 reg 0.5666) recon 0.1328
+  Epoch 13 | Batch 220/222 | det 0.8006 (cls 0.2343 reg 0.5664) recon 0.1424
+Epoch 13 | L_det 0.8480 | val mAP@0.5 0.07 | time 71s | firing {'center_surround': 0.314, 'sew_resnet_1': 0.504, 'sew_resnet_2': 0.337} | sat_max 0.133
+  Epoch 14 | Batch 0/222 | det 0.7347 (cls 0.2086 reg 0.5261) recon 0.1051
+  Epoch 14 | Batch 20/222 | det 0.9570 (cls 0.3449 reg 0.6121) recon 0.1274
+  Epoch 14 | Batch 40/222 | det 0.7507 (cls 0.1890 reg 0.5617) recon 0.1211
+  Epoch 14 | Batch 60/222 | det 0.8803 (cls 0.2787 reg 0.6016) recon 0.1033
+  Epoch 14 | Batch 80/222 | det 0.7961 (cls 0.2371 reg 0.5590) recon 0.1611
+  Epoch 14 | Batch 100/222 | det 0.7939 (cls 0.2124 reg 0.5815) recon 0.1674
+  Epoch 14 | Batch 120/222 | det 0.9006 (cls 0.2800 reg 0.6206) recon 0.1180
+  Epoch 14 | Batch 140/222 | det 0.8197 (cls 0.2882 reg 0.5315) recon 0.1974
+  Epoch 14 | Batch 160/222 | det 0.8171 (cls 0.2900 reg 0.5271) recon 0.1259
+  Epoch 14 | Batch 180/222 | det 0.7629 (cls 0.2173 reg 0.5456) recon 0.1189
+  Epoch 14 | Batch 200/222 | det 0.9493 (cls 0.3145 reg 0.6349) recon 0.0913
+  Epoch 14 | Batch 220/222 | det 0.8262 (cls 0.2352 reg 0.5910) recon 0.1153
+Epoch 14 | L_det 0.8446 | val mAP@0.5 0.07 | time 71s | firing {'center_surround': 0.316, 'sew_resnet_1': 0.508, 'sew_resnet_2': 0.333} | sat_max 0.133
+  Epoch 15 | Batch 0/222 | det 0.7540 (cls 0.2295 reg 0.5245) recon 0.1428
+  Epoch 15 | Batch 20/222 | det 0.7906 (cls 0.2068 reg 0.5838) recon 0.1330
+  Epoch 15 | Batch 40/222 | det 0.8450 (cls 0.2361 reg 0.6089) recon 0.1508
+  Epoch 15 | Batch 60/222 | det 0.7888 (cls 0.2300 reg 0.5588) recon 0.1535
+  Epoch 15 | Batch 80/222 | det 0.7068 (cls 0.1626 reg 0.5441) recon 0.1526
+  Epoch 15 | Batch 100/222 | det 0.8613 (cls 0.2295 reg 0.6318) recon 0.1876
+  Epoch 15 | Batch 120/222 | det 0.9103 (cls 0.3172 reg 0.5931) recon 0.1197
+  Epoch 15 | Batch 140/222 | det 0.8160 (cls 0.3017 reg 0.5143) recon 0.1173
+  Epoch 15 | Batch 160/222 | det 0.8764 (cls 0.2764 reg 0.6000) recon 0.1195
+  Epoch 15 | Batch 180/222 | det 0.8328 (cls 0.2657 reg 0.5671) recon 0.1120
+  Epoch 15 | Batch 200/222 | det 0.7936 (cls 0.2595 reg 0.5341) recon 0.1218
+  Epoch 15 | Batch 220/222 | det 0.7223 (cls 0.1799 reg 0.5424) recon 0.1076
+Epoch 15 | L_det 0.8392 | val mAP@0.5 0.08 | time 71s | firing {'center_surround': 0.317, 'sew_resnet_1': 0.504, 'sew_resnet_2': 0.334} | sat_max 0.136
+  Epoch 16 | Batch 0/222 | det 0.8863 (cls 0.2962 reg 0.5901) recon 0.1736
+  Epoch 16 | Batch 20/222 | det 0.8425 (cls 0.2869 reg 0.5555) recon 0.1310
+  Epoch 16 | Batch 40/222 | det 0.8587 (cls 0.2728 reg 0.5859) recon 0.1685
+  Epoch 16 | Batch 60/222 | det 0.7617 (cls 0.2314 reg 0.5303) recon 0.1568
+  Epoch 16 | Batch 80/222 | det 0.8776 (cls 0.2832 reg 0.5944) recon 0.1468
+  Epoch 16 | Batch 100/222 | det 0.8120 (cls 0.2358 reg 0.5761) recon 0.1352
+  Epoch 16 | Batch 120/222 | det 0.7375 (cls 0.2231 reg 0.5143) recon 0.1973
+  Epoch 16 | Batch 140/222 | det 0.8863 (cls 0.2667 reg 0.6196) recon 0.1082
+  Epoch 16 | Batch 160/222 | det 0.8295 (cls 0.2129 reg 0.6165) recon 0.1196
+  Epoch 16 | Batch 180/222 | det 0.7734 (cls 0.2377 reg 0.5358) recon 0.1203
+  Epoch 16 | Batch 200/222 | det 0.8199 (cls 0.2404 reg 0.5795) recon 0.1115
+  Epoch 16 | Batch 220/222 | det 0.8429 (cls 0.2669 reg 0.5760) recon 0.1809
+Epoch 16 | L_det 0.8319 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.317, 'sew_resnet_1': 0.505, 'sew_resnet_2': 0.341} | sat_max 0.138
+  Epoch 17 | Batch 0/222 | det 0.7481 (cls 0.2068 reg 0.5413) recon 0.1279
+  Epoch 17 | Batch 20/222 | det 0.9174 (cls 0.3298 reg 0.5876) recon 0.1220
+  Epoch 17 | Batch 40/222 | det 0.8719 (cls 0.2422 reg 0.6297) recon 0.1363
+  Epoch 17 | Batch 60/222 | det 0.7858 (cls 0.2510 reg 0.5348) recon 0.1083
+  Epoch 17 | Batch 80/222 | det 0.8507 (cls 0.2788 reg 0.5719) recon 0.1207
+  Epoch 17 | Batch 100/222 | det 0.9190 (cls 0.3116 reg 0.6074) recon 0.1208
+  Epoch 17 | Batch 120/222 | det 0.8210 (cls 0.2552 reg 0.5658) recon 0.1221
+  Epoch 17 | Batch 140/222 | det 0.9439 (cls 0.2802 reg 0.6638) recon 0.1479
+  Epoch 17 | Batch 160/222 | det 0.7525 (cls 0.2098 reg 0.5427) recon 0.1311
+  Epoch 17 | Batch 180/222 | det 0.7770 (cls 0.2133 reg 0.5637) recon 0.1285
+  Epoch 17 | Batch 200/222 | det 0.8184 (cls 0.2478 reg 0.5707) recon 0.1265
+  Epoch 17 | Batch 220/222 | det 0.8652 (cls 0.2555 reg 0.6097) recon 0.1743
+Epoch 17 | L_det 0.8287 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.318, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.344} | sat_max 0.137
+  Epoch 18 | Batch 0/222 | det 0.8629 (cls 0.2320 reg 0.6309) recon 0.1134
+  Epoch 18 | Batch 20/222 | det 0.7341 (cls 0.2385 reg 0.4956) recon 0.1658
+  Epoch 18 | Batch 40/222 | det 0.6769 (cls 0.1979 reg 0.4790) recon 0.1300
+  Epoch 18 | Batch 60/222 | det 0.7913 (cls 0.2686 reg 0.5227) recon 0.1634
+  Epoch 18 | Batch 80/222 | det 0.6867 (cls 0.1790 reg 0.5077) recon 0.1299
+  Epoch 18 | Batch 100/222 | det 0.8253 (cls 0.2574 reg 0.5679) recon 0.1693
+  Epoch 18 | Batch 120/222 | det 0.8269 (cls 0.2555 reg 0.5714) recon 0.1936
+  Epoch 18 | Batch 140/222 | det 0.7971 (cls 0.2327 reg 0.5644) recon 0.1533
+  Epoch 18 | Batch 160/222 | det 0.7292 (cls 0.1818 reg 0.5474) recon 0.1461
+  Epoch 18 | Batch 180/222 | det 0.7365 (cls 0.2004 reg 0.5361) recon 0.1179
+  Epoch 18 | Batch 200/222 | det 0.8136 (cls 0.2590 reg 0.5546) recon 0.1202
+  Epoch 18 | Batch 220/222 | det 0.8338 (cls 0.2379 reg 0.5960) recon 0.1899
+Epoch 18 | L_det 0.8227 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.319, 'sew_resnet_1': 0.51, 'sew_resnet_2': 0.346} | sat_max 0.138
+  Epoch 19 | Batch 0/222 | det 0.9309 (cls 0.2418 reg 0.6890) recon 0.1186
+  Epoch 19 | Batch 20/222 | det 0.7673 (cls 0.2395 reg 0.5277) recon 0.1401
+  Epoch 19 | Batch 40/222 | det 0.7730 (cls 0.2348 reg 0.5382) recon 0.1142
+  Epoch 19 | Batch 60/222 | det 0.8836 (cls 0.3221 reg 0.5615) recon 0.1468
+  Epoch 19 | Batch 80/222 | det 0.7897 (cls 0.2109 reg 0.5788) recon 0.1176
+  Epoch 19 | Batch 100/222 | det 0.9376 (cls 0.2770 reg 0.6606) recon 0.1450
+  Epoch 19 | Batch 120/222 | det 0.8285 (cls 0.2594 reg 0.5691) recon 0.1471
+  Epoch 19 | Batch 140/222 | det 0.7920 (cls 0.2263 reg 0.5657) recon 0.1563
+  Epoch 19 | Batch 160/222 | det 0.8236 (cls 0.2696 reg 0.5540) recon 0.1153
+  Epoch 19 | Batch 180/222 | det 0.7086 (cls 0.1846 reg 0.5241) recon 0.0932
+  Epoch 19 | Batch 200/222 | det 0.7386 (cls 0.2230 reg 0.5156) recon 0.1072
+  Epoch 19 | Batch 220/222 | det 0.8218 (cls 0.2811 reg 0.5407) recon 0.1238
+Epoch 19 | L_det 0.8202 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.32, 'sew_resnet_1': 0.51, 'sew_resnet_2': 0.347} | sat_max 0.139
+  Epoch 20 | Batch 0/222 | det 0.7226 (cls 0.2218 reg 0.5009) recon 0.1507
+  Epoch 20 | Batch 20/222 | det 0.8205 (cls 0.2536 reg 0.5669) recon 0.1599
+  Epoch 20 | Batch 40/222 | det 0.8063 (cls 0.2712 reg 0.5351) recon 0.1026
+  Epoch 20 | Batch 60/222 | det 0.9277 (cls 0.3215 reg 0.6062) recon 0.1084
+  Epoch 20 | Batch 80/222 | det 0.6714 (cls 0.1743 reg 0.4971) recon 0.2141
+  Epoch 20 | Batch 100/222 | det 0.7771 (cls 0.1996 reg 0.5774) recon 0.1292
+  Epoch 20 | Batch 120/222 | det 0.8087 (cls 0.2232 reg 0.5855) recon 0.1218
+  Epoch 20 | Batch 140/222 | det 0.8114 (cls 0.2225 reg 0.5889) recon 0.1288
+  Epoch 20 | Batch 160/222 | det 0.8399 (cls 0.1827 reg 0.6572) recon 0.1348
+  Epoch 20 | Batch 180/222 | det 0.7029 (cls 0.1814 reg 0.5216) recon 0.1208
+  Epoch 20 | Batch 200/222 | det 0.6878 (cls 0.1814 reg 0.5064) recon 0.1139
+  Epoch 20 | Batch 220/222 | det 0.6421 (cls 0.1761 reg 0.4660) recon 0.1208
+Epoch 20 | L_det 0.8128 | val mAP@0.5 0.07 | time 71s | firing {'center_surround': 0.319, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.345} | sat_max 0.138
+  Epoch 21 | Batch 0/222 | det 0.8371 (cls 0.2258 reg 0.6114) recon 0.1172
+  Epoch 21 | Batch 20/222 | det 0.8393 (cls 0.2485 reg 0.5909) recon 0.1471
+  Epoch 21 | Batch 40/222 | det 0.8128 (cls 0.2495 reg 0.5634) recon 0.1053
+  Epoch 21 | Batch 60/222 | det 0.7405 (cls 0.2030 reg 0.5375) recon 0.1354
+  Epoch 21 | Batch 80/222 | det 0.7802 (cls 0.1681 reg 0.6121) recon 0.1375
+  Epoch 21 | Batch 100/222 | det 0.9114 (cls 0.2850 reg 0.6264) recon 0.1457
+  Epoch 21 | Batch 120/222 | det 0.7788 (cls 0.1992 reg 0.5796) recon 0.1147
+  Epoch 21 | Batch 140/222 | det 0.7455 (cls 0.2447 reg 0.5008) recon 0.1532
+  Epoch 21 | Batch 160/222 | det 0.7767 (cls 0.2101 reg 0.5666) recon 0.1156
+  Epoch 21 | Batch 180/222 | det 0.7698 (cls 0.1957 reg 0.5741) recon 0.1366
+  Epoch 21 | Batch 200/222 | det 0.7876 (cls 0.2105 reg 0.5771) recon 0.1747
+  Epoch 21 | Batch 220/222 | det 0.7941 (cls 0.2353 reg 0.5588) recon 0.1457
+Epoch 21 | L_det 0.8104 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.32, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.351} | sat_max 0.139
+  Epoch 22 | Batch 0/222 | det 0.7807 (cls 0.2555 reg 0.5252) recon 0.1792
+  Epoch 22 | Batch 20/222 | det 0.8007 (cls 0.2335 reg 0.5672) recon 0.1504
+  Epoch 22 | Batch 40/222 | det 0.7490 (cls 0.1991 reg 0.5499) recon 0.1283
+  Epoch 22 | Batch 60/222 | det 0.8383 (cls 0.2685 reg 0.5698) recon 0.1694
+  Epoch 22 | Batch 80/222 | det 0.8240 (cls 0.2551 reg 0.5689) recon 0.1100
+  Epoch 22 | Batch 100/222 | det 0.9232 (cls 0.2735 reg 0.6496) recon 0.0927
+  Epoch 22 | Batch 120/222 | det 0.7858 (cls 0.1928 reg 0.5930) recon 0.1218
+  Epoch 22 | Batch 140/222 | det 0.7921 (cls 0.2416 reg 0.5505) recon 0.1184
+  Epoch 22 | Batch 160/222 | det 0.7620 (cls 0.2415 reg 0.5205) recon 0.1356
+  Epoch 22 | Batch 180/222 | det 0.7798 (cls 0.2341 reg 0.5457) recon 0.1242
+  Epoch 22 | Batch 200/222 | det 0.7897 (cls 0.2399 reg 0.5498) recon 0.1059
+  Epoch 22 | Batch 220/222 | det 0.7986 (cls 0.2478 reg 0.5507) recon 0.1785
+Epoch 22 | L_det 0.8070 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.322, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.355} | sat_max 0.138
+  Epoch 23 | Batch 0/222 | det 0.7251 (cls 0.2105 reg 0.5147) recon 0.1263
+  Epoch 23 | Batch 20/222 | det 0.7900 (cls 0.2557 reg 0.5342) recon 0.1110
+  Epoch 23 | Batch 40/222 | det 0.8141 (cls 0.2408 reg 0.5733) recon 0.1207
+  Epoch 23 | Batch 60/222 | det 0.8132 (cls 0.2700 reg 0.5432) recon 0.1337
+  Epoch 23 | Batch 80/222 | det 0.7904 (cls 0.2430 reg 0.5474) recon 0.1262
+  Epoch 23 | Batch 100/222 | det 0.8830 (cls 0.3052 reg 0.5778) recon 0.2051
+  Epoch 23 | Batch 120/222 | det 0.8259 (cls 0.2582 reg 0.5677) recon 0.1290
+  Epoch 23 | Batch 140/222 | det 0.8460 (cls 0.2702 reg 0.5758) recon 0.1646
+  Epoch 23 | Batch 160/222 | det 0.7107 (cls 0.1848 reg 0.5259) recon 0.1305
+  Epoch 23 | Batch 180/222 | det 0.8227 (cls 0.2460 reg 0.5767) recon 0.1284
+  Epoch 23 | Batch 200/222 | det 0.8245 (cls 0.2172 reg 0.6073) recon 0.0928
+  Epoch 23 | Batch 220/222 | det 0.8584 (cls 0.2479 reg 0.6104) recon 0.1388
+Epoch 23 | L_det 0.8044 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.32, 'sew_resnet_1': 0.504, 'sew_resnet_2': 0.35} | sat_max 0.138
+  Epoch 24 | Batch 0/222 | det 0.7958 (cls 0.2323 reg 0.5635) recon 0.1049
+  Epoch 24 | Batch 20/222 | det 0.8489 (cls 0.2471 reg 0.6018) recon 0.1288
+  Epoch 24 | Batch 40/222 | det 0.8081 (cls 0.2705 reg 0.5376) recon 0.1476
+  Epoch 24 | Batch 60/222 | det 0.7783 (cls 0.2293 reg 0.5489) recon 0.1353
+  Epoch 24 | Batch 80/222 | det 0.9183 (cls 0.2855 reg 0.6329) recon 0.1117
+  Epoch 24 | Batch 100/222 | det 0.7713 (cls 0.2202 reg 0.5511) recon 0.1380
+  Epoch 24 | Batch 120/222 | det 0.9455 (cls 0.2885 reg 0.6569) recon 0.1327
+  Epoch 24 | Batch 140/222 | det 0.8299 (cls 0.2635 reg 0.5665) recon 0.1133
+  Epoch 24 | Batch 160/222 | det 0.8026 (cls 0.2473 reg 0.5553) recon 0.1012
+  Epoch 24 | Batch 180/222 | det 0.7467 (cls 0.1819 reg 0.5648) recon 0.1373
+  Epoch 24 | Batch 200/222 | det 0.7208 (cls 0.1749 reg 0.5459) recon 0.1358
+  Epoch 24 | Batch 220/222 | det 0.8140 (cls 0.2370 reg 0.5769) recon 0.1761
+Epoch 24 | L_det 0.8011 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.32, 'sew_resnet_1': 0.503, 'sew_resnet_2': 0.351} | sat_max 0.138
+  Epoch 25 | Batch 0/222 | det 0.8353 (cls 0.2522 reg 0.5832) recon 0.1322
+  Epoch 25 | Batch 20/222 | det 0.7989 (cls 0.2495 reg 0.5495) recon 0.1474
+  Epoch 25 | Batch 40/222 | det 0.7540 (cls 0.2289 reg 0.5251) recon 0.1374
+  Epoch 25 | Batch 60/222 | det 0.7853 (cls 0.2495 reg 0.5358) recon 0.1409
+  Epoch 25 | Batch 80/222 | det 0.8515 (cls 0.2813 reg 0.5702) recon 0.1208
+  Epoch 25 | Batch 100/222 | det 0.9356 (cls 0.2551 reg 0.6805) recon 0.1044
+  Epoch 25 | Batch 120/222 | det 0.7238 (cls 0.2144 reg 0.5094) recon 0.1484
+  Epoch 25 | Batch 140/222 | det 0.8531 (cls 0.2295 reg 0.6236) recon 0.1053
+  Epoch 25 | Batch 160/222 | det 0.7153 (cls 0.1949 reg 0.5204) recon 0.1368
+  Epoch 25 | Batch 180/222 | det 0.9191 (cls 0.3103 reg 0.6088) recon 0.1586
+  Epoch 25 | Batch 200/222 | det 0.8979 (cls 0.3047 reg 0.5932) recon 0.1233
+  Epoch 25 | Batch 220/222 | det 0.7597 (cls 0.2442 reg 0.5154) recon 0.1130
+Epoch 25 | L_det 0.7949 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.321, 'sew_resnet_1': 0.505, 'sew_resnet_2': 0.351} | sat_max 0.139
+  Epoch 26 | Batch 0/222 | det 0.7703 (cls 0.2472 reg 0.5230) recon 0.1592
+  Epoch 26 | Batch 20/222 | det 0.7226 (cls 0.2094 reg 0.5131) recon 0.1511
+  Epoch 26 | Batch 40/222 | det 0.8283 (cls 0.2395 reg 0.5888) recon 0.1254
+  Epoch 26 | Batch 60/222 | det 1.1073 (cls 0.3375 reg 0.7698) recon 0.1915
+  Epoch 26 | Batch 80/222 | det 0.8635 (cls 0.2809 reg 0.5826) recon 0.1348
+  Epoch 26 | Batch 100/222 | det 0.6725 (cls 0.1765 reg 0.4960) recon 0.1692
+  Epoch 26 | Batch 120/222 | det 0.8429 (cls 0.2331 reg 0.6097) recon 0.1426
+  Epoch 26 | Batch 140/222 | det 0.7155 (cls 0.1887 reg 0.5268) recon 0.1863
+  Epoch 26 | Batch 160/222 | det 0.8941 (cls 0.2985 reg 0.5956) recon 0.1156
+  Epoch 26 | Batch 180/222 | det 0.6513 (cls 0.1771 reg 0.4742) recon 0.1784
+  Epoch 26 | Batch 200/222 | det 0.8958 (cls 0.2785 reg 0.6173) recon 0.2083
+  Epoch 26 | Batch 220/222 | det 0.7498 (cls 0.1719 reg 0.5779) recon 0.1418
+Epoch 26 | L_det 0.7949 | val mAP@0.5 0.09 | time 71s | firing {'center_surround': 0.321, 'sew_resnet_1': 0.505, 'sew_resnet_2': 0.352} | sat_max 0.139
+  Epoch 27 | Batch 0/222 | det 0.8887 (cls 0.2753 reg 0.6134) recon 0.1143
+  Epoch 27 | Batch 20/222 | det 0.7129 (cls 0.2124 reg 0.5005) recon 0.1317
+  Epoch 27 | Batch 40/222 | det 0.7734 (cls 0.2441 reg 0.5293) recon 0.1134
+  Epoch 27 | Batch 60/222 | det 0.6374 (cls 0.1773 reg 0.4601) recon 0.1149
+  Epoch 27 | Batch 80/222 | det 0.7470 (cls 0.2067 reg 0.5403) recon 0.2170
+  Epoch 27 | Batch 100/222 | det 0.8307 (cls 0.2669 reg 0.5639) recon 0.1228
+  Epoch 27 | Batch 120/222 | det 0.8219 (cls 0.2108 reg 0.6111) recon 0.2462
+  Epoch 27 | Batch 140/222 | det 0.7444 (cls 0.1936 reg 0.5509) recon 0.1301
+  Epoch 27 | Batch 160/222 | det 0.7644 (cls 0.1977 reg 0.5667) recon 0.1249
+  Epoch 27 | Batch 180/222 | det 0.7845 (cls 0.2277 reg 0.5569) recon 0.1112
+  Epoch 27 | Batch 200/222 | det 0.8476 (cls 0.2686 reg 0.5790) recon 0.1757
+  Epoch 27 | Batch 220/222 | det 0.6557 (cls 0.1780 reg 0.4777) recon 0.1225
+Epoch 27 | L_det 0.7948 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.354} | sat_max 0.138
+  Epoch 28 | Batch 0/222 | det 0.7635 (cls 0.2334 reg 0.5300) recon 0.1678
+  Epoch 28 | Batch 20/222 | det 0.7075 (cls 0.2257 reg 0.4818) recon 0.1414
+  Epoch 28 | Batch 40/222 | det 0.7694 (cls 0.2150 reg 0.5544) recon 0.1316
+  Epoch 28 | Batch 60/222 | det 0.7557 (cls 0.2152 reg 0.5405) recon 0.1323
+  Epoch 28 | Batch 80/222 | det 0.7420 (cls 0.2039 reg 0.5380) recon 0.1278
+  Epoch 28 | Batch 100/222 | det 0.7432 (cls 0.2121 reg 0.5311) recon 0.1264
+  Epoch 28 | Batch 120/222 | det 0.7613 (cls 0.2202 reg 0.5410) recon 0.1472
+  Epoch 28 | Batch 140/222 | det 0.6597 (cls 0.1555 reg 0.5042) recon 0.1052
+  Epoch 28 | Batch 160/222 | det 0.7118 (cls 0.1785 reg 0.5333) recon 0.1978
+  Epoch 28 | Batch 180/222 | det 0.8103 (cls 0.2385 reg 0.5718) recon 0.1886
+  Epoch 28 | Batch 200/222 | det 0.7056 (cls 0.1694 reg 0.5361) recon 0.1148
+  Epoch 28 | Batch 220/222 | det 0.8501 (cls 0.2195 reg 0.6306) recon 0.1185
+Epoch 28 | L_det 0.7919 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.508, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 29 | Batch 0/222 | det 0.7917 (cls 0.2448 reg 0.5470) recon 0.1421
+  Epoch 29 | Batch 20/222 | det 0.8733 (cls 0.2148 reg 0.6585) recon 0.1352
+  Epoch 29 | Batch 40/222 | det 0.7636 (cls 0.2267 reg 0.5369) recon 0.1830
+  Epoch 29 | Batch 60/222 | det 0.8044 (cls 0.2543 reg 0.5501) recon 0.1540
+  Epoch 29 | Batch 80/222 | det 0.7359 (cls 0.2276 reg 0.5083) recon 0.1086
+  Epoch 29 | Batch 100/222 | det 0.8274 (cls 0.1863 reg 0.6411) recon 0.1111
+  Epoch 29 | Batch 120/222 | det 0.7525 (cls 0.1806 reg 0.5719) recon 0.1235
+  Epoch 29 | Batch 140/222 | det 0.7710 (cls 0.2268 reg 0.5442) recon 0.1190
+  Epoch 29 | Batch 160/222 | det 0.8471 (cls 0.2074 reg 0.6397) recon 0.1405
+  Epoch 29 | Batch 180/222 | det 0.7916 (cls 0.1877 reg 0.6039) recon 0.1169
+  Epoch 29 | Batch 200/222 | det 0.8218 (cls 0.2261 reg 0.5956) recon 0.1376
+  Epoch 29 | Batch 220/222 | det 0.7846 (cls 0.2200 reg 0.5646) recon 0.1242
+Epoch 29 | L_det 0.7855 | val mAP@0.5 0.11 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.509, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 30 | Batch 0/222 | det 0.7383 (cls 0.1640 reg 0.5743) recon 0.1547
+  Epoch 30 | Batch 20/222 | det 0.7947 (cls 0.2376 reg 0.5571) recon 0.1331
+  Epoch 30 | Batch 40/222 | det 0.7043 (cls 0.2126 reg 0.4917) recon 0.1147
+  Epoch 30 | Batch 60/222 | det 0.6872 (cls 0.1766 reg 0.5106) recon 0.0889
+  Epoch 30 | Batch 80/222 | det 0.6606 (cls 0.1877 reg 0.4729) recon 0.1276
+  Epoch 30 | Batch 100/222 | det 0.7313 (cls 0.2070 reg 0.5243) recon 0.1686
+  Epoch 30 | Batch 120/222 | det 0.6103 (cls 0.1706 reg 0.4397) recon 0.2100
+  Epoch 30 | Batch 140/222 | det 0.7331 (cls 0.1900 reg 0.5431) recon 0.1304
+  Epoch 30 | Batch 160/222 | det 0.7161 (cls 0.1580 reg 0.5581) recon 0.1079
+  Epoch 30 | Batch 180/222 | det 0.8024 (cls 0.2370 reg 0.5654) recon 0.1258
+  Epoch 30 | Batch 200/222 | det 0.7481 (cls 0.2363 reg 0.5118) recon 0.1295
+  Epoch 30 | Batch 220/222 | det 0.7513 (cls 0.2414 reg 0.5099) recon 0.1322
+Epoch 30 | L_det 0.7862 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.322, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 31 | Batch 0/222 | det 0.7621 (cls 0.2203 reg 0.5418) recon 0.1274
+  Epoch 31 | Batch 20/222 | det 0.7793 (cls 0.2494 reg 0.5299) recon 0.1436
+  Epoch 31 | Batch 40/222 | det 0.7625 (cls 0.2111 reg 0.5514) recon 0.1457
+  Epoch 31 | Batch 60/222 | det 0.7246 (cls 0.2160 reg 0.5085) recon 0.1355
+  Epoch 31 | Batch 80/222 | det 0.7226 (cls 0.1973 reg 0.5253) recon 0.0972
+  Epoch 31 | Batch 100/222 | det 0.7505 (cls 0.1825 reg 0.5680) recon 0.1163
+  Epoch 31 | Batch 120/222 | det 0.6988 (cls 0.1872 reg 0.5117) recon 0.1363
+  Epoch 31 | Batch 140/222 | det 0.9154 (cls 0.3119 reg 0.6036) recon 0.2166
+  Epoch 31 | Batch 160/222 | det 0.8820 (cls 0.2875 reg 0.5945) recon 0.1473
+  Epoch 31 | Batch 180/222 | det 0.7832 (cls 0.2234 reg 0.5598) recon 0.1416
+  Epoch 31 | Batch 200/222 | det 0.6660 (cls 0.1740 reg 0.4920) recon 0.1330
+  Epoch 31 | Batch 220/222 | det 0.9043 (cls 0.2633 reg 0.6410) recon 0.1604
+Epoch 31 | L_det 0.7836 | val mAP@0.5 0.10 | time 70s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.508, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 32 | Batch 0/222 | det 0.7709 (cls 0.2244 reg 0.5466) recon 0.1213
+  Epoch 32 | Batch 20/222 | det 0.7914 (cls 0.2648 reg 0.5266) recon 0.1216
+  Epoch 32 | Batch 40/222 | det 0.7812 (cls 0.2100 reg 0.5712) recon 0.1539
+  Epoch 32 | Batch 60/222 | det 0.8114 (cls 0.2400 reg 0.5714) recon 0.1462
+  Epoch 32 | Batch 80/222 | det 0.7547 (cls 0.1991 reg 0.5556) recon 0.1081
+  Epoch 32 | Batch 100/222 | det 0.6704 (cls 0.1786 reg 0.4918) recon 0.1277
+  Epoch 32 | Batch 120/222 | det 0.9336 (cls 0.2746 reg 0.6591) recon 0.1921
+  Epoch 32 | Batch 140/222 | det 0.7856 (cls 0.2493 reg 0.5363) recon 0.1275
+  Epoch 32 | Batch 160/222 | det 0.7714 (cls 0.2162 reg 0.5552) recon 0.1249
+  Epoch 32 | Batch 180/222 | det 0.8470 (cls 0.2637 reg 0.5833) recon 0.1160
+  Epoch 32 | Batch 200/222 | det 0.6755 (cls 0.1483 reg 0.5272) recon 0.1528
+  Epoch 32 | Batch 220/222 | det 0.8445 (cls 0.2753 reg 0.5692) recon 0.1358
+Epoch 32 | L_det 0.7812 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.324, 'sew_resnet_1': 0.508, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 33 | Batch 0/222 | det 0.7854 (cls 0.2472 reg 0.5383) recon 0.1170
+  Epoch 33 | Batch 20/222 | det 0.8327 (cls 0.2483 reg 0.5844) recon 0.1206
+  Epoch 33 | Batch 40/222 | det 0.7944 (cls 0.2400 reg 0.5544) recon 0.1914
+  Epoch 33 | Batch 60/222 | det 0.8051 (cls 0.2281 reg 0.5770) recon 0.1136
+  Epoch 33 | Batch 80/222 | det 0.7707 (cls 0.2252 reg 0.5455) recon 0.1651
+  Epoch 33 | Batch 100/222 | det 0.7653 (cls 0.2061 reg 0.5592) recon 0.1479
+  Epoch 33 | Batch 120/222 | det 0.6683 (cls 0.1636 reg 0.5047) recon 0.1223
+  Epoch 33 | Batch 140/222 | det 0.7705 (cls 0.2521 reg 0.5185) recon 0.1272
+  Epoch 33 | Batch 160/222 | det 0.8127 (cls 0.2398 reg 0.5728) recon 0.2205
+  Epoch 33 | Batch 180/222 | det 0.6973 (cls 0.1840 reg 0.5133) recon 0.1189
+  Epoch 33 | Batch 200/222 | det 0.8719 (cls 0.3341 reg 0.5378) recon 0.2664
+  Epoch 33 | Batch 220/222 | det 0.8995 (cls 0.3214 reg 0.5781) recon 0.1510
+Epoch 33 | L_det 0.7791 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.354} | sat_max 0.138
+  Epoch 34 | Batch 0/222 | det 0.8068 (cls 0.2586 reg 0.5482) recon 0.1447
+  Epoch 34 | Batch 20/222 | det 0.7997 (cls 0.2290 reg 0.5707) recon 0.1428
+  Epoch 34 | Batch 40/222 | det 0.7165 (cls 0.2015 reg 0.5149) recon 0.1348
+  Epoch 34 | Batch 60/222 | det 0.7890 (cls 0.2334 reg 0.5555) recon 0.2057
+  Epoch 34 | Batch 80/222 | det 0.7305 (cls 0.2383 reg 0.4921) recon 0.1038
+  Epoch 34 | Batch 100/222 | det 0.6582 (cls 0.1843 reg 0.4738) recon 0.1408
+  Epoch 34 | Batch 120/222 | det 0.7004 (cls 0.1747 reg 0.5257) recon 0.1447
+  Epoch 34 | Batch 140/222 | det 0.7579 (cls 0.2324 reg 0.5254) recon 0.1327
+  Epoch 34 | Batch 160/222 | det 0.8219 (cls 0.2556 reg 0.5663) recon 0.1259
+  Epoch 34 | Batch 180/222 | det 0.9231 (cls 0.2683 reg 0.6548) recon 0.1104
+  Epoch 34 | Batch 200/222 | det 0.8290 (cls 0.2394 reg 0.5896) recon 0.1183
+  Epoch 34 | Batch 220/222 | det 0.8666 (cls 0.3071 reg 0.5596) recon 0.1342
+Epoch 34 | L_det 0.7797 | val mAP@0.5 0.11 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 35 | Batch 0/222 | det 0.7898 (cls 0.2215 reg 0.5684) recon 0.0973
+  Epoch 35 | Batch 20/222 | det 0.7754 (cls 0.2075 reg 0.5680) recon 0.1289
+  Epoch 35 | Batch 40/222 | det 0.8354 (cls 0.2725 reg 0.5630) recon 0.1081
+  Epoch 35 | Batch 60/222 | det 0.7376 (cls 0.2045 reg 0.5332) recon 0.1505
+  Epoch 35 | Batch 80/222 | det 0.7001 (cls 0.1795 reg 0.5205) recon 0.1340
+  Epoch 35 | Batch 100/222 | det 0.8246 (cls 0.2288 reg 0.5958) recon 0.1626
+  Epoch 35 | Batch 120/222 | det 0.8020 (cls 0.2290 reg 0.5730) recon 0.1108
+  Epoch 35 | Batch 140/222 | det 0.8337 (cls 0.2562 reg 0.5775) recon 0.1239
+  Epoch 35 | Batch 160/222 | det 0.7084 (cls 0.2108 reg 0.4976) recon 0.1356
+  Epoch 35 | Batch 180/222 | det 0.8358 (cls 0.2768 reg 0.5590) recon 0.1178
+  Epoch 35 | Batch 200/222 | det 0.6840 (cls 0.2201 reg 0.4640) recon 0.1303
+  Epoch 35 | Batch 220/222 | det 0.8286 (cls 0.2602 reg 0.5684) recon 0.1543
+Epoch 35 | L_det 0.7794 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 36 | Batch 0/222 | det 0.8897 (cls 0.2510 reg 0.6388) recon 0.1373
+  Epoch 36 | Batch 20/222 | det 0.8132 (cls 0.2426 reg 0.5705) recon 0.1161
+  Epoch 36 | Batch 40/222 | det 0.7023 (cls 0.1885 reg 0.5138) recon 0.1419
+  Epoch 36 | Batch 60/222 | det 0.7226 (cls 0.2305 reg 0.4922) recon 0.1229
+  Epoch 36 | Batch 80/222 | det 0.7099 (cls 0.1957 reg 0.5143) recon 0.1207
+  Epoch 36 | Batch 100/222 | det 0.8376 (cls 0.2968 reg 0.5408) recon 0.1445
+  Epoch 36 | Batch 120/222 | det 0.7619 (cls 0.1792 reg 0.5827) recon 0.1359
+  Epoch 36 | Batch 140/222 | det 0.7501 (cls 0.2024 reg 0.5477) recon 0.1422
+  Epoch 36 | Batch 160/222 | det 0.8643 (cls 0.2585 reg 0.6059) recon 0.1110
+  Epoch 36 | Batch 180/222 | det 0.9133 (cls 0.3220 reg 0.5913) recon 0.1611
+  Epoch 36 | Batch 200/222 | det 0.8273 (cls 0.3231 reg 0.5042) recon 0.1098
+  Epoch 36 | Batch 220/222 | det 0.6299 (cls 0.1666 reg 0.4632) recon 0.1631
+Epoch 36 | L_det 0.7771 | val mAP@0.5 0.11 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 37 | Batch 0/222 | det 0.7945 (cls 0.2186 reg 0.5760) recon 0.1095
+  Epoch 37 | Batch 20/222 | det 0.7993 (cls 0.2475 reg 0.5518) recon 0.1417
+  Epoch 37 | Batch 40/222 | det 0.7583 (cls 0.2412 reg 0.5171) recon 0.1135
+  Epoch 37 | Batch 60/222 | det 0.7813 (cls 0.2159 reg 0.5654) recon 0.1242
+  Epoch 37 | Batch 80/222 | det 0.7654 (cls 0.2187 reg 0.5467) recon 0.1024
+  Epoch 37 | Batch 100/222 | det 0.7257 (cls 0.2067 reg 0.5190) recon 0.1612
+  Epoch 37 | Batch 120/222 | det 0.5989 (cls 0.2118 reg 0.3871) recon 0.1424
+  Epoch 37 | Batch 140/222 | det 0.8517 (cls 0.2614 reg 0.5902) recon 0.1405
+  Epoch 37 | Batch 160/222 | det 0.7431 (cls 0.1818 reg 0.5613) recon 0.1020
+  Epoch 37 | Batch 180/222 | det 0.7027 (cls 0.2085 reg 0.4942) recon 0.1268
+  Epoch 37 | Batch 200/222 | det 0.7810 (cls 0.2252 reg 0.5559) recon 0.1282
+  Epoch 37 | Batch 220/222 | det 0.7519 (cls 0.2048 reg 0.5471) recon 0.1087
+Epoch 37 | L_det 0.7766 | val mAP@0.5 0.11 | time 71s | firing {'center_surround': 0.324, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.354} | sat_max 0.138
+  Epoch 38 | Batch 0/222 | det 0.7238 (cls 0.2152 reg 0.5085) recon 0.1462
+  Epoch 38 | Batch 20/222 | det 0.8698 (cls 0.2933 reg 0.5765) recon 0.1690
+  Epoch 38 | Batch 40/222 | det 0.7158 (cls 0.1777 reg 0.5381) recon 0.1286
+  Epoch 38 | Batch 60/222 | det 0.8420 (cls 0.2823 reg 0.5597) recon 0.1723
+  Epoch 38 | Batch 80/222 | det 0.8059 (cls 0.2484 reg 0.5575) recon 0.1083
+  Epoch 38 | Batch 100/222 | det 0.7901 (cls 0.2070 reg 0.5831) recon 0.1166
+  Epoch 38 | Batch 120/222 | det 0.7176 (cls 0.1985 reg 0.5191) recon 0.0973
+  Epoch 38 | Batch 140/222 | det 0.8341 (cls 0.2550 reg 0.5791) recon 0.1631
+  Epoch 38 | Batch 160/222 | det 0.7714 (cls 0.2291 reg 0.5423) recon 0.1030
+  Epoch 38 | Batch 180/222 | det 0.8052 (cls 0.2231 reg 0.5820) recon 0.1015
+  Epoch 38 | Batch 200/222 | det 0.8131 (cls 0.2552 reg 0.5579) recon 0.1375
+  Epoch 38 | Batch 220/222 | det 0.7849 (cls 0.2278 reg 0.5571) recon 0.1069
+Epoch 38 | L_det 0.7760 | val mAP@0.5 0.10 | time 71s | firing {'center_surround': 0.323, 'sew_resnet_1': 0.506, 'sew_resnet_2': 0.353} | sat_max 0.138
+  Epoch 39 | Batch 0/222 | det 0.8106 (cls 0.2399 reg 0.5707) recon 0.1482
+  Epoch 39 | Batch 20/222 | det 0.8200 (cls 0.2286 reg 0.5914) recon 0.1345
+  Epoch 39 | Batch 40/222 | det 0.7925 (cls 0.2069 reg 0.5856) recon 0.1275
+  Epoch 39 | Batch 60/222 | det 0.8391 (cls 0.2621 reg 0.5770) recon 0.1417
+  Epoch 39 | Batch 80/222 | det 0.7300 (cls 0.2358 reg 0.4942) recon 0.1247
+  Epoch 39 | Batch 100/222 | det 0.6775 (cls 0.1702 reg 0.5074) recon 0.1208
+  Epoch 39 | Batch 120/222 | det 0.8263 (cls 0.2536 reg 0.5727) recon 0.1631
+  Epoch 39 | Batch 140/222 | det 0.8276 (cls 0.2952 reg 0.5324) recon 0.1088
+  Epoch 39 | Batch 160/222 | det 0.7045 (cls 0.1948 reg 0.5098) recon 0.0979
+  Epoch 39 | Batch 180/222 | det 0.8009 (cls 0.2423 reg 0.5585) recon 0.2281
+  Epoch 39 | Batch 200/222 | det 0.8361 (cls 0.2540 reg 0.5820) recon 0.1178
+  Epoch 39 | Batch 220/222 | det 0.7113 (cls 0.1556 reg 0.5557) recon 0.1181
+Epoch 39 | L_det 0.7779 | val mAP@0.5 0.11 | time 71s | firing {'center_surround': 0.324, 'sew_resnet_1': 0.507, 'sew_resnet_2': 0.354} | sat_max 0.138
+=== Test mAP@0.5 (best val epoch 36): 0.1042 ± 0.0048 over 5 eval seeds (0.1115, 0.1072, 0.0981, 0.1002, 0.1038) ===
+Per-class AP: {0: 0.1, 1: 0.0, 2: 0.1, 3: 0.2, 4: 0.1, 5: 0.1, 6: 0.2, 7: 0.1}
+Results saved to results_capalign/phase1_pilot_snn_strong_seed42_train.json

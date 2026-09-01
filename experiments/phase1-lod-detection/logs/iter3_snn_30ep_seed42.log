@@ -1,0 +1,9 @@
+=== R100_snn_seed42 | device=mps ===
+train: 1780 images
+val: 219 images
+test: 231 images
+Trainable params: 1,644,544
+  params[frontend]: 97,994
+  params[calibration]: 902
+  params[decoder]: 55,716
+  Epoch 0 | Batch 0/222 | det 2.0980 (cls 1.1176 reg 0.9804) recon 0.3901

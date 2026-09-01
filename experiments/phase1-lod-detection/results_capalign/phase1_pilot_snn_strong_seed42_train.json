@@ -1,0 +1,1763 @@
+{
+  "stage": "phase1_pilot",
+  "system": "snn_strong",
+  "seed": 42,
+  "timestamp": "2026-08-31T21:56:37",
+  "metrics": {
+    "epochs": [
+      {
+        "epoch": 0,
+        "loss_det": 1.260896921157837,
+        "loss_cls": 0.389278411596745,
+        "loss_reg": 0.8716185095610919,
+        "loss_recon": 0.2669759732377422,
+        "val_map50": 0.005194292303593988,
+        "grad_norms": {
+          "center_surround": 0.011743669067130837,
+          "sew_block1": 0.03486164631365509,
+          "transition": 0.05964306369423866,
+          "transition_bn": 0.008746296030410437,
+          "sew_block2": 0.04653527434393986,
+          "calibration": 0.43661820898452325
+        },
+        "firing_rates": {
+          "center_surround": 0.39123088121414185,
+          "sew_resnet_1": 0.5923444628715515,
+          "sew_resnet_2": 0.311733603477478
+        },
+        "saturation_max": 0.26205161213874817,
+        "saturation": {
+          "center_surround": 0.23725682497024536,
+          "sew_resnet_1_lif1": 0.2573127746582031,
+          "sew_resnet_1_lif2": 0.25553077459335327,
+          "sew_resnet_2_lif1": 0.24225056171417236,
+          "sew_resnet_2_lif2": 0.26205161213874817
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2462,
+          "center_surround_theta": 0.2847,
+          "sew_resnet_1_lif1_tau": 0.2614,
+          "sew_resnet_1_lif1_theta": 0.2998,
+          "sew_resnet_1_lif2_tau": 0.2555,
+          "sew_resnet_1_lif2_theta": 0.2957,
+          "sew_resnet_2_lif1_tau": 0.2589,
+          "sew_resnet_2_lif1_theta": 0.2936,
+          "sew_resnet_2_lif2_tau": 0.2518,
+          "sew_resnet_2_lif2_theta": 0.2916
+        },
+        "lr": 0.0001,
+        "epoch_time_s": 73.0
+      },
+      {
+        "epoch": 1,
+        "loss_det": 1.093139019366857,
+        "loss_cls": 0.3257584047612843,
+        "loss_reg": 0.7673806153439187,
+        "loss_recon": 0.1573624008477808,
+        "val_map50": 0.01369375481295652,
+        "grad_norms": {
+          "center_surround": 0.012244869510981495,
+          "sew_block1": 0.03300720507989708,
+          "transition": 0.07584839314222336,
+          "transition_bn": 0.0108466006473094,
+          "sew_block2": 0.053815980836131094,
+          "calibration": 0.42478095692875617
+        },
+        "firing_rates": {
+          "center_surround": 0.3417212963104248,
+          "sew_resnet_1": 0.5442250370979309,
+          "sew_resnet_2": 0.29666146636009216
+        },
+        "saturation_max": 0.1751248836517334,
+        "saturation": {
+          "center_surround": 0.14524942636489868,
+          "sew_resnet_1_lif1": 0.1048693060874939,
+          "sew_resnet_1_lif2": 0.1751248836517334,
+          "sew_resnet_2_lif1": 0.15801766514778137,
+          "sew_resnet_2_lif2": 0.17503273487091064
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2412,
+          "center_surround_theta": 0.3854,
+          "sew_resnet_1_lif1_tau": 0.2625,
+          "sew_resnet_1_lif1_theta": 0.395,
+          "sew_resnet_1_lif2_tau": 0.2514,
+          "sew_resnet_1_lif2_theta": 0.3931,
+          "sew_resnet_2_lif1_tau": 0.2613,
+          "sew_resnet_2_lif1_theta": 0.3943,
+          "sew_resnet_2_lif2_tau": 0.2441,
+          "sew_resnet_2_lif2_theta": 0.3863
+        },
+        "lr": 9.98458666866564e-05,
+        "epoch_time_s": 71.8
+      },
+      {
+        "epoch": 2,
+        "loss_det": 1.0418978387171083,
+        "loss_cls": 0.31582384455848383,
+        "loss_reg": 0.7260739942928692,
+        "loss_recon": 0.14505265159784136,
+        "val_map50": 0.0171791541286396,
+        "grad_norms": {
+          "center_surround": 0.012214458461795854,
+          "sew_block1": 0.027475482845591946,
+          "transition": 0.06416191905736923,
+          "transition_bn": 0.008820824016250763,
+          "sew_block2": 0.044026672028400396,
+          "calibration": 0.4387308353264813
+        },
+        "firing_rates": {
+          "center_surround": 0.29228854179382324,
+          "sew_resnet_1": 0.48473381996154785,
+          "sew_resnet_2": 0.2679482698440552
+        },
+        "saturation_max": 0.10277599096298218,
+        "saturation": {
+          "center_surround": 0.0691448450088501,
+          "sew_resnet_1_lif1": 0.06573933362960815,
+          "sew_resnet_1_lif2": 0.09324604272842407,
+          "sew_resnet_2_lif1": 0.0861981213092804,
+          "sew_resnet_2_lif2": 0.10277599096298218
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2352,
+          "center_surround_theta": 0.489,
+          "sew_resnet_1_lif1_tau": 0.2569,
+          "sew_resnet_1_lif1_theta": 0.4951,
+          "sew_resnet_1_lif2_tau": 0.2484,
+          "sew_resnet_1_lif2_theta": 0.4969,
+          "sew_resnet_2_lif1_tau": 0.2552,
+          "sew_resnet_2_lif1_theta": 0.4963,
+          "sew_resnet_2_lif2_tau": 0.2385,
+          "sew_resnet_2_lif2_theta": 0.4925
+        },
+        "lr": 9.938441702975689e-05,
+        "epoch_time_s": 71.5
+      },
+      {
+        "epoch": 3,
+        "loss_det": 0.9974554640215796,
+        "loss_cls": 0.30698435538792396,
+        "loss_reg": 0.6904711095062462,
+        "loss_recon": 0.14245703061287468,
+        "val_map50": 0.025048806854182308,
+        "grad_norms": {
+          "center_surround": 0.015315689214541305,
+          "sew_block1": 0.03732300380395167,
+          "transition": 0.06875523179769516,
+          "transition_bn": 0.009358567652344666,
+          "sew_block2": 0.04418763015948352,
+          "calibration": 0.48815418986467457
+        },
+        "firing_rates": {
+          "center_surround": 0.29826587438583374,
+          "sew_resnet_1": 0.4881994128227234,
+          "sew_resnet_2": 0.2683678865432739
+        },
+        "saturation_max": 0.10818701982498169,
+        "saturation": {
+          "center_surround": 0.07489567995071411,
+          "sew_resnet_1_lif1": 0.06249898672103882,
+          "sew_resnet_1_lif2": 0.09122097492218018,
+          "sew_resnet_2_lif1": 0.09173077344894409,
+          "sew_resnet_2_lif2": 0.10818701982498169
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2322,
+          "center_surround_theta": 0.4819,
+          "sew_resnet_1_lif1_tau": 0.2535,
+          "sew_resnet_1_lif1_theta": 0.4911,
+          "sew_resnet_1_lif2_tau": 0.2469,
+          "sew_resnet_1_lif2_theta": 0.4962,
+          "sew_resnet_2_lif1_tau": 0.2472,
+          "sew_resnet_2_lif1_theta": 0.4938,
+          "sew_resnet_2_lif2_tau": 0.2338,
+          "sew_resnet_2_lif2_theta": 0.4876
+        },
+        "lr": 9.861849601988383e-05,
+        "epoch_time_s": 71.9
+      },
+      {
+        "epoch": 4,
+        "loss_det": 0.9648093599993903,
+        "loss_cls": 0.3020754863952731,
+        "loss_reg": 0.6627338754164206,
+        "loss_recon": 0.14431652685140703,
+        "val_map50": 0.02792566911568925,
+        "grad_norms": {
+          "center_surround": 0.014559978087211298,
+          "sew_block1": 0.0413981962535287,
+          "transition": 0.07209855318069458,
+          "transition_bn": 0.011837291589767686,
+          "sew_block2": 0.05034018696851258,
+          "calibration": 0.5800922283272886
+        },
+        "firing_rates": {
+          "center_surround": 0.3026663661003113,
+          "sew_resnet_1": 0.495225727558136,
+          "sew_resnet_2": 0.2808185815811157
+        },
+        "saturation_max": 0.11221078038215637,
+        "saturation": {
+          "center_surround": 0.0787457823753357,
+          "sew_resnet_1_lif1": 0.06290531158447266,
+          "sew_resnet_1_lif2": 0.09222853183746338,
+          "sew_resnet_2_lif1": 0.09555959701538086,
+          "sew_resnet_2_lif2": 0.11221078038215637
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2289,
+          "center_surround_theta": 0.4759,
+          "sew_resnet_1_lif1_tau": 0.25,
+          "sew_resnet_1_lif1_theta": 0.4894,
+          "sew_resnet_1_lif2_tau": 0.2449,
+          "sew_resnet_1_lif2_theta": 0.4955,
+          "sew_resnet_2_lif1_tau": 0.2437,
+          "sew_resnet_2_lif1_theta": 0.4928,
+          "sew_resnet_2_lif2_tau": 0.231,
+          "sew_resnet_2_lif2_theta": 0.4831
+        },
+        "lr": 9.755282581475769e-05,
+        "epoch_time_s": 71.7
+      },
+      {
+        "epoch": 5,
+        "loss_det": 0.9412786786083702,
+        "loss_cls": 0.2982360329982397,
+        "loss_reg": 0.6430426486977586,
+        "loss_recon": 0.1389101588309885,
+        "val_map50": 0.05022903759976531,
+        "grad_norms": {
+          "center_surround": 0.017691614352632796,
+          "sew_block1": 0.049713444692329724,
+          "transition": 0.09152868390083313,
+          "transition_bn": 0.014873944887942855,
+          "sew_block2": 0.057120266819901885,
+          "calibration": 0.8120237156401652
+        },
+        "firing_rates": {
+          "center_surround": 0.30400198698043823,
+          "sew_resnet_1": 0.4949136972427368,
+          "sew_resnet_2": 0.28716644644737244
+        },
+        "saturation_max": 0.11649012565612793,
+        "saturation": {
+          "center_surround": 0.07898128032684326,
+          "sew_resnet_1_lif1": 0.06228214502334595,
+          "sew_resnet_1_lif2": 0.09483402967453003,
+          "sew_resnet_2_lif1": 0.09800446033477783,
+          "sew_resnet_2_lif2": 0.11649012565612793
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2286,
+          "center_surround_theta": 0.4747,
+          "sew_resnet_1_lif1_tau": 0.2477,
+          "sew_resnet_1_lif1_theta": 0.4864,
+          "sew_resnet_1_lif2_tau": 0.2436,
+          "sew_resnet_1_lif2_theta": 0.4951,
+          "sew_resnet_2_lif1_tau": 0.2392,
+          "sew_resnet_2_lif1_theta": 0.4883,
+          "sew_resnet_2_lif2_tau": 0.2297,
+          "sew_resnet_2_lif2_theta": 0.4796
+        },
+        "lr": 9.619397662556435e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 6,
+        "loss_det": 0.9165691889084138,
+        "loss_cls": 0.2906277909337937,
+        "loss_reg": 0.6259413976390082,
+        "loss_recon": 0.14111509915810447,
+        "val_map50": 0.046106707813072606,
+        "grad_norms": {
+          "center_surround": 0.01805526313636291,
+          "sew_block1": 0.05210230792535962,
+          "transition": 0.1001119390130043,
+          "transition_bn": 0.013677895154043152,
+          "sew_block2": 0.06794155249653061,
+          "calibration": 0.7518531110291587
+        },
+        "firing_rates": {
+          "center_surround": 0.3049497604370117,
+          "sew_resnet_1": 0.4959930181503296,
+          "sew_resnet_2": 0.2893460988998413
+        },
+        "saturation_max": 0.1173061728477478,
+        "saturation": {
+          "center_surround": 0.08149182796478271,
+          "sew_resnet_1_lif1": 0.06985396146774292,
+          "sew_resnet_1_lif2": 0.09445369243621826,
+          "sew_resnet_2_lif1": 0.10422784090042114,
+          "sew_resnet_2_lif2": 0.1173061728477478
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2283,
+          "center_surround_theta": 0.4737,
+          "sew_resnet_1_lif1_tau": 0.2413,
+          "sew_resnet_1_lif1_theta": 0.4831,
+          "sew_resnet_1_lif2_tau": 0.2431,
+          "sew_resnet_1_lif2_theta": 0.4955,
+          "sew_resnet_2_lif1_tau": 0.2354,
+          "sew_resnet_2_lif1_theta": 0.4849,
+          "sew_resnet_2_lif2_tau": 0.2288,
+          "sew_resnet_2_lif2_theta": 0.4765
+        },
+        "lr": 9.45503262094184e-05,
+        "epoch_time_s": 70.8
+      },
+      {
+        "epoch": 7,
+        "loss_det": 0.9014100824390445,
+        "loss_cls": 0.28514178929565187,
+        "loss_reg": 0.6162682938146161,
+        "loss_recon": 0.13926213100418314,
+        "val_map50": 0.04357109234257375,
+        "grad_norms": {
+          "center_surround": 0.01748833064830015,
+          "sew_block1": 0.04601829478873589,
+          "transition": 0.0849234089255333,
+          "transition_bn": 0.013119314067771918,
+          "sew_block2": 0.052239092475066896,
+          "calibration": 0.6951879002379149
+        },
+        "firing_rates": {
+          "center_surround": 0.30559003353118896,
+          "sew_resnet_1": 0.4901420474052429,
+          "sew_resnet_2": 0.29217812418937683
+        },
+        "saturation_max": 0.122873455286026,
+        "saturation": {
+          "center_surround": 0.0826653242111206,
+          "sew_resnet_1_lif1": 0.06985431909561157,
+          "sew_resnet_1_lif2": 0.09806811809539795,
+          "sew_resnet_2_lif1": 0.10907486081123352,
+          "sew_resnet_2_lif2": 0.122873455286026
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2282,
+          "center_surround_theta": 0.4715,
+          "sew_resnet_1_lif1_tau": 0.2392,
+          "sew_resnet_1_lif1_theta": 0.4798,
+          "sew_resnet_1_lif2_tau": 0.2438,
+          "sew_resnet_1_lif2_theta": 0.4962,
+          "sew_resnet_2_lif1_tau": 0.2286,
+          "sew_resnet_2_lif1_theta": 0.4812,
+          "sew_resnet_2_lif2_tau": 0.2267,
+          "sew_resnet_2_lif2_theta": 0.4731
+        },
+        "lr": 9.263200821770461e-05,
+        "epoch_time_s": 71.1
+      },
+      {
+        "epoch": 8,
+        "loss_det": 0.8881656645654558,
+        "loss_cls": 0.27988931878998474,
+        "loss_reg": 0.6082763440974124,
+        "loss_recon": 0.13892435732188527,
+        "val_map50": 0.056053900857225725,
+        "grad_norms": {
+          "center_surround": 0.019090104266854653,
+          "sew_block1": 0.04975500696701591,
+          "transition": 0.09749279916286469,
+          "transition_bn": 0.015199302325034672,
+          "sew_block2": 0.056557629156832274,
+          "calibration": 0.7504124730464672
+        },
+        "firing_rates": {
+          "center_surround": 0.30788058042526245,
+          "sew_resnet_1": 0.4995802640914917,
+          "sew_resnet_2": 0.31121739745140076
+        },
+        "saturation_max": 0.13245359063148499,
+        "saturation": {
+          "center_surround": 0.08446478843688965,
+          "sew_resnet_1_lif1": 0.06897890567779541,
+          "sew_resnet_1_lif2": 0.09721571207046509,
+          "sew_resnet_2_lif1": 0.11290848255157471,
+          "sew_resnet_2_lif2": 0.13245359063148499
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2265,
+          "center_surround_theta": 0.4687,
+          "sew_resnet_1_lif1_tau": 0.232,
+          "sew_resnet_1_lif1_theta": 0.4767,
+          "sew_resnet_1_lif2_tau": 0.2431,
+          "sew_resnet_1_lif2_theta": 0.4962,
+          "sew_resnet_2_lif1_tau": 0.224,
+          "sew_resnet_2_lif1_theta": 0.4773,
+          "sew_resnet_2_lif2_tau": 0.2245,
+          "sew_resnet_2_lif2_theta": 0.4696
+        },
+        "lr": 9.045084971874738e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 9,
+        "loss_det": 0.88066810181549,
+        "loss_cls": 0.27774659188481066,
+        "loss_reg": 0.6029215087224772,
+        "loss_recon": 0.140695394293682,
+        "val_map50": 0.06125269779151152,
+        "grad_norms": {
+          "center_surround": 0.020659799534096114,
+          "sew_block1": 0.04779238905376414,
+          "transition": 0.09194023162126541,
+          "transition_bn": 0.01470885071279201,
+          "sew_block2": 0.05795124066886169,
+          "calibration": 0.7003475698910002
+        },
+        "firing_rates": {
+          "center_surround": 0.310330331325531,
+          "sew_resnet_1": 0.5063360929489136,
+          "sew_resnet_2": 0.317196249961853
+        },
+        "saturation_max": 0.131788969039917,
+        "saturation": {
+          "center_surround": 0.08553683757781982,
+          "sew_resnet_1_lif1": 0.07411754131317139,
+          "sew_resnet_1_lif2": 0.09140515327453613,
+          "sew_resnet_2_lif1": 0.11293929815292358,
+          "sew_resnet_2_lif2": 0.131788969039917
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2259,
+          "center_surround_theta": 0.4664,
+          "sew_resnet_1_lif1_tau": 0.2275,
+          "sew_resnet_1_lif1_theta": 0.4743,
+          "sew_resnet_1_lif2_tau": 0.2426,
+          "sew_resnet_1_lif2_theta": 0.4963,
+          "sew_resnet_2_lif1_tau": 0.2191,
+          "sew_resnet_2_lif1_theta": 0.4757,
+          "sew_resnet_2_lif2_tau": 0.2232,
+          "sew_resnet_2_lif2_theta": 0.4667
+        },
+        "lr": 8.802029828000156e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 10,
+        "loss_det": 0.8700169115453154,
+        "loss_cls": 0.2727677854331764,
+        "loss_reg": 0.5972491255751601,
+        "loss_recon": 0.14004550786974193,
+        "val_map50": 0.07263495397407249,
+        "grad_norms": {
+          "center_surround": 0.020744670581163496,
+          "sew_block1": 0.051540699751249794,
+          "transition": 0.09088785201311111,
+          "transition_bn": 0.013018689154447977,
+          "sew_block2": 0.06110733110158225,
+          "calibration": 0.8041140102397871
+        },
+        "firing_rates": {
+          "center_surround": 0.31057679653167725,
+          "sew_resnet_1": 0.5034570097923279,
+          "sew_resnet_2": 0.3210785388946533
+        },
+        "saturation_max": 0.13041353225708008,
+        "saturation": {
+          "center_surround": 0.08940857648849487,
+          "sew_resnet_1_lif1": 0.07334178686141968,
+          "sew_resnet_1_lif2": 0.09117227792739868,
+          "sew_resnet_2_lif1": 0.11696738004684448,
+          "sew_resnet_2_lif2": 0.13041353225708008
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2245,
+          "center_surround_theta": 0.4641,
+          "sew_resnet_1_lif1_tau": 0.2246,
+          "sew_resnet_1_lif1_theta": 0.4711,
+          "sew_resnet_1_lif2_tau": 0.2432,
+          "sew_resnet_1_lif2_theta": 0.4974,
+          "sew_resnet_2_lif1_tau": 0.2159,
+          "sew_resnet_2_lif1_theta": 0.473,
+          "sew_resnet_2_lif2_tau": 0.2235,
+          "sew_resnet_2_lif2_theta": 0.4654
+        },
+        "lr": 8.535533905932738e-05,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 11,
+        "loss_det": 0.8654425608682202,
+        "loss_cls": 0.2712752645885622,
+        "loss_reg": 0.5941672956084346,
+        "loss_recon": 0.14042880671384098,
+        "val_map50": 0.056864398754798,
+        "grad_norms": {
+          "center_surround": 0.022519307042922918,
+          "sew_block1": 0.05723032904687076,
+          "transition": 0.10578422993421555,
+          "transition_bn": 0.016082000958223455,
+          "sew_block2": 0.06586004348316547,
+          "calibration": 0.7795097799764871
+        },
+        "firing_rates": {
+          "center_surround": 0.3106546998023987,
+          "sew_resnet_1": 0.49989378452301025,
+          "sew_resnet_2": 0.3134954571723938
+        },
+        "saturation_max": 0.13095590472221375,
+        "saturation": {
+          "center_surround": 0.09027588367462158,
+          "sew_resnet_1_lif1": 0.07482951879501343,
+          "sew_resnet_1_lif2": 0.09370821714401245,
+          "sew_resnet_2_lif1": 0.1177503764629364,
+          "sew_resnet_2_lif2": 0.13095590472221375
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2242,
+          "center_surround_theta": 0.4626,
+          "sew_resnet_1_lif1_tau": 0.221,
+          "sew_resnet_1_lif1_theta": 0.4682,
+          "sew_resnet_1_lif2_tau": 0.2422,
+          "sew_resnet_1_lif2_theta": 0.4973,
+          "sew_resnet_2_lif1_tau": 0.2138,
+          "sew_resnet_2_lif1_theta": 0.4718,
+          "sew_resnet_2_lif2_tau": 0.222,
+          "sew_resnet_2_lif2_theta": 0.4629
+        },
+        "lr": 8.247240241650919e-05,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 12,
+        "loss_det": 0.8558327434836207,
+        "loss_cls": 0.2655521246629792,
+        "loss_reg": 0.590280621035679,
+        "loss_recon": 0.14042607691508155,
+        "val_map50": 0.07208441903513141,
+        "grad_norms": {
+          "center_surround": 0.016192661571574663,
+          "sew_block1": 0.04621242734337238,
+          "transition": 0.0877317488193512,
+          "transition_bn": 0.013991897058500768,
+          "sew_block2": 0.056804632384023196,
+          "calibration": 0.8633691223254927
+        },
+        "firing_rates": {
+          "center_surround": 0.31271111965179443,
+          "sew_resnet_1": 0.5031507015228271,
+          "sew_resnet_2": 0.3217768669128418
+        },
+        "saturation_max": 0.12924960255622864,
+        "saturation": {
+          "center_surround": 0.09113091230392456,
+          "sew_resnet_1_lif1": 0.07637393474578857,
+          "sew_resnet_1_lif2": 0.09214729070663452,
+          "sew_resnet_2_lif1": 0.11737069487571716,
+          "sew_resnet_2_lif2": 0.12924960255622864
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2234,
+          "center_surround_theta": 0.4605,
+          "sew_resnet_1_lif1_tau": 0.2188,
+          "sew_resnet_1_lif1_theta": 0.4667,
+          "sew_resnet_1_lif2_tau": 0.2411,
+          "sew_resnet_1_lif2_theta": 0.4968,
+          "sew_resnet_2_lif1_tau": 0.2117,
+          "sew_resnet_2_lif1_theta": 0.4695,
+          "sew_resnet_2_lif2_tau": 0.221,
+          "sew_resnet_2_lif2_theta": 0.4609
+        },
+        "lr": 7.938926261462366e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 13,
+        "loss_det": 0.8480409026682914,
+        "loss_cls": 0.2604999854355245,
+        "loss_reg": 0.5875409167629104,
+        "loss_recon": 0.1410526536270842,
+        "val_map50": 0.06811932043666408,
+        "grad_norms": {
+          "center_surround": 0.020907892121000447,
+          "sew_block1": 0.045977210006671536,
+          "transition": 0.0950281098484993,
+          "transition_bn": 0.011935365280100174,
+          "sew_block2": 0.06104514515943943,
+          "calibration": 0.7018808722714306
+        },
+        "firing_rates": {
+          "center_surround": 0.3142421245574951,
+          "sew_resnet_1": 0.5040971636772156,
+          "sew_resnet_2": 0.33666205406188965
+        },
+        "saturation_max": 0.1327255666255951,
+        "saturation": {
+          "center_surround": 0.09390723705291748,
+          "sew_resnet_1_lif1": 0.07631450891494751,
+          "sew_resnet_1_lif2": 0.09067690372467041,
+          "sew_resnet_2_lif1": 0.12070631980895996,
+          "sew_resnet_2_lif2": 0.1327255666255951
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2226,
+          "center_surround_theta": 0.458,
+          "sew_resnet_1_lif1_tau": 0.2163,
+          "sew_resnet_1_lif1_theta": 0.4648,
+          "sew_resnet_1_lif2_tau": 0.2412,
+          "sew_resnet_1_lif2_theta": 0.4974,
+          "sew_resnet_2_lif1_tau": 0.2079,
+          "sew_resnet_2_lif1_theta": 0.4662,
+          "sew_resnet_2_lif2_tau": 0.2188,
+          "sew_resnet_2_lif2_theta": 0.4577
+        },
+        "lr": 7.612492823579745e-05,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 14,
+        "loss_det": 0.8445568812323047,
+        "loss_cls": 0.2598275746982377,
+        "loss_reg": 0.5847293080778809,
+        "loss_recon": 0.14028014907160322,
+        "val_map50": 0.07094401477182004,
+        "grad_norms": {
+          "center_surround": 0.018299062312350848,
+          "sew_block1": 0.052405617736217824,
+          "transition": 0.12253820151090622,
+          "transition_bn": 0.019244638783696266,
+          "sew_block2": 0.06889989213228659,
+          "calibration": 1.050698663782934
+        },
+        "firing_rates": {
+          "center_surround": 0.31578779220581055,
+          "sew_resnet_1": 0.5079668164253235,
+          "sew_resnet_2": 0.33266323804855347
+        },
+        "saturation_max": 0.13326188921928406,
+        "saturation": {
+          "center_surround": 0.09368091821670532,
+          "sew_resnet_1_lif1": 0.07676273584365845,
+          "sew_resnet_1_lif2": 0.08954691886901855,
+          "sew_resnet_2_lif1": 0.12156647443771362,
+          "sew_resnet_2_lif2": 0.13326188921928406
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2221,
+          "center_surround_theta": 0.4566,
+          "sew_resnet_1_lif1_tau": 0.216,
+          "sew_resnet_1_lif1_theta": 0.4626,
+          "sew_resnet_1_lif2_tau": 0.2411,
+          "sew_resnet_1_lif2_theta": 0.4981,
+          "sew_resnet_2_lif1_tau": 0.2066,
+          "sew_resnet_2_lif1_theta": 0.4651,
+          "sew_resnet_2_lif2_tau": 0.218,
+          "sew_resnet_2_lif2_theta": 0.456
+        },
+        "lr": 7.269952498697734e-05,
+        "epoch_time_s": 70.8
+      },
+      {
+        "epoch": 15,
+        "loss_det": 0.8391520971650476,
+        "loss_cls": 0.2568253536482115,
+        "loss_reg": 0.5823267441880595,
+        "loss_recon": 0.13898818476780042,
+        "val_map50": 0.08024484157088271,
+        "grad_norms": {
+          "center_surround": 0.023100178540238287,
+          "sew_block1": 0.05870005665285719,
+          "transition": 0.09974472969770432,
+          "transition_bn": 0.01383841788147391,
+          "sew_block2": 0.06603739682410403,
+          "calibration": 1.0513549001616291
+        },
+        "firing_rates": {
+          "center_surround": 0.3172556161880493,
+          "sew_resnet_1": 0.5042946338653564,
+          "sew_resnet_2": 0.33379238843917847
+        },
+        "saturation_max": 0.13581880927085876,
+        "saturation": {
+          "center_surround": 0.09605085849761963,
+          "sew_resnet_1_lif1": 0.07768672704696655,
+          "sew_resnet_1_lif2": 0.0913013219833374,
+          "sew_resnet_2_lif1": 0.12218889594078064,
+          "sew_resnet_2_lif2": 0.13581880927085876
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2214,
+          "center_surround_theta": 0.4543,
+          "sew_resnet_1_lif1_tau": 0.2134,
+          "sew_resnet_1_lif1_theta": 0.4607,
+          "sew_resnet_1_lif2_tau": 0.2397,
+          "sew_resnet_1_lif2_theta": 0.497,
+          "sew_resnet_2_lif1_tau": 0.2049,
+          "sew_resnet_2_lif1_theta": 0.4628,
+          "sew_resnet_2_lif2_tau": 0.2172,
+          "sew_resnet_2_lif2_theta": 0.4545
+        },
+        "lr": 6.91341716182545e-05,
+        "epoch_time_s": 71.3
+      },
+      {
+        "epoch": 16,
+        "loss_det": 0.831910439439722,
+        "loss_cls": 0.2542584872057846,
+        "loss_reg": 0.5776519510928575,
+        "loss_recon": 0.13675462514967532,
+        "val_map50": 0.08942701378115364,
+        "grad_norms": {
+          "center_surround": 0.022520116037890284,
+          "sew_block1": 0.05166425451817972,
+          "transition": 0.08985935151576996,
+          "transition_bn": 0.013832275360284045,
+          "sew_block2": 0.0649327145082305,
+          "calibration": 0.8074258168652901
+        },
+        "firing_rates": {
+          "center_surround": 0.3172416687011719,
+          "sew_resnet_1": 0.5049804449081421,
+          "sew_resnet_2": 0.34123796224594116
+        },
+        "saturation_max": 0.1375529170036316,
+        "saturation": {
+          "center_surround": 0.09499090909957886,
+          "sew_resnet_1_lif1": 0.07966065406799316,
+          "sew_resnet_1_lif2": 0.09418880939483643,
+          "sew_resnet_2_lif1": 0.12874704599380493,
+          "sew_resnet_2_lif2": 0.1375529170036316
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2216,
+          "center_surround_theta": 0.4533,
+          "sew_resnet_1_lif1_tau": 0.2124,
+          "sew_resnet_1_lif1_theta": 0.4598,
+          "sew_resnet_1_lif2_tau": 0.2394,
+          "sew_resnet_1_lif2_theta": 0.497,
+          "sew_resnet_2_lif1_tau": 0.202,
+          "sew_resnet_2_lif1_theta": 0.4605,
+          "sew_resnet_2_lif2_tau": 0.2169,
+          "sew_resnet_2_lif2_theta": 0.4535
+        },
+        "lr": 6.545084971874738e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 17,
+        "loss_det": 0.8286720447175138,
+        "loss_cls": 0.2526127581929301,
+        "loss_reg": 0.576059285450626,
+        "loss_recon": 0.1383673331893242,
+        "val_map50": 0.09367640275347408,
+        "grad_norms": {
+          "center_surround": 0.019280235099576756,
+          "sew_block1": 0.04249614887395337,
+          "transition": 0.08434515446424484,
+          "transition_bn": 0.013062052982243987,
+          "sew_block2": 0.05716438810453921,
+          "calibration": 0.7131146529554512
+        },
+        "firing_rates": {
+          "center_surround": 0.3177339434623718,
+          "sew_resnet_1": 0.5059415102005005,
+          "sew_resnet_2": 0.34408921003341675
+        },
+        "saturation_max": 0.13674116134643555,
+        "saturation": {
+          "center_surround": 0.09826070070266724,
+          "sew_resnet_1_lif1": 0.07809978723526001,
+          "sew_resnet_1_lif2": 0.09281659126281738,
+          "sew_resnet_2_lif1": 0.1274956464767456,
+          "sew_resnet_2_lif2": 0.13674116134643555
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2207,
+          "center_surround_theta": 0.4512,
+          "sew_resnet_1_lif1_tau": 0.2105,
+          "sew_resnet_1_lif1_theta": 0.4576,
+          "sew_resnet_1_lif2_tau": 0.2388,
+          "sew_resnet_1_lif2_theta": 0.4971,
+          "sew_resnet_2_lif1_tau": 0.201,
+          "sew_resnet_2_lif1_theta": 0.459,
+          "sew_resnet_2_lif2_tau": 0.2169,
+          "sew_resnet_2_lif2_theta": 0.4526
+        },
+        "lr": 6.167226819279528e-05,
+        "epoch_time_s": 70.8
+      },
+      {
+        "epoch": 18,
+        "loss_det": 0.8227485109556902,
+        "loss_cls": 0.24865220473693297,
+        "loss_reg": 0.5740963083666724,
+        "loss_recon": 0.13746354470516112,
+        "val_map50": 0.08592597439180727,
+        "grad_norms": {
+          "center_surround": 0.022930086213221047,
+          "sew_block1": 0.0707043393831163,
+          "transition": 0.14065028727054596,
+          "transition_bn": 0.022153937445530847,
+          "sew_block2": 0.10134948259997523,
+          "calibration": 0.9849187611932084
+        },
+        "firing_rates": {
+          "center_surround": 0.3185146450996399,
+          "sew_resnet_1": 0.5102002620697021,
+          "sew_resnet_2": 0.3463618755340576
+        },
+        "saturation_max": 0.13796687126159668,
+        "saturation": {
+          "center_surround": 0.09974128007888794,
+          "sew_resnet_1_lif1": 0.07705175876617432,
+          "sew_resnet_1_lif2": 0.09367048740386963,
+          "sew_resnet_2_lif1": 0.12756767868995667,
+          "sew_resnet_2_lif2": 0.13796687126159668
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2211,
+          "center_surround_theta": 0.4499,
+          "sew_resnet_1_lif1_tau": 0.2094,
+          "sew_resnet_1_lif1_theta": 0.4569,
+          "sew_resnet_1_lif2_tau": 0.2383,
+          "sew_resnet_1_lif2_theta": 0.4968,
+          "sew_resnet_2_lif1_tau": 0.2,
+          "sew_resnet_2_lif1_theta": 0.4579,
+          "sew_resnet_2_lif2_tau": 0.2163,
+          "sew_resnet_2_lif2_theta": 0.4514
+        },
+        "lr": 5.782172325201155e-05,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 19,
+        "loss_det": 0.8202364656839285,
+        "loss_cls": 0.24828654336365494,
+        "loss_reg": 0.5719499228236912,
+        "loss_recon": 0.1373414433150141,
+        "val_map50": 0.08603622745771,
+        "grad_norms": {
+          "center_surround": 0.023328932129554787,
+          "sew_block1": 0.0505292772602702,
+          "transition": 0.10033305734395981,
+          "transition_bn": 0.014570587745054289,
+          "sew_block2": 0.061668915126104944,
+          "calibration": 1.0141891783132186
+        },
+        "firing_rates": {
+          "center_surround": 0.3200659155845642,
+          "sew_resnet_1": 0.5102094411849976,
+          "sew_resnet_2": 0.3474885821342468
+        },
+        "saturation_max": 0.1391124725341797,
+        "saturation": {
+          "center_surround": 0.09999716281890869,
+          "sew_resnet_1_lif1": 0.07850778102874756,
+          "sew_resnet_1_lif2": 0.09478914737701416,
+          "sew_resnet_2_lif1": 0.12998592853546143,
+          "sew_resnet_2_lif2": 0.1391124725341797
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2204,
+          "center_surround_theta": 0.4493,
+          "sew_resnet_1_lif1_tau": 0.21,
+          "sew_resnet_1_lif1_theta": 0.4561,
+          "sew_resnet_1_lif2_tau": 0.2373,
+          "sew_resnet_1_lif2_theta": 0.4963,
+          "sew_resnet_2_lif1_tau": 0.1983,
+          "sew_resnet_2_lif1_theta": 0.4562,
+          "sew_resnet_2_lif2_tau": 0.2164,
+          "sew_resnet_2_lif2_theta": 0.4505
+        },
+        "lr": 5.392295478639225e-05,
+        "epoch_time_s": 71.1
+      },
+      {
+        "epoch": 20,
+        "loss_det": 0.8127992808281839,
+        "loss_cls": 0.24563445560298525,
+        "loss_reg": 0.5671648231444059,
+        "loss_recon": 0.13868630174044017,
+        "val_map50": 0.07343338619671921,
+        "grad_norms": {
+          "center_surround": 0.022087587303858073,
+          "sew_block1": 0.06151458146869607,
+          "transition": 0.10962145775556564,
+          "transition_bn": 0.015274248000738828,
+          "sew_block2": 0.07440768396062074,
+          "calibration": 0.676674074423961
+        },
+        "firing_rates": {
+          "center_surround": 0.31920748949050903,
+          "sew_resnet_1": 0.5056071877479553,
+          "sew_resnet_2": 0.3452199697494507
+        },
+        "saturation_max": 0.13758495450019836,
+        "saturation": {
+          "center_surround": 0.10009849071502686,
+          "sew_resnet_1_lif1": 0.08084583282470703,
+          "sew_resnet_1_lif2": 0.09645617008209229,
+          "sew_resnet_2_lif1": 0.12918421626091003,
+          "sew_resnet_2_lif2": 0.13758495450019836
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2214,
+          "center_surround_theta": 0.4484,
+          "sew_resnet_1_lif1_tau": 0.2095,
+          "sew_resnet_1_lif1_theta": 0.4557,
+          "sew_resnet_1_lif2_tau": 0.2361,
+          "sew_resnet_1_lif2_theta": 0.4955,
+          "sew_resnet_2_lif1_tau": 0.1971,
+          "sew_resnet_2_lif1_theta": 0.455,
+          "sew_resnet_2_lif2_tau": 0.2162,
+          "sew_resnet_2_lif2_theta": 0.4495
+        },
+        "lr": 5e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 21,
+        "loss_det": 0.8103896237171448,
+        "loss_cls": 0.24345182513331506,
+        "loss_reg": 0.5669377983153403,
+        "loss_recon": 0.13566205059891348,
+        "val_map50": 0.08551405755659283,
+        "grad_norms": {
+          "center_surround": 0.02644160382271278,
+          "sew_block1": 0.07270558731278569,
+          "transition": 0.20500753819942474,
+          "transition_bn": 0.024657803049858935,
+          "sew_block2": 0.09707910818374949,
+          "calibration": 1.122282624875456
+        },
+        "firing_rates": {
+          "center_surround": 0.31961435079574585,
+          "sew_resnet_1": 0.5060119032859802,
+          "sew_resnet_2": 0.35063159465789795
+        },
+        "saturation_max": 0.138734370470047,
+        "saturation": {
+          "center_surround": 0.09868079423904419,
+          "sew_resnet_1_lif1": 0.0807955265045166,
+          "sew_resnet_1_lif2": 0.09391915798187256,
+          "sew_resnet_2_lif1": 0.13012176752090454,
+          "sew_resnet_2_lif2": 0.138734370470047
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2209,
+          "center_surround_theta": 0.4475,
+          "sew_resnet_1_lif1_tau": 0.2086,
+          "sew_resnet_1_lif1_theta": 0.4544,
+          "sew_resnet_1_lif2_tau": 0.2354,
+          "sew_resnet_1_lif2_theta": 0.4955,
+          "sew_resnet_2_lif1_tau": 0.1959,
+          "sew_resnet_2_lif1_theta": 0.4534,
+          "sew_resnet_2_lif2_tau": 0.2158,
+          "sew_resnet_2_lif2_theta": 0.4484
+        },
+        "lr": 4.607704521360776e-05,
+        "epoch_time_s": 71.1
+      },
+      {
+        "epoch": 22,
+        "loss_det": 0.8070375556881363,
+        "loss_cls": 0.24102536857396634,
+        "loss_reg": 0.566012186912803,
+        "loss_recon": 0.13427797802262478,
+        "val_map50": 0.09038143373821668,
+        "grad_norms": {
+          "center_surround": 0.020519538526988755,
+          "sew_block1": 0.04976604229440202,
+          "transition": 0.08544100821018219,
+          "transition_bn": 0.0118320707135564,
+          "sew_block2": 0.0604114943673594,
+          "calibration": 0.8105025344422842
+        },
+        "firing_rates": {
+          "center_surround": 0.3221197724342346,
+          "sew_resnet_1": 0.5057679414749146,
+          "sew_resnet_2": 0.35477301478385925
+        },
+        "saturation_max": 0.13812240958213806,
+        "saturation": {
+          "center_surround": 0.09862244129180908,
+          "sew_resnet_1_lif1": 0.08225589990615845,
+          "sew_resnet_1_lif2": 0.094204843044281,
+          "sew_resnet_2_lif1": 0.1305069625377655,
+          "sew_resnet_2_lif2": 0.13812240958213806
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2202,
+          "center_surround_theta": 0.4464,
+          "sew_resnet_1_lif1_tau": 0.2072,
+          "sew_resnet_1_lif1_theta": 0.4535,
+          "sew_resnet_1_lif2_tau": 0.2357,
+          "sew_resnet_1_lif2_theta": 0.496,
+          "sew_resnet_2_lif1_tau": 0.1949,
+          "sew_resnet_2_lif1_theta": 0.4527,
+          "sew_resnet_2_lif2_tau": 0.2159,
+          "sew_resnet_2_lif2_theta": 0.4477
+        },
+        "lr": 4.217827674798847e-05,
+        "epoch_time_s": 71.2
+      },
+      {
+        "epoch": 23,
+        "loss_det": 0.8043518125473916,
+        "loss_cls": 0.24008604306895454,
+        "loss_reg": 0.5642657705523946,
+        "loss_recon": 0.13478775929894532,
+        "val_map50": 0.1000433357468005,
+        "grad_norms": {
+          "center_surround": 0.025515408012404935,
+          "sew_block1": 0.06551058109364187,
+          "transition": 0.18893952667713165,
+          "transition_bn": 0.025596982324599903,
+          "sew_block2": 0.0932757845524469,
+          "calibration": 1.1239544211962407
+        },
+        "firing_rates": {
+          "center_surround": 0.31995582580566406,
+          "sew_resnet_1": 0.5044077634811401,
+          "sew_resnet_2": 0.34971553087234497
+        },
+        "saturation_max": 0.13769248127937317,
+        "saturation": {
+          "center_surround": 0.10240721702575684,
+          "sew_resnet_1_lif1": 0.08133721351623535,
+          "sew_resnet_1_lif2": 0.0929444432258606,
+          "sew_resnet_2_lif1": 0.13165539503097534,
+          "sew_resnet_2_lif2": 0.13769248127937317
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2203,
+          "center_surround_theta": 0.4457,
+          "sew_resnet_1_lif1_tau": 0.2068,
+          "sew_resnet_1_lif1_theta": 0.4525,
+          "sew_resnet_1_lif2_tau": 0.2352,
+          "sew_resnet_1_lif2_theta": 0.4957,
+          "sew_resnet_2_lif1_tau": 0.1938,
+          "sew_resnet_2_lif1_theta": 0.4518,
+          "sew_resnet_2_lif2_tau": 0.2155,
+          "sew_resnet_2_lif2_theta": 0.4472
+        },
+        "lr": 3.8327731807204733e-05,
+        "epoch_time_s": 70.8
+      },
+      {
+        "epoch": 24,
+        "loss_det": 0.8010732391933063,
+        "loss_cls": 0.23798226377180032,
+        "loss_reg": 0.5630909749516496,
+        "loss_recon": 0.13882330311713992,
+        "val_map50": 0.090576851571394,
+        "grad_norms": {
+          "center_surround": 0.023131114981868522,
+          "sew_block1": 0.06519626937832211,
+          "transition": 0.12208562344312668,
+          "transition_bn": 0.01943487323297135,
+          "sew_block2": 0.08441568170844675,
+          "calibration": 0.9916665792543534
+        },
+        "firing_rates": {
+          "center_surround": 0.3202078342437744,
+          "sew_resnet_1": 0.5034930109977722,
+          "sew_resnet_2": 0.3507540225982666
+        },
+        "saturation_max": 0.13759490847587585,
+        "saturation": {
+          "center_surround": 0.10203564167022705,
+          "sew_resnet_1_lif1": 0.0822402834892273,
+          "sew_resnet_1_lif2": 0.09324795007705688,
+          "sew_resnet_2_lif1": 0.13046270608901978,
+          "sew_resnet_2_lif2": 0.13759490847587585
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2205,
+          "center_surround_theta": 0.4451,
+          "sew_resnet_1_lif1_tau": 0.2059,
+          "sew_resnet_1_lif1_theta": 0.4526,
+          "sew_resnet_1_lif2_tau": 0.2346,
+          "sew_resnet_1_lif2_theta": 0.4951,
+          "sew_resnet_2_lif1_tau": 0.1932,
+          "sew_resnet_2_lif1_theta": 0.4511,
+          "sew_resnet_2_lif2_tau": 0.2151,
+          "sew_resnet_2_lif2_theta": 0.4467
+        },
+        "lr": 3.4549150281252636e-05,
+        "epoch_time_s": 70.7
+      },
+      {
+        "epoch": 25,
+        "loss_det": 0.7949172779246494,
+        "loss_cls": 0.23534680433101482,
+        "loss_reg": 0.5595704714457194,
+        "loss_recon": 0.13432126381510012,
+        "val_map50": 0.09804310156334498,
+        "grad_norms": {
+          "center_surround": 0.02183308919758561,
+          "sew_block1": 0.0480263872407435,
+          "transition": 0.09646590799093246,
+          "transition_bn": 0.013714967482814647,
+          "sew_block2": 0.06971702840652871,
+          "calibration": 0.6560461038789622
+        },
+        "firing_rates": {
+          "center_surround": 0.3209185004234314,
+          "sew_resnet_1": 0.5047020316123962,
+          "sew_resnet_2": 0.3511691093444824
+        },
+        "saturation_max": 0.1393076479434967,
+        "saturation": {
+          "center_surround": 0.10146808624267578,
+          "sew_resnet_1_lif1": 0.08349853754043579,
+          "sew_resnet_1_lif2": 0.09373658895492554,
+          "sew_resnet_2_lif1": 0.13196131587028503,
+          "sew_resnet_2_lif2": 0.1393076479434967
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2205,
+          "center_surround_theta": 0.4447,
+          "sew_resnet_1_lif1_tau": 0.2046,
+          "sew_resnet_1_lif1_theta": 0.452,
+          "sew_resnet_1_lif2_tau": 0.2344,
+          "sew_resnet_1_lif2_theta": 0.4952,
+          "sew_resnet_2_lif1_tau": 0.1922,
+          "sew_resnet_2_lif1_theta": 0.4496,
+          "sew_resnet_2_lif2_tau": 0.2147,
+          "sew_resnet_2_lif2_theta": 0.4461
+        },
+        "lr": 3.086582838174551e-05,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 26,
+        "loss_det": 0.7948946571564889,
+        "loss_cls": 0.23487727592388788,
+        "loss_reg": 0.5600173795545423,
+        "loss_recon": 0.13981298504917472,
+        "val_map50": 0.09413565401908765,
+        "grad_norms": {
+          "center_surround": 0.019568871064471777,
+          "sew_block1": 0.04825666624729182,
+          "transition": 0.09156248718500137,
+          "transition_bn": 0.013431845307353729,
+          "sew_block2": 0.06354396748773375,
+          "calibration": 0.8134050545481462
+        },
+        "firing_rates": {
+          "center_surround": 0.32097136974334717,
+          "sew_resnet_1": 0.5054411292076111,
+          "sew_resnet_2": 0.35179024934768677
+        },
+        "saturation_max": 0.13869252800941467,
+        "saturation": {
+          "center_surround": 0.10238015651702881,
+          "sew_resnet_1_lif1": 0.08364987373352051,
+          "sew_resnet_1_lif2": 0.09293460845947266,
+          "sew_resnet_2_lif1": 0.13188070058822632,
+          "sew_resnet_2_lif2": 0.13869252800941467
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2201,
+          "center_surround_theta": 0.4439,
+          "sew_resnet_1_lif1_tau": 0.2031,
+          "sew_resnet_1_lif1_theta": 0.4512,
+          "sew_resnet_1_lif2_tau": 0.2343,
+          "sew_resnet_1_lif2_theta": 0.495,
+          "sew_resnet_2_lif1_tau": 0.1918,
+          "sew_resnet_2_lif1_theta": 0.449,
+          "sew_resnet_2_lif2_tau": 0.2145,
+          "sew_resnet_2_lif2_theta": 0.4456
+        },
+        "lr": 2.7300475013022663e-05,
+        "epoch_time_s": 71.2
+      },
+      {
+        "epoch": 27,
+        "loss_det": 0.7947933703392476,
+        "loss_cls": 0.23652991551805186,
+        "loss_reg": 0.5582634520691794,
+        "loss_recon": 0.13716955952816182,
+        "val_map50": 0.09999104783191694,
+        "grad_norms": {
+          "center_surround": 0.023255621473784516,
+          "sew_block1": 0.06003632351189811,
+          "transition": 0.10418905317783356,
+          "transition_bn": 0.016944546918582222,
+          "sew_block2": 0.07938218600197199,
+          "calibration": 0.7714522826727426
+        },
+        "firing_rates": {
+          "center_surround": 0.3226119875907898,
+          "sew_resnet_1": 0.5074876546859741,
+          "sew_resnet_2": 0.3537684679031372
+        },
+        "saturation_max": 0.13830983638763428,
+        "saturation": {
+          "center_surround": 0.10355257987976074,
+          "sew_resnet_1_lif1": 0.08503806591033936,
+          "sew_resnet_1_lif2": 0.09465116262435913,
+          "sew_resnet_2_lif1": 0.1314828097820282,
+          "sew_resnet_2_lif2": 0.13830983638763428
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.22,
+          "center_surround_theta": 0.4433,
+          "sew_resnet_1_lif1_tau": 0.203,
+          "sew_resnet_1_lif1_theta": 0.4509,
+          "sew_resnet_1_lif2_tau": 0.234,
+          "sew_resnet_1_lif2_theta": 0.495,
+          "sew_resnet_2_lif1_tau": 0.1917,
+          "sew_resnet_2_lif1_theta": 0.4485,
+          "sew_resnet_2_lif2_tau": 0.2144,
+          "sew_resnet_2_lif2_theta": 0.4452
+        },
+        "lr": 2.3875071764202563e-05,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 28,
+        "loss_det": 0.791933813342103,
+        "loss_cls": 0.23327046397838508,
+        "loss_reg": 0.5586633511760213,
+        "loss_recon": 0.13555651221860637,
+        "val_map50": 0.0989510320869054,
+        "grad_norms": {
+          "center_surround": 0.021432697423109798,
+          "sew_block1": 0.05294720170733312,
+          "transition": 0.10847695171833038,
+          "transition_bn": 0.014660998802434237,
+          "sew_block2": 0.0691804340034979,
+          "calibration": 0.7370099356604828
+        },
+        "firing_rates": {
+          "center_surround": 0.3231845498085022,
+          "sew_resnet_1": 0.5075398683547974,
+          "sew_resnet_2": 0.3534834086894989
+        },
+        "saturation_max": 0.1377255618572235,
+        "saturation": {
+          "center_surround": 0.10434043407440186,
+          "sew_resnet_1_lif1": 0.08569061756134033,
+          "sew_resnet_1_lif2": 0.09303146600723267,
+          "sew_resnet_2_lif1": 0.13209056854248047,
+          "sew_resnet_2_lif2": 0.1377255618572235
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2201,
+          "center_surround_theta": 0.443,
+          "sew_resnet_1_lif1_tau": 0.2024,
+          "sew_resnet_1_lif1_theta": 0.4503,
+          "sew_resnet_1_lif2_tau": 0.2338,
+          "sew_resnet_1_lif2_theta": 0.4949,
+          "sew_resnet_2_lif1_tau": 0.1913,
+          "sew_resnet_2_lif1_theta": 0.4482,
+          "sew_resnet_2_lif2_tau": 0.2143,
+          "sew_resnet_2_lif2_theta": 0.4449
+        },
+        "lr": 2.061073738537635e-05,
+        "epoch_time_s": 70.8
+      },
+      {
+        "epoch": 29,
+        "loss_det": 0.7854710766324052,
+        "loss_cls": 0.22926681807583515,
+        "loss_reg": 0.5562042580531524,
+        "loss_recon": 0.13565561856638203,
+        "val_map50": 0.10782563518540902,
+        "grad_norms": {
+          "center_surround": 0.021017133861844364,
+          "sew_block1": 0.05010686183125534,
+          "transition": 0.09178042411804199,
+          "transition_bn": 0.01357045266813835,
+          "sew_block2": 0.06160481959148298,
+          "calibration": 0.5910721197710923
+        },
+        "firing_rates": {
+          "center_surround": 0.32305723428726196,
+          "sew_resnet_1": 0.5086292028427124,
+          "sew_resnet_2": 0.3531132936477661
+        },
+        "saturation_max": 0.137712299823761,
+        "saturation": {
+          "center_surround": 0.10311675071716309,
+          "sew_resnet_1_lif1": 0.08596503734588623,
+          "sew_resnet_1_lif2": 0.09496122598648071,
+          "sew_resnet_2_lif1": 0.13198348879814148,
+          "sew_resnet_2_lif2": 0.137712299823761
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2201,
+          "center_surround_theta": 0.4426,
+          "sew_resnet_1_lif1_tau": 0.2025,
+          "sew_resnet_1_lif1_theta": 0.4501,
+          "sew_resnet_1_lif2_tau": 0.2336,
+          "sew_resnet_1_lif2_theta": 0.4949,
+          "sew_resnet_2_lif1_tau": 0.1915,
+          "sew_resnet_2_lif1_theta": 0.4478,
+          "sew_resnet_2_lif2_tau": 0.2143,
+          "sew_resnet_2_lif2_theta": 0.4445
+        },
+        "lr": 1.7527597583490822e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 30,
+        "loss_det": 0.786206013716019,
+        "loss_cls": 0.23012055000206372,
+        "loss_reg": 0.5560854650564022,
+        "loss_recon": 0.1374726532077467,
+        "val_map50": 0.09996617389041104,
+        "grad_norms": {
+          "center_surround": 0.022831163442450172,
+          "sew_block1": 0.060245285496933094,
+          "transition": 0.10004349052906036,
+          "transition_bn": 0.015453111879477973,
+          "sew_block2": 0.07611218190148909,
+          "calibration": 0.934981227915892
+        },
+        "firing_rates": {
+          "center_surround": 0.32227420806884766,
+          "sew_resnet_1": 0.5068284869194031,
+          "sew_resnet_2": 0.3533959984779358
+        },
+        "saturation_max": 0.13823294639587402,
+        "saturation": {
+          "center_surround": 0.10358929634094238,
+          "sew_resnet_1_lif1": 0.0856432318687439,
+          "sew_resnet_1_lif2": 0.09516924619674683,
+          "sew_resnet_2_lif1": 0.1322174370288849,
+          "sew_resnet_2_lif2": 0.13823294639587402
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2199,
+          "center_surround_theta": 0.442,
+          "sew_resnet_1_lif1_tau": 0.2024,
+          "sew_resnet_1_lif1_theta": 0.4498,
+          "sew_resnet_1_lif2_tau": 0.2335,
+          "sew_resnet_1_lif2_theta": 0.4948,
+          "sew_resnet_2_lif1_tau": 0.1913,
+          "sew_resnet_2_lif1_theta": 0.4475,
+          "sew_resnet_2_lif2_tau": 0.2141,
+          "sew_resnet_2_lif2_theta": 0.4442
+        },
+        "lr": 1.4644660940672627e-05,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 31,
+        "loss_det": 0.7836438618801735,
+        "loss_cls": 0.22752804450086644,
+        "loss_reg": 0.5561158171108177,
+        "loss_recon": 0.13743594245196464,
+        "val_map50": 0.09822463736790342,
+        "grad_norms": {
+          "center_surround": 0.024629502841337067,
+          "sew_block1": 0.05370339658376321,
+          "transition": 0.10744451731443405,
+          "transition_bn": 0.01725543509217461,
+          "sew_block2": 0.07363811327968374,
+          "calibration": 0.8196829934217501
+        },
+        "firing_rates": {
+          "center_surround": 0.32332974672317505,
+          "sew_resnet_1": 0.5076092481613159,
+          "sew_resnet_2": 0.3525582551956177
+        },
+        "saturation_max": 0.13805347681045532,
+        "saturation": {
+          "center_surround": 0.10255730152130127,
+          "sew_resnet_1_lif1": 0.08666902780532837,
+          "sew_resnet_1_lif2": 0.09536325931549072,
+          "sew_resnet_2_lif1": 0.13253548741340637,
+          "sew_resnet_2_lif2": 0.13805347681045532
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2197,
+          "center_surround_theta": 0.4418,
+          "sew_resnet_1_lif1_tau": 0.2022,
+          "sew_resnet_1_lif1_theta": 0.4495,
+          "sew_resnet_1_lif2_tau": 0.2335,
+          "sew_resnet_1_lif2_theta": 0.4947,
+          "sew_resnet_2_lif1_tau": 0.191,
+          "sew_resnet_2_lif1_theta": 0.4472,
+          "sew_resnet_2_lif2_tau": 0.2141,
+          "sew_resnet_2_lif2_theta": 0.4442
+        },
+        "lr": 1.197970171999846e-05,
+        "epoch_time_s": 70.5
+      },
+      {
+        "epoch": 32,
+        "loss_det": 0.7811941440041,
+        "loss_cls": 0.22835910441102208,
+        "loss_reg": 0.5528350399958121,
+        "loss_recon": 0.1374395148039938,
+        "val_map50": 0.10292422579032537,
+        "grad_norms": {
+          "center_surround": 0.02567711684737553,
+          "sew_block1": 0.06912886143936939,
+          "transition": 0.17173346877098083,
+          "transition_bn": 0.022855724074476655,
+          "sew_block2": 0.0891811326446626,
+          "calibration": 1.056566343463139
+        },
+        "firing_rates": {
+          "center_surround": 0.3235129714012146,
+          "sew_resnet_1": 0.5076605081558228,
+          "sew_resnet_2": 0.35331833362579346
+        },
+        "saturation_max": 0.13816982507705688,
+        "saturation": {
+          "center_surround": 0.10432553291320801,
+          "sew_resnet_1_lif1": 0.08598166704177856,
+          "sew_resnet_1_lif2": 0.09495770931243896,
+          "sew_resnet_2_lif1": 0.1322360634803772,
+          "sew_resnet_2_lif2": 0.13816982507705688
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2197,
+          "center_surround_theta": 0.4416,
+          "sew_resnet_1_lif1_tau": 0.2022,
+          "sew_resnet_1_lif1_theta": 0.4494,
+          "sew_resnet_1_lif2_tau": 0.2333,
+          "sew_resnet_1_lif2_theta": 0.4945,
+          "sew_resnet_2_lif1_tau": 0.1909,
+          "sew_resnet_2_lif1_theta": 0.447,
+          "sew_resnet_2_lif2_tau": 0.214,
+          "sew_resnet_2_lif2_theta": 0.444
+        },
+        "lr": 9.549150281252633e-06,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 33,
+        "loss_det": 0.7791207368309433,
+        "loss_cls": 0.2260683871604301,
+        "loss_reg": 0.5530523489992898,
+        "loss_recon": 0.1368105156129008,
+        "val_map50": 0.0975072940870222,
+        "grad_norms": {
+          "center_surround": 0.022994491286302477,
+          "sew_block1": 0.06123127211346367,
+          "transition": 0.11795889586210251,
+          "transition_bn": 0.018499553676015842,
+          "sew_block2": 0.08524350338867526,
+          "calibration": 0.8707528181143478
+        },
+        "firing_rates": {
+          "center_surround": 0.3232839107513428,
+          "sew_resnet_1": 0.507018506526947,
+          "sew_resnet_2": 0.3535561263561249
+        },
+        "saturation_max": 0.13849541544914246,
+        "saturation": {
+          "center_surround": 0.10361051559448242,
+          "sew_resnet_1_lif1": 0.08621072769165039,
+          "sew_resnet_1_lif2": 0.09498727321624756,
+          "sew_resnet_2_lif1": 0.13311240077018738,
+          "sew_resnet_2_lif2": 0.13849541544914246
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2195,
+          "center_surround_theta": 0.4413,
+          "sew_resnet_1_lif1_tau": 0.2019,
+          "sew_resnet_1_lif1_theta": 0.4493,
+          "sew_resnet_1_lif2_tau": 0.2333,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1908,
+          "sew_resnet_2_lif1_theta": 0.4468,
+          "sew_resnet_2_lif2_tau": 0.2139,
+          "sew_resnet_2_lif2_theta": 0.4438
+        },
+        "lr": 7.367991782295391e-06,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 34,
+        "loss_det": 0.7796835093884855,
+        "loss_cls": 0.22640506762105064,
+        "loss_reg": 0.5532784402907431,
+        "loss_recon": 0.1348919927872516,
+        "val_map50": 0.10793532275132808,
+        "grad_norms": {
+          "center_surround": 0.021478439439927235,
+          "sew_block1": 0.05066641385454493,
+          "transition": 0.0919632837176323,
+          "transition_bn": 0.013552742553545858,
+          "sew_block2": 0.0666998243826625,
+          "calibration": 0.8298368204568229
+        },
+        "firing_rates": {
+          "center_surround": 0.3225225806236267,
+          "sew_resnet_1": 0.5067927241325378,
+          "sew_resnet_2": 0.3531947433948517
+        },
+        "saturation_max": 0.13800054788589478,
+        "saturation": {
+          "center_surround": 0.106009840965271,
+          "sew_resnet_1_lif1": 0.08639746904373169,
+          "sew_resnet_1_lif2": 0.0950731635093689,
+          "sew_resnet_2_lif1": 0.13255155086517334,
+          "sew_resnet_2_lif2": 0.13800054788589478
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2196,
+          "center_surround_theta": 0.4412,
+          "sew_resnet_1_lif1_tau": 0.2018,
+          "sew_resnet_1_lif1_theta": 0.4492,
+          "sew_resnet_1_lif2_tau": 0.2333,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1906,
+          "sew_resnet_2_lif1_theta": 0.4466,
+          "sew_resnet_2_lif2_tau": 0.2139,
+          "sew_resnet_2_lif2_theta": 0.4438
+        },
+        "lr": 5.449673790581611e-06,
+        "epoch_time_s": 71.1
+      },
+      {
+        "epoch": 35,
+        "loss_det": 0.7793846184068972,
+        "loss_cls": 0.2269612993071745,
+        "loss_reg": 0.5524233188983556,
+        "loss_recon": 0.13531455692944225,
+        "val_map50": 0.1014646516230987,
+        "grad_norms": {
+          "center_surround": 0.023625017180727334,
+          "sew_block1": 0.056773319854788534,
+          "transition": 0.10760913789272308,
+          "transition_bn": 0.014787141180581883,
+          "sew_block2": 0.07549738130437213,
+          "calibration": 0.7201019314071985
+        },
+        "firing_rates": {
+          "center_surround": 0.32324010133743286,
+          "sew_resnet_1": 0.5066042542457581,
+          "sew_resnet_2": 0.352855384349823
+        },
+        "saturation_max": 0.13805386424064636,
+        "saturation": {
+          "center_surround": 0.10418045520782471,
+          "sew_resnet_1_lif1": 0.08652257919311523,
+          "sew_resnet_1_lif2": 0.0950804352760315,
+          "sew_resnet_2_lif1": 0.13241329789161682,
+          "sew_resnet_2_lif2": 0.13805386424064636
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2195,
+          "center_surround_theta": 0.4411,
+          "sew_resnet_1_lif1_tau": 0.2018,
+          "sew_resnet_1_lif1_theta": 0.4491,
+          "sew_resnet_1_lif2_tau": 0.2332,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1906,
+          "sew_resnet_2_lif1_theta": 0.4465,
+          "sew_resnet_2_lif2_tau": 0.2138,
+          "sew_resnet_2_lif2_theta": 0.4436
+        },
+        "lr": 3.8060233744356633e-06,
+        "epoch_time_s": 71.2
+      },
+      {
+        "epoch": 36,
+        "loss_det": 0.7771171994574435,
+        "loss_cls": 0.2253109643588195,
+        "loss_reg": 0.5518062330849536,
+        "loss_recon": 0.13805005964529407,
+        "val_map50": 0.10887210275687581,
+        "grad_norms": {
+          "center_surround": 0.02390426021631393,
+          "sew_block1": 0.062078332950242655,
+          "transition": 0.134144589304924,
+          "transition_bn": 0.016224626347527794,
+          "sew_block2": 0.07691320321096044,
+          "calibration": 0.8528671456176545
+        },
+        "firing_rates": {
+          "center_surround": 0.32311081886291504,
+          "sew_resnet_1": 0.506175696849823,
+          "sew_resnet_2": 0.35345637798309326
+        },
+        "saturation_max": 0.13778254389762878,
+        "saturation": {
+          "center_surround": 0.10421401262283325,
+          "sew_resnet_1_lif1": 0.08666336536407471,
+          "sew_resnet_1_lif2": 0.09555596113204956,
+          "sew_resnet_2_lif1": 0.13242948055267334,
+          "sew_resnet_2_lif2": 0.13778254389762878
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2195,
+          "center_surround_theta": 0.441,
+          "sew_resnet_1_lif1_tau": 0.2017,
+          "sew_resnet_1_lif1_theta": 0.4491,
+          "sew_resnet_1_lif2_tau": 0.2332,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1906,
+          "sew_resnet_2_lif1_theta": 0.4465,
+          "sew_resnet_2_lif2_tau": 0.2138,
+          "sew_resnet_2_lif2_theta": 0.4436
+        },
+        "lr": 2.4471741852423237e-06,
+        "epoch_time_s": 70.9
+      },
+      {
+        "epoch": 37,
+        "loss_det": 0.7765689674798433,
+        "loss_cls": 0.225064272480505,
+        "loss_reg": 0.5515046956034394,
+        "loss_recon": 0.13457938011836362,
+        "val_map50": 0.10524634420637118,
+        "grad_norms": {
+          "center_surround": 0.02102015272280945,
+          "sew_block1": 0.057662591673132695,
+          "transition": 0.10309890657663345,
+          "transition_bn": 0.015089007926140128,
+          "sew_block2": 0.06908598070495003,
+          "calibration": 0.7742920147417702
+        },
+        "firing_rates": {
+          "center_surround": 0.3239932060241699,
+          "sew_resnet_1": 0.507447361946106,
+          "sew_resnet_2": 0.3536882996559143
+        },
+        "saturation_max": 0.13804703950881958,
+        "saturation": {
+          "center_surround": 0.10466629266738892,
+          "sew_resnet_1_lif1": 0.08678501844406128,
+          "sew_resnet_1_lif2": 0.09534603357315063,
+          "sew_resnet_2_lif1": 0.1324746012687683,
+          "sew_resnet_2_lif2": 0.13804703950881958
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2195,
+          "center_surround_theta": 0.441,
+          "sew_resnet_1_lif1_tau": 0.2018,
+          "sew_resnet_1_lif1_theta": 0.4491,
+          "sew_resnet_1_lif2_tau": 0.2332,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1906,
+          "sew_resnet_2_lif1_theta": 0.4464,
+          "sew_resnet_2_lif2_tau": 0.2138,
+          "sew_resnet_2_lif2_theta": 0.4436
+        },
+        "lr": 1.3815039801161721e-06,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 38,
+        "loss_det": 0.7760196878566398,
+        "loss_cls": 0.22527036768896086,
+        "loss_reg": 0.5507493186909873,
+        "loss_recon": 0.13512683777256054,
+        "val_map50": 0.1045424710134385,
+        "grad_norms": {
+          "center_surround": 0.02326761079954582,
+          "sew_block1": 0.05711622276368443,
+          "transition": 0.10986942797899246,
+          "transition_bn": 0.015872736753825282,
+          "sew_block2": 0.07730886310701043,
+          "calibration": 0.7885635228711643
+        },
+        "firing_rates": {
+          "center_surround": 0.32302749156951904,
+          "sew_resnet_1": 0.5063931345939636,
+          "sew_resnet_2": 0.3534947633743286
+        },
+        "saturation_max": 0.13790330290794373,
+        "saturation": {
+          "center_surround": 0.10616976022720337,
+          "sew_resnet_1_lif1": 0.08672547340393066,
+          "sew_resnet_1_lif2": 0.09525573253631592,
+          "sew_resnet_2_lif1": 0.13255345821380615,
+          "sew_resnet_2_lif2": 0.13790330290794373
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2195,
+          "center_surround_theta": 0.441,
+          "sew_resnet_1_lif1_tau": 0.2018,
+          "sew_resnet_1_lif1_theta": 0.4491,
+          "sew_resnet_1_lif2_tau": 0.2332,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1905,
+          "sew_resnet_2_lif1_theta": 0.4464,
+          "sew_resnet_2_lif2_tau": 0.2138,
+          "sew_resnet_2_lif2_theta": 0.4435
+        },
+        "lr": 6.15582970243117e-07,
+        "epoch_time_s": 71.0
+      },
+      {
+        "epoch": 39,
+        "loss_det": 0.7779162942289232,
+        "loss_cls": 0.2251976055873407,
+        "loss_reg": 0.5527186881046038,
+        "loss_recon": 0.13528021680073696,
+        "val_map50": 0.10510344092281745,
+        "grad_norms": {
+          "center_surround": 0.02450485013391867,
+          "sew_block1": 0.05841277376649063,
+          "transition": 0.12348629534244537,
+          "transition_bn": 0.016549076529782672,
+          "sew_block2": 0.07229518713380721,
+          "calibration": 0.9803526492818764
+        },
+        "firing_rates": {
+          "center_surround": 0.32392174005508423,
+          "sew_resnet_1": 0.5073479413986206,
+          "sew_resnet_2": 0.3540419340133667
+        },
+        "saturation_max": 0.13793092966079712,
+        "saturation": {
+          "center_surround": 0.10498595237731934,
+          "sew_resnet_1_lif1": 0.08677476644515991,
+          "sew_resnet_1_lif2": 0.09528917074203491,
+          "sew_resnet_2_lif1": 0.13267165422439575,
+          "sew_resnet_2_lif2": 0.13793092966079712
+        },
+        "learnable_params": {
+          "center_surround_tau": 0.2195,
+          "center_surround_theta": 0.441,
+          "sew_resnet_1_lif1_tau": 0.2018,
+          "sew_resnet_1_lif1_theta": 0.4491,
+          "sew_resnet_1_lif2_tau": 0.2332,
+          "sew_resnet_1_lif2_theta": 0.4946,
+          "sew_resnet_2_lif1_tau": 0.1905,
+          "sew_resnet_2_lif1_theta": 0.4464,
+          "sew_resnet_2_lif2_tau": 0.2138,
+          "sew_resnet_2_lif2_theta": 0.4435
+        },
+        "lr": 1.5413331334360182e-07,
+        "epoch_time_s": 71.1
+      }
+    ],
+    "final_grad_norms": {
+      "center_surround": 0.02450485013391867,
+      "sew_block1": 0.05841277376649063,
+      "transition": 0.12348629534244537,
+      "transition_bn": 0.016549076529782672,
+      "sew_block2": 0.07229518713380721,
+      "calibration": 0.9803526492818764
+    },
+    "final_firing_rates": {
+      "center_surround": 0.32392174005508423,
+      "sew_resnet_1": 0.5073479413986206,
+      "sew_resnet_2": 0.3540419340133667
+    },
+    "test_map50": 0.10420064417153256,
+    "test_map50_std": 0.004810104250029943,
+    "test_map50_repeats": [
+      0.11154424927652276,
+      0.10724965813132714,
+      0.09814718863785363,
+      0.10024192875492773,
+      0.10382019605703158
+    ],
+    "test_per_class": {
+      "0": 0.08438427024544448,
+      "1": 0.0010736632536973835,
+      "2": 0.1092707979940435,
+      "3": 0.199378947896455,
+      "4": 0.07199306583490543,
+      "5": 0.11339307913221862,
+      "6": 0.19640968243823792,
+      "7": 0.11168235157429998
+    },
+    "best_val_map50": 0.10887210275687581
+  }
+}

@@ -1,0 +1,88 @@
+# Phase 1 Pilot Configuration — iter2 (extended training)
+# Change vs config.yaml: epochs 15 → 40 (SNN val mAP still rising at ep14,
+# see INSIGHTS_FROM_RUN_iter1.md). Everything else identical to iter1 so the
+# only variable is training length. Results go to results_iter2/.
+
+experiment_name: "phase1_lod_detection_pilot_iter2"
+block: "B1"
+milestone: "M2-M3 (local degraded gate, iter2 extended)"
+runs: ["R100_snn_seed42", "R101_direct_seed42"]
+
+data:
+  dataset: "LOD_real_det"
+  task: "detection"
+  num_classes: 8
+  split: "frozen_phase0_80_10_10"
+  index_dir: "data"
+  input_channels: 4
+  input_size: [128, 128]
+  augmentation:
+    gain_scaling:
+      enabled: true
+      range: [0.5, 2.0]
+    black_level_jitter:
+      enabled: true
+      max_jitter: 2
+    horizontal_flip:
+      enabled: true
+      p: 0.5
+
+model:
+  system_a:
+    encoding: "poisson_bernoulli"
+    T: 4
+    surrogate: "atan"
+    surrogate_alpha: 2.0
+    center_surround:
+      out_channels: 32
+      kernel_size: 5
+    sew_resnet:
+      channels: [32, 64]
+      kernel_size: 3
+    lif:
+      tau: 0.25
+      theta: 0.5
+    calibration: "dwconv_bn_gelu_pw3"
+    backbone: "resnet50_imagenet_frozen_layer2"
+    head: "fcos_single_level_stride8"
+  system_b:
+    encoding: "direct_raw"
+    frontend: "conv_stem_4to3"
+    backbone: "resnet50_imagenet_frozen_layer2"
+    head: "fcos_single_level_stride8"
+
+training:
+  epochs: 40
+  batch_size: 8
+  optimizer: "AdamW"
+  lr: 1.0e-4
+  weight_decay: 0.05
+  grad_clip: 1.0
+  phase_a_epochs: 5
+  phase_a_weights: [0.3, 0.7]
+  phase_b_weights: [1.0, 0.1]
+
+theta_warmup:
+  enabled: true
+  start: 0.3
+  end: 0.5
+  epochs: 3
+
+evaluation:
+  metrics: ["map50", "loss_curve", "grad_norm", "firing_rate", "saturation_rate"]
+  iou_threshold: 0.5
+  score_threshold: 0.05
+  nms_threshold: 0.5
+  max_dets: 100
+
+seeds: [42]
+
+hardware:
+  gpu_count: 0
+  backend: "mps"
+  gpu_memory_gb: 24
+
+logging:
+  log_dir: "logs"
+  results_dir: "results_iter2"
+  checkpoint_dir: "checkpoints"

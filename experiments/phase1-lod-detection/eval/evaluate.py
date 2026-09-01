@@ -32,10 +32,11 @@ def predict_batch(model, imgs, num_classes, score_thresh=0.05,
     cls_logits, ltrb = out["cls"], out["ltrb"]
     B, C, fh, fw = cls_logits.shape
     stride = model.stride
-    boxes = decode_ltrb(ltrb, stride, fh, fw)  # [B, N, 4]
+    # [B,4,H,W] -> [B, N, 4]
+    ltrb_flat = ltrb.flatten(2).permute(0, 2, 1)
+    boxes = decode_ltrb(ltrb_flat, stride, fh, fw)  # [B, N, 4]
     scores = torch.sigmoid(cls_logits).permute(0, 2, 3, 1).reshape(B, -1, C)
 
-    H, W = imgs.shape[-2:]
     dets = []
     for i in range(B):
         b = boxes[i]
@@ -180,6 +181,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--results-json", type=str, required=True,
                         help="training metrics JSON produced by src/train.py")
+    parser.add_argument("--control-json", type=str, default=None,
+                        help="training metrics JSON of the Direct control system")
     parser.add_argument("--num-classes", type=int, default=8)
     args = parser.parse_args()
 
@@ -196,36 +199,48 @@ def main():
     mono_ratio = dec / pairs
 
     grad_norms = metrics["final_grad_norms"]
-    all_grad_pos = all(v > 0 for v in grad_norms.values()) if grad_norms else False
-    firing = metrics["final_firing_rates"]
+    has_snn = bool(firing if (firing := metrics["final_firing_rates"]) else False)
+    # P1-2/P1-3 are SNN-specific criteria — N/A (auto-pass) for the Direct
+    # control which has no SNN layers. Its trainable-path health is covered
+    # by P1-1 (loss decreasing) and P1-C1.
+    all_grad_pos = all(v > 0 for v in grad_norms.values()) if grad_norms else True
     firing_ok = all(0.05 <= v <= 0.80 for v in firing.values()) if firing else True
     # P1-4: saturation from epoch >= 1
     sat_series = [e["saturation_max"] for e in metrics["epochs"][1:]]
     sat_ok = all(s < 0.30 for s in sat_series) if sat_series else True
-    mAP = metrics["test_map50"]
+    mAP = metrics["test_map50"]  # fraction in [0, 1]
 
     acceptance = {
         "P1-1_det_loss_decreasing": {
             "condition": ">=70% consecutive epoch-pairs decreasing (Phase B)",
             "value": mono_ratio, "pass": mono_ratio >= 0.70},
         "P1-2_grad_flow": {
-            "condition": "all SNN layer grad norms > 0",
+            "condition": "all SNN layer grad norms > 0 (N/A for Direct control)",
             "value": grad_norms, "pass": all_grad_pos},
         "P1-3_firing_bounds": {
-            "condition": "all layers in [5%, 80%]",
+            "condition": "all layers in [5%, 80%] (N/A for Direct control)",
             "value": firing, "pass": firing_ok},
         "P1-4_saturation": {
             "condition": "< 30% from epoch 1",
             "value": sat_series, "pass": sat_ok},
+        # NOTE: mAP is a fraction [0,1]; threshold 5.0 mAP points == 0.05.
+        # (Unit fixed 2026-08-31 — first run compared fraction vs percent.)
         "P1-5_map50": {
-            "condition": "test mAP@0.5 >= 5.0",
-            "value": mAP, "pass": mAP >= 5.0},
+            "condition": "test mAP@0.5 >= 5.0 (i.e. >= 0.05 as fraction)",
+            "value": mAP, "pass": mAP >= 0.05},
     }
-    if "control" in metrics:
-        ctrl = metrics["control"]
+    if args.control_json and os.path.exists(args.control_json):
+        with open(args.control_json) as f:
+            ctrl_res = json.load(f)
+        ctrl_epochs = [e["loss_det"] for e in ctrl_res["metrics"]["epochs"]]
+        ctrl_b = ctrl_epochs[5:] if len(ctrl_epochs) > 5 else ctrl_epochs
+        ctrl_dec = sum(1 for a, b in zip(ctrl_b, ctrl_b[1:]) if b < a)
+        ctrl_ratio = ctrl_dec / max(1, len(ctrl_b) - 1)
+        ctrl_map = ctrl_res["metrics"]["test_map50"]
         acceptance["P1-C1_control"] = {
-            "condition": "control L_det decreasing AND control mAP@0.5 >= 5",
-            "value": ctrl, "pass": ctrl["map50"] >= 5.0 and ctrl["det_decreasing"]}
+            "condition": "control L_det decreasing (>=70%) AND control mAP@0.5 >= 5",
+            "value": {"det_mono_ratio": ctrl_ratio, "map50": ctrl_map},
+            "pass": (ctrl_ratio >= 0.70) and (ctrl_map >= 0.05)}
     overall = all(v["pass"] for v in acceptance.values())
 
     out = {

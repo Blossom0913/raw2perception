@@ -14,7 +14,7 @@ import json
 import random
 import numpy as np
 import torch
-import cv2
+from PIL import Image
 from torch.utils.data import Dataset
 
 
@@ -62,8 +62,9 @@ class LODRawDetDataset(Dataset):
         _, h, w = packed.shape
 
         ih, iw = self.input_size
-        # Box scale: original coords are 2x packed coords (Bayer packing halves
-        # resolution), then packed is resized to input_size.
+        # Box scale: XML coords are in ORIGINAL image space (2x packed size,
+        # since Bayer packing halves resolution); packed is then resized to
+        # input_size. Net factor: x * (iw / w) / 2 == x * (iw / (2w)).
         sx = iw / w
         sy = ih / h
         boxes = []
@@ -74,10 +75,11 @@ class LODRawDetDataset(Dataset):
             boxes.append([cls, xmin, ymin, xmax, ymax])
         difficult = list(s["difficult"])
 
-        # Resize full image
-        img = np.stack([cv2.resize(packed[c], (iw, ih),
-                                   interpolation=cv2.INTER_LINEAR)
-                        for c in range(4)])
+        # Resize full image (PIL bilinear, per channel)
+        img = np.stack([
+            np.asarray(Image.fromarray(packed[c]).resize((iw, ih), Image.BILINEAR),
+                       dtype=np.float32)
+            for c in range(4)])
 
         # Horizontal flip (image + boxes)
         if self.augment and random.random() > 0.5:

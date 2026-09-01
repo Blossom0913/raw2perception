@@ -1,0 +1,25 @@
+{
+  "run_label": "iter1",
+  "idea_slug": "phase1-lod-detection",
+  "verdict": "ABANDON_OK",
+  "gap": {
+    "primary_metric": "test_map50",
+    "value": 0.05955987520145414,
+    "min_pass_threshold": null,
+    "ideal_threshold": null,
+    "min_pass_gap": null,
+    "ideal_gap": null
+  },
+  "buckets": [],
+  "ideas": [],
+  "audit": {
+    "guards": {
+      "gate": "G_ACCEPTANCE_GUARDS",
+      "status": "n/a",
+      "reason": "no schema_version:1 frontmatter",
+      "checked": []
+    }
+  },
+  "prior_insights": [],
+  "created_at": "2026-08-31T05:22:00Z"
+}
